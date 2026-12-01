@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from 'react';
 import PageLayout from '@/components/layout/PageLayout';
 import { CheckCircle, Clock, FileText, Zap } from 'lucide-react';
@@ -48,10 +47,10 @@ const BookingPage = () => {
   }, []);
 
   return (
-    <PageLayout>
+    <PageLayout minimalHeader>
       <SEO
-        title={leadContext.company ? `Auditoria de Receita para ${leadContext.company}` : "Agendar Auditoria de Receita"}
-        description="Agende uma auditoria técnica com a RevHackers para mapear vazamentos na sua operação B2B."
+        title={leadContext.company ? `Diagnóstico RevHackers para ${leadContext.company}` : "Diagnóstico RevHackers"}
+        description="Agende um diagnóstico de 30 minutos com o fundador da RevHackers para mapear vazamentos na sua operação B2B."
         canonical="https://revhackers.com.br/booking"
       />
       {/* Hero Section (BLACK HERO STANDARD) */}
@@ -66,16 +65,16 @@ const BookingPage = () => {
           ) : null}
           <h1 className="font-sans text-[2rem] sm:text-[2.75rem] md:text-[3.25rem] font-extrabold text-white leading-[1.1] tracking-tight text-center max-w-3xl mx-auto">
             {leadContext.company ? (
-              <>Sessão de Implementação para a <span className="text-[#00CC6A]">{leadContext.company}</span></>
+              <>Diagnóstico RevHackers para a <span className="text-[#00CC6A]">{leadContext.company}</span></>
             ) : (
-              <>Auditoria de Vazamento de Receita <span className="text-[#00CC6A]">& GTM Engineering</span></>
+              <>Em 30 minutos, eu mostro onde sua <span className="text-[#00CC6A]">operação B2B perde receita</span>.</>
             )}
           </h1>
           <p className="text-zinc-400 text-base md:text-lg font-normal leading-relaxed max-w-2xl mx-auto text-center">
             {leadContext.name ? (
-              <>{leadContext.name}, agende 30 minutos com nossos arquitetos para mostrarmos como aplicar este framework de receita na <strong>{leadContext.company}</strong> nos próximos 90 dias.</>
+              <>{leadContext.name}, agende 30 minutos comigo para mostrarmos como aplicar este framework de receita na <strong>{leadContext.company}</strong> nos próximos 90 dias.</>
             ) : (
-              <>Sessão técnica de 30 minutos com nossos arquitetos para auditar gargalos ocultos da sua operação e estruturar o plano de escala com GTM Engineering e AI-Powered ABM.</>
+              <>Uma conversa direta, conduzida por mim, sobre seu funil, CRM e processo comercial. Você sai com os principais vazamentos priorizados.</>
             )}
           </p>
         </div>
@@ -88,13 +87,27 @@ const BookingPage = () => {
           {/* Layout 2 colunas: info ultra-clean + calendário */}
           <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 items-center">
 
-            {/* Coluna esquerda: contexto minimalista sem poluição */}
+            {/* Coluna esquerda: apresentação do fundador + contexto */}
             <div className="lg:col-span-2 flex flex-col justify-center space-y-8">
 
-              {/* Pré-Requisitos em Lista Limpa */}
+              {/* Quem conduz a sessão */}
+              <div className="flex items-center gap-4">
+                <img
+                  src="https://files.leadconnectorhq.com/file/6af5e31ec007ee82acfc9318/giulliano-800.jpg"
+                  alt="Giulliano Alves"
+                  className="w-16 h-16 rounded-full object-cover border border-zinc-200"
+                />
+                <div>
+                  <p className="text-base font-extrabold text-zinc-950">Giulliano Alves</p>
+                  <p className="text-sm text-zinc-500">Founder RevHackers</p>
+                  <p className="text-xs text-zinc-400 mt-1">30 minutos · online (Google Meet)</p>
+                </div>
+              </div>
+
+              {/* Para quem é */}
               <div className="space-y-3">
                 <span className="text-sm font-extrabold uppercase tracking-wider text-zinc-950 block mb-2">
-                  PRÉ-REQUISITOS:
+                  PARA QUEM É:
                 </span>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
@@ -103,23 +116,32 @@ const BookingPage = () => {
                   </li>
                   <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
                     <span className="w-2 h-2 rounded-full bg-zinc-950 shrink-0" />
-                    Presença do Fundador / C-Level na sessão
+                    Fundador / C-Level na sessão
                   </li>
                 </ul>
-              </div>
-
-              {/* Métrica Única de Impacto */}
-              <div className="border-t border-zinc-200/80 pt-6 space-y-1">
-                <p className="text-xs font-semibold text-zinc-400 uppercase tracking-wider">Resultado Auditado Misto</p>
-                <p className="text-2xl sm:text-3xl font-extrabold text-zinc-950 tracking-tight">+R$ 480.000</p>
-                <p className="text-xs text-zinc-500">em receita recuperada nas últimas auditorias.</p>
               </div>
 
             </div>
 
             {/* Coluna direita: calendário */}
             <div className="lg:col-span-3 bg-white overflow-hidden min-h-[680px] border border-zinc-200/80 rounded-xl shadow-xs">
-              <GhlBookingEmbed calendarId={GHL_CALENDARS.diagnostico} title="Auditoria de Receita" minHeight={680} />
+              <GhlBookingEmbed calendarId={GHL_CALENDARS.diagnostico} title="Diagnóstico RevHackers" minHeight={680} />
+            </div>
+          </div>
+
+          {/* O que acontece depois */}
+          <div className="mt-16 sm:mt-20">
+            <h2 className="text-sm font-extrabold uppercase tracking-wider text-zinc-950 text-center mb-8">
+              O QUE ACONTECE DEPOIS DO AGENDAMENTO
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+              {nextSteps.map((step) => (
+                <div key={step.title} className="border border-zinc-200/80 rounded-xl p-6 space-y-3">
+                  <step.icon className="w-6 h-6 text-[#00CC6A]" strokeWidth={2} />
+                  <p className="text-base font-extrabold text-zinc-950">{step.title}</p>
+                  <p className="text-sm text-zinc-500 leading-relaxed">{step.desc}</p>
+                </div>
+              ))}
             </div>
           </div>
 
