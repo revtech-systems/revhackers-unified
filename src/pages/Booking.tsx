@@ -54,7 +54,7 @@ const BookingPage = () => {
         canonical="https://revhackers.com.br/booking"
       />
       {/* Hero Section (BLACK HERO STANDARD) */}
-      <section className="relative overflow-hidden py-20 md:py-28 bg-black border-b border-zinc-900">
+      <section className="relative overflow-hidden pt-16 pb-10 md:pt-20 md:pb-14 bg-black border-b border-zinc-900">
         <ModernTechnicalBackground />
         <div className="relative z-10 max-w-4xl mx-auto px-6 text-center space-y-5">
           {leadContext.company ? (
@@ -81,7 +81,7 @@ const BookingPage = () => {
       </section>
 
       {/* Main Section, Fundo 100% Branco Puro e Minimalista */}
-      <section className="py-16 sm:py-20 bg-white text-zinc-900 border-b border-zinc-200/80">
+      <section className="pt-10 pb-16 sm:pt-12 sm:pb-20 bg-white text-zinc-900 border-b border-zinc-200/80">
         <div className="w-full max-w-5xl mx-auto px-6">
 
           {/* Layout 2 colunas: info ultra-clean + calendário */}
