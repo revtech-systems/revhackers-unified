@@ -67,7 +67,7 @@ const Footer = () => {
               <li><Link to="/score" className="hover:text-white transition-colors">Vazamento 360 do Crescimento</Link></li>
               <li><Link to="/score-revenue" className="hover:text-white transition-colors">Diagnóstico do CRM</Link></li>
               <li><Link to="/score-founder" className="hover:text-white transition-colors">Dependência do Founder</Link></li>
-              <li><Link to={APP_ROUTES.PUBLIC.BOOKING} className="hover:text-white transition-colors text-revgreen font-bold">Solicitar Auditoria</Link></li>
+              <li><Link to={APP_ROUTES.PUBLIC.BOOKING} className="hover:text-white transition-colors text-revgreen font-bold">Agendar Diagnóstico</Link></li>
             </ul>
           </div>
 
