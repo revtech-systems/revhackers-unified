@@ -124,8 +124,8 @@ const BookingPage = () => {
             </div>
 
             {/* Coluna direita: calendário */}
-            <div className="lg:col-span-3 bg-white overflow-hidden min-h-[680px] border border-zinc-200/80 rounded-xl shadow-xs">
-              <GhlBookingEmbed calendarId={GHL_CALENDARS.diagnostico} title="Diagnóstico RevHackers" minHeight={680} />
+            <div className="lg:col-span-3 bg-white overflow-hidden min-h-[920px] border border-zinc-200/80 rounded-xl shadow-xs">
+              <GhlBookingEmbed calendarId={GHL_CALENDARS.diagnostico} title="Diagnóstico RevHackers" minHeight={920} />
             </div>
           </div>
 
