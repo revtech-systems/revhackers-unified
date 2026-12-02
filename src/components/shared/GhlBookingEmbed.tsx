@@ -11,6 +11,11 @@
  *   - title: accessibility title (default "Agendar")
  *   - params: query string params to pass (utm_campaign, etc.)
  *   - minHeight: iframe min-height in px (default 650)
+ *
+ * Sizing note: the widget renders two steps (calendar, then form). The form
+ * step needs ~850px on desktop and ~900px on mobile (measured 2026-12), so
+ * embeds sized below that cut the "Agendar reunião" button (scrolling="no").
+ * Use minHeight >= 920 for placements that reach the form step.
  */
 
 import { useMemo } from 'react';
