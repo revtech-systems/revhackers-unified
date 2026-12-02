@@ -15,7 +15,7 @@ interface ContactFormModalProps {
 const ContactFormModal = ({ isOpen, onClose }: ContactFormModalProps) => {
     return (
         <Dialog open={isOpen} onOpenChange={(open) => !open && onClose()}>
-            <DialogContent className="sm:max-w-xl max-h-[90vh] overflow-y-auto bg-white border border-zinc-200/80 p-8 sm:p-10 shadow-2xl rounded-3xl text-left">
+            <DialogContent className="sm:max-w-xl max-h-[90vh] overflow-y-auto bg-white border border-zinc-200/80 p-8 sm:p-10 shadow-2xl rounded-3xl text-left [&>button]:text-zinc-900 [&>button]:opacity-100">
                 <DialogHeader className="mb-6 space-y-1 text-left">
                     <DialogTitle className="text-xl font-bold text-zinc-900 tracking-tight">
                         Falar com Especialista
