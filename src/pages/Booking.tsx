@@ -49,32 +49,32 @@ const BookingPage = () => {
   return (
     <PageLayout minimalHeader>
       <SEO
-        title={leadContext.company ? `Diagnóstico RevHackers para ${leadContext.company}` : "Diagnóstico RevHackers"}
+        title={leadContext.company ? `Diagnóstico Comercial RevHackers para ${leadContext.company}` : "Diagnóstico Comercial RevHackers"}
         description="Agende um diagnóstico de 30 minutos com o fundador da RevHackers para mapear vazamentos na sua operação B2B."
         canonical="https://revhackers.com.br/booking"
       />
       {/* Hero Section (BLACK HERO STANDARD) */}
-      <section className="relative overflow-hidden pt-16 pb-10 md:pt-20 md:pb-14 bg-black border-b border-zinc-900">
+      <section className="relative overflow-hidden pt-14 pb-6 md:pt-10 md:pb-8 bg-black border-b border-zinc-900">
         <ModernTechnicalBackground />
-        <div className="relative z-10 max-w-4xl mx-auto px-6 text-center space-y-5">
+        <div className="relative z-10 max-w-4xl mx-auto px-6 text-center space-y-3">
           {leadContext.company ? (
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#00CC6A]/10 border border-[#00CC6A]/30 text-[#00CC6A] text-xs font-bold uppercase tracking-wider mb-2">
               <span className="w-2 h-2 rounded-full bg-[#00CC6A] animate-pulse" />
               Sessão VIP de Arquitetura de Receita
             </div>
           ) : null}
-          <h1 className="font-sans text-[2rem] sm:text-[2.75rem] md:text-[3.25rem] font-extrabold text-white leading-[1.1] tracking-tight text-center max-w-3xl mx-auto">
+          <h1 className="font-sans text-[1.75rem] sm:text-[2.25rem] md:text-[2.5rem] font-extrabold text-white leading-[1.1] tracking-tight text-center max-w-3xl mx-auto">
             {leadContext.company ? (
               <>Diagnóstico RevHackers para a <span className="text-[#00CC6A]">{leadContext.company}</span></>
             ) : (
-              <>Em 30 minutos, eu mostro onde sua <span className="text-[#00CC6A]">operação B2B perde receita</span>.</>
+              <>Em 30 minutos, você descobre onde sua operação comercial <span className="text-[#00CC6A]">perde vendas</span> e o que corrigir primeiro</>
             )}
           </h1>
           <p className="text-zinc-400 text-base md:text-lg font-normal leading-relaxed max-w-2xl mx-auto text-center">
             {leadContext.name ? (
               <>{leadContext.name}, agende 30 minutos comigo para mostrarmos como aplicar este framework de receita na <strong>{leadContext.company}</strong> nos próximos 90 dias.</>
             ) : (
-              <>Uma conversa direta, conduzida por mim, sobre seu funil, CRM e processo comercial. Você sai com os principais vazamentos priorizados.</>
+              <>Diagnóstico do seu funil e CRM, com base em +R$ 50 mi em pipeline auditado. Sem pitch: você sai com um plano, contrate a gente ou não.</>
             )}
           </p>
         </div>
@@ -85,10 +85,10 @@ const BookingPage = () => {
         <div className="w-full max-w-5xl mx-auto px-6">
 
           {/* Layout 2 colunas: info ultra-clean + calendário */}
-          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 items-start">
 
             {/* Coluna esquerda: apresentação do fundador + contexto */}
-            <div className="lg:col-span-2 flex flex-col justify-center space-y-8">
+            <div className="lg:col-span-2 order-2 lg:order-1 flex flex-col space-y-8 lg:sticky lg:top-6">
 
               {/* Quem conduz a sessão */}
               <div className="flex items-center gap-4">
@@ -107,24 +107,51 @@ const BookingPage = () => {
               {/* Para quem é */}
               <div className="space-y-3">
                 <span className="text-sm font-extrabold uppercase tracking-wider text-zinc-950 block mb-2">
-                  PARA QUEM É:
+                  PRÉ-REQUISITOS:
                 </span>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
                     <span className="w-2 h-2 rounded-full bg-zinc-950 shrink-0" />
-                    Operação B2B (High Ticket) tracionando
+                    B2B ticket alto, já vendendo
                   </li>
                   <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
                     <span className="w-2 h-2 rounded-full bg-zinc-950 shrink-0" />
-                    Fundador / C-Level na sessão
+                    Fundador ou C-level na sessão
                   </li>
                 </ul>
               </div>
 
+
+              {/* Prova + o que você leva da sessão */}
+              <div className="space-y-5">
+                <div className="border border-zinc-200/80 rounded-lg p-3.5">
+                  <p className="text-lg font-extrabold text-zinc-950">-40%</p>
+                  <p className="text-xs text-zinc-500 mt-0.5">de CAC médio nas operações que arquitetamos</p>
+                </div>
+                <div className="space-y-3">
+                  <span className="text-sm font-extrabold uppercase tracking-wider text-zinc-950 block mb-2">
+                    O QUE VOCÊ LEVA DA SESSÃO:
+                  </span>
+                  <ul className="space-y-3 text-sm">
+                    <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
+                      <span className="w-2 h-2 rounded-full bg-[#00CC6A] shrink-0" />
+                      As 3 maiores perdas entre lead, reunião e venda
+                    </li>
+                    <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
+                      <span className="w-2 h-2 rounded-full bg-[#00CC6A] shrink-0" />
+                      O que consertar primeiro, em ordem de impacto
+                    </li>
+                    <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
+                      <span className="w-2 h-2 rounded-full bg-[#00CC6A] shrink-0" />
+                      Plano de 90 dias com meta de receita
+                    </li>
+                  </ul>
+                </div>
+              </div>
             </div>
 
             {/* Coluna direita: calendário */}
-            <div className="lg:col-span-3 bg-white overflow-hidden min-h-[920px] border border-zinc-200/80 rounded-xl shadow-xs">
+            <div className="lg:col-span-3 order-1 lg:order-2 bg-white overflow-hidden min-h-[920px] border border-zinc-200/80 rounded-xl shadow-xs">
               <GhlBookingEmbed calendarId={GHL_CALENDARS.diagnostico} title="Diagnóstico RevHackers" minHeight={920} />
             </div>
           </div>
