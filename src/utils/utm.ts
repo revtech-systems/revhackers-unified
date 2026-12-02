@@ -45,14 +45,29 @@ export function buildBookingUrl(source: UtmSource, content?: string, medium: Utm
  * Captura os UTM params da URL atual e retorna como objeto.
  * Use para passar os parâmetros para sistemas de analytics ou CRM.
  */
+const TRACKING_KEYS = [
+  'utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term',
+  // Click IDs de midia paga (Google/Meta): precisam chegar aos iframes GHL
+  'gclid', 'fbclid', 'fbc', 'fbp',
+];
+
 export function captureUtmParams(): Record<string, string> {
   if (typeof window === 'undefined') return {};
   const searchParams = new URLSearchParams(window.location.search);
   const utm: Record<string, string> = {};
-  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(key => {
+  TRACKING_KEYS.forEach(key => {
     const val = searchParams.get(key);
     if (val) utm[key] = val;
   });
+  // Fallback: fbc/fbp vivem nos cookies _fbc/_fbp do Pixel quando ausentes da URL
+  if (!utm.fbc || !utm.fbp) {
+    const readCookie = (name: string): string | undefined => {
+      const pair = document.cookie.split('; ').find(c => c.startsWith(`${name}=`));
+      return pair ? decodeURIComponent(pair.slice(name.length + 1)) : undefined;
+    };
+    if (!utm.fbc) { const v = readCookie('_fbc'); if (v) utm.fbc = v; }
+    if (!utm.fbp) { const v = readCookie('_fbp'); if (v) utm.fbp = v; }
+  }
   return utm;
 }
 
@@ -64,7 +79,9 @@ export function persistUtmParams(): void {
   if (typeof window === 'undefined') return;
   const params = captureUtmParams();
   if (Object.keys(params).length > 0) {
-    sessionStorage.setItem('revhackers_utm', JSON.stringify(params));
+    // Merge (nao sobrescreve): navegacao sem params nao apaga click ids ja capturados
+    const merged = { ...getPersistedUtmParams(), ...params };
+    sessionStorage.setItem('revhackers_utm', JSON.stringify(merged));
   }
 }
 
