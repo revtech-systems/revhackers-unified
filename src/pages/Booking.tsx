@@ -54,7 +54,7 @@ const BookingPage = () => {
         canonical="https://revhackers.com.br/booking"
       />
       {/* Hero Section (BLACK HERO STANDARD) */}
-      <section className="relative overflow-hidden pt-14 pb-6 md:pt-10 md:pb-8 bg-black border-b border-zinc-900">
+      <section className="relative overflow-hidden pt-20 pb-6 md:pt-16 md:pb-8 bg-black border-b border-zinc-900">
         <ModernTechnicalBackground />
         <div className="relative z-10 max-w-4xl mx-auto px-6 text-center space-y-3">
           {leadContext.company ? (
