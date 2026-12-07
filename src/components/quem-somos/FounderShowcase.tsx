@@ -13,8 +13,8 @@ export const FounderShowcase = () => (
         <p className="mt-5 text-lg leading-relaxed text-ink-300">A operação é conduzida pelo fundador, com agentes de IA executando a rotina.</p>
       </div>
       <div className="mt-12 grid items-center gap-8 rounded-3xl border border-white/10 bg-white/[0.03] p-5 md:mt-16 md:p-8 lg:grid-cols-[5fr_7fr] lg:gap-12">
-        <div className="overflow-hidden rounded-xl border border-white/10">
-          <img src="/uploads/giulliano-linkedin-profile.png" alt="Giulliano Alves, fundador da RevHackers" className="h-[380px] w-full object-cover object-top md:h-[460px]" loading="lazy" />
+        <div className="mx-auto h-[260px] w-[260px] overflow-hidden rounded-full border-4 border-[#00CC6A] md:h-[340px] md:w-[340px]">
+          <img src="/uploads/giulliano-founder-square.png" alt="Giulliano Alves, fundador da RevHackers" className="h-full w-full object-cover object-top" loading="lazy" />
         </div>
         <div className="text-center lg:text-left">
           <p className="text-xl font-semibold leading-snug text-white md:text-2xl">Na RevHackers, nós eliminamos o "achismo" e a vaidade corporativa das operações de vendas B2B.</p>

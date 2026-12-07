@@ -222,16 +222,14 @@ const ServicosDetalhe = () => {
             <span className="block text-sm font-semibold text-[#00853F]">O que fazemos</span>
             <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">As entregas deste serviço.</h2>
           </div>
-          <div className="mt-12 grid gap-4 md:mt-16 md:grid-cols-2 lg:grid-cols-4">
-            {service.whatWeDo.map((item, i) => (
-              <div key={item.title} className="relative overflow-hidden rounded-3xl border border-black/10 bg-white p-7">
-                <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 50% at 100% 0%, rgba(0,204,106,0.07), transparent 70%)' }} />
-                <span className="relative inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#00CC6A] text-sm font-semibold text-black">{i + 1}</span>
-                <h3 className="relative mt-5 text-xl font-bold leading-snug tracking-tight text-black">{item.title}</h3>
-                <p className="relative mt-2 text-base leading-relaxed text-ink-600">{item.description}</p>
-              </div>
+          <ul className="mx-auto mt-12 max-w-[860px] divide-y divide-black/10 border-y border-black/10 md:mt-16">
+            {service.whatWeDo.map((item) => (
+              <li key={item.title} className="grid gap-2 py-6 md:grid-cols-[2fr_3fr] md:gap-10">
+                <h3 className="text-xl font-bold leading-snug tracking-tight text-black">{item.title}</h3>
+                <p className="text-base leading-relaxed text-ink-600">{item.description}</p>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 

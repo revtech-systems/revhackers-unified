@@ -10,8 +10,6 @@ import { Eyebrow } from '@/fnhome/components/ui/Eyebrow';
 import { Reveal } from '@/fnhome/components/ui/Reveal';
 import { PageHero } from '@/fnhome/components/home/v2/PageHero';
 import { LogoStrip } from '@/fnhome/components/home/v2/BelkinsExtra';
-import { WeekV2 } from '@/fnhome/components/home/v2/WeekV2';
-import { FaqV2 } from '@/fnhome/components/home/v2/FaqV2';
 import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
 
 /** Frentes e passos reais, vindos de /servicos e /servicos/:slug já publicados. */
@@ -99,8 +97,6 @@ const ServicosFn = () => (
                 </Container>
             </Section>
 
-            <WeekV2 />
-            <FaqV2 />
             <FinalCtaV2 />
         </main>
         <Footer dark />

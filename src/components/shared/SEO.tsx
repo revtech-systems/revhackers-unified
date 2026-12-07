@@ -56,7 +56,7 @@ const SEO = ({
             "url": "https://revhackers.com.br"
         },
         "url": "https://www.linkedin.com/in/giullianoalves/",
-        "image": "https://revhackers.com.br/uploads/giulliano-linkedin-profile.png",
+        "image": "https://revhackers.com.br/uploads/giulliano-founder-square.png",
         "sameAs": [
             "https://www.linkedin.com/in/giullianoalves/",
             "https://revhackers.com.br/quem-somos"
@@ -85,7 +85,7 @@ const SEO = ({
             "width": 256,
             "height": 256
         },
-        "image": "https://revhackers.com.br/uploads/giulliano-linkedin-profile.png",
+        "image": "https://revhackers.com.br/uploads/giulliano-founder-square.png",
         "description": "Consultoria líder de Revenue Operations e GTM Engineering no Brasil. Arquitetura de CRM, Agentes de IA e Geração de Demanda B2B.",
         "slogan": "Revenue Architecture for B2B Growth",
         "foundingDate": "2023",

@@ -12,7 +12,7 @@ export const authors: Record<string, Author> = {
     id: 'giulliano-alves',
     name: 'Giulliano Alves',
     role: 'CEO e fundador',
-    avatar: '/uploads/giulliano-avatar-128.png',
+    avatar: '/uploads/giulliano-founder-square.png',
     bio: 'Especialista em Growth e Estratégia de Receita B2B. Focado em transformar operações complexas em máquinas de crescimento previsíveis e escaláveis.',
     linkedin: 'https://www.linkedin.com/in/giullianoalves',
   },
