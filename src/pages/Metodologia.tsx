@@ -86,16 +86,16 @@ const Metodologia = () => {
             />
 
             <section className="bg-white py-16 md:py-24">
-                <div className="mx-auto grid max-w-[1216px] gap-10 px-5 md:px-6 lg:grid-cols-[4fr_7fr] lg:gap-16">
-                    <div className="lg:sticky lg:top-32 lg:self-start">
+                <div className="mx-auto max-w-[1216px] px-5 md:px-6">
+                    <div className="mx-auto max-w-[760px] text-center">
                         <span className="block text-sm font-semibold text-[#00853F]">Princípios</span>
                         <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">Quatro regras que guiam toda implementação.</h2>
                     </div>
-                    <ul className="divide-y divide-black/10 border-y border-black/10">
+                    <ul className="mt-12 divide-y divide-black/10 border-y border-black/10 md:mt-16">
                         {PRINCIPIOS.map(([t, d]) => (
-                            <li key={t} className="grid gap-2 py-7 md:grid-cols-[2fr_3fr] md:gap-10">
-                                <h3 className="text-xl font-bold leading-snug tracking-tight text-black">{t}</h3>
-                                <p className="text-base leading-relaxed text-ink-600">{d}</p>
+                            <li key={t} className="grid gap-3 py-8 md:grid-cols-2 md:items-baseline md:gap-16 md:py-10">
+                                <h3 className="text-2xl font-extrabold leading-tight tracking-tight text-black md:text-[32px]">{t}</h3>
+                                <p className="text-lg leading-relaxed text-ink-600">{d}</p>
                             </li>
                         ))}
                     </ul>
@@ -104,7 +104,7 @@ const Metodologia = () => {
 
             <section className="bg-zinc-50 py-16 md:py-24">
                 <div className="mx-auto grid max-w-[1216px] gap-10 px-5 md:px-6 lg:grid-cols-[4fr_7fr] lg:gap-16">
-                    <div className="lg:sticky lg:top-32 lg:self-start">
+                    <div className="lg:sticky lg:top-40 lg:self-start">
                         <span className="block text-sm font-semibold text-[#00853F]">Os motores</span>
                         <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">A engenharia da venda.</h2>
                         <p className="mt-4 text-lg leading-relaxed text-ink-600">Não vendemos horas de consultoria. Montamos estes quatro motores na sua operação.</p>
@@ -128,7 +128,7 @@ const Metodologia = () => {
             <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
                 <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 50% at 20% 100%, rgba(0,204,106,0.14), transparent 70%)' }} />
                 <div className="relative mx-auto grid max-w-[1216px] gap-10 px-5 md:px-6 lg:grid-cols-[4fr_7fr] lg:gap-16">
-                    <div className="lg:sticky lg:top-32 lg:self-start">
+                    <div className="lg:sticky lg:top-40 lg:self-start">
                         <span className="block text-sm font-semibold text-[#00CC6A]">Ciclo de implementação</span>
                         <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">O que fazemos e o que você recebe em cada etapa.</h2>
                         <p className="mt-4 text-lg leading-relaxed text-ink-300">O ciclo inicial dura 90 dias.</p>
