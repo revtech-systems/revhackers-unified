@@ -122,7 +122,7 @@ export const CasesRow: React.FC = () => (
 );
 
 /** Depoimentos dos clientes, texto literal como já publicado no site atual (revhackers.com.br). O de Daniel Lestinge foi ditado pelo fundador. */
-type Depo = { quote: string; author: string; role: string; image?: string };
+type Depo = { quote: string; author: string; role: string; image?: string; logo?: string; company: string };
 const ORDER = ['fmu-virtual', 'anhembi-morumbi', 'cruzeiro-sul', 'bldn', 'heineken', 'lindoya', 'emagrecentro', 'toefl', 'agence-mr', 'placlux', 'idee'];
 const PHOTOS: Record<string, string> = { 'cruzeiro-sul': '/uploads/oftw/author-cruzeiro-sul.jpg' };
 const LESTINGE: Depo = {
@@ -130,82 +130,123 @@ const LESTINGE: Depo = {
     author: 'Daniel Lestinge',
     role: 'CEO, BlueForecast',
     image: '/uploads/daniel-lestinge.png',
+    company: 'BlueForecast',
 };
 const buildDepos = (): Depo[] => {
     const raw = rawCasesData as unknown as Record<string, { quote?: string; author?: string; role?: string; authorImage?: string }>;
     const list: Depo[] = [];
     ORDER.forEach((k) => {
         const c = raw[k];
-        if (c && c.quote && c.author) list.push({ quote: c.quote, author: c.author, role: c.role || '', image: PHOTOS[k] || c.authorImage });
+        if (c && c.quote && c.author) list.push({ quote: c.quote, author: c.author, role: c.role || '', image: PHOTOS[k] || c.authorImage, logo: (casesData as Record<string, { logo?: string }>)[k]?.logo, company: (casesData as Record<string, { title?: string }>)[k]?.title || '' });
     });
     list.push(LESTINGE);
     return list;
 };
 
-export const ReviewsPlaceholder: React.FC = () => {
+const Heading2: React.FC = () => (
+    <Reveal>
+        <h2 className="mx-auto flex max-w-[760px] flex-wrap items-center justify-center gap-x-3 gap-y-2 text-center font-sans text-[32px] font-semibold leading-tight tracking-tight text-ink-900 md:text-[44px]">
+            <span className="sr-only">O que dizem sobre a RevHackers.</span>
+            <span aria-hidden="true">O que dizem sobre a</span>
+            <img src="/brand/revhackers-wordmark-white.png" alt="" aria-hidden="true" className="h-[0.9em] w-auto brightness-0" />
+        </h2>
+    </Reveal>
+);
+const Who: React.FC<{ d: Depo; dark?: boolean; big?: boolean }> = ({ d, dark, big }) => (
+    <div className="flex items-center gap-4">
+        {d.image ? <img src={d.image} alt={`Foto de ${d.author}`} loading="lazy" className={`${big ? 'h-16 w-16' : 'h-12 w-12'} shrink-0 rounded-full object-cover object-top ring-2 ${dark ? 'ring-[#00CC6A]' : 'ring-ink-200'}`} /> : <span className={`${big ? 'h-16 w-16' : 'h-12 w-12'} shrink-0 rounded-full bg-ink-100`} />}
+        <span className="min-w-0 text-sm">
+            <span className={`block font-semibold ${big ? 'text-base' : ''} ${dark ? 'text-white' : 'text-ink-900'}`}>{d.author}</span>
+            <span className={`block ${dark ? 'text-white/70' : 'text-ink-500'}`}>{d.role}</span>
+        </span>
+    </div>
+);
+const Modal: React.FC<{ d: Depo | null; onClose: () => void }> = ({ d, onClose }) =>
+    d ? (
+        <div className="fixed inset-0 z-[80] flex items-center justify-center bg-black/60 p-5" role="dialog" aria-modal="true" onClick={onClose}>
+            <div className="max-h-[85vh] w-full max-w-[560px] overflow-y-auto rounded-3xl bg-white p-8" onClick={(e) => e.stopPropagation()}>
+                <blockquote className="text-lg leading-relaxed text-ink-800">“{d.quote}”</blockquote>
+                <div className="mt-6 border-t border-ink-200 pt-4"><Who d={d} /></div>
+                <button type="button" onClick={onClose} className="mt-6 h-11 rounded-lg border border-ink-200 px-5 text-sm font-semibold text-ink-900">Fechar</button>
+            </div>
+        </div>
+    ) : null;
+const Chip: React.FC<{ d: Depo; active?: boolean; onClick?: () => void }> = ({ d, active, onClick }) => (
+    <button type="button" onClick={onClick} aria-label={`Depoimento de ${d.author}`} aria-pressed={!!active} className={`flex h-16 items-center justify-center rounded-2xl border bg-white px-3 transition ${active ? 'border-[#00CC6A] ring-2 ring-[#00CC6A]' : 'border-white/10 opacity-60 hover:opacity-100'}`}>
+        {d.logo ? <img src={d.logo} alt="" className="max-h-9 max-w-full object-contain" /> : <span className="text-sm font-semibold text-ink-900">{d.company}</span>}
+    </button>
+);
+
+/** Opção A: painel preto com depoimento em destaque e logos dos clientes como seletor. */
+const ReviewsA: React.FC = () => {
     const depos = React.useMemo(buildDepos, []);
-    const track = React.useRef<HTMLDivElement>(null);
-    const [active, setActive] = React.useState(0);
+    const [i, setI] = React.useState(0);
     const [open, setOpen] = React.useState<Depo | null>(null);
-    const step = () => {
-        const t = track.current;
-        const first = t?.children[0] as HTMLElement | undefined;
-        return first ? first.offsetWidth + 24 : 380;
-    };
-    const go = (d: number) => track.current?.scrollBy({ left: d * step(), behavior: 'smooth' });
-    const onScroll = () => {
-        const t = track.current;
-        if (!t) return;
-        const atEnd = t.scrollLeft + t.clientWidth >= t.scrollWidth - 4;
-        setActive(atEnd ? depos.length - 1 : Math.min(depos.length - 1, Math.round(t.scrollLeft / step())));
-    };
-    const goTo = (i: number) => track.current?.scrollTo({ left: i * step(), behavior: 'smooth' });
+    const d = depos[i];
     return (
         <Section tone="light" className="pt-0">
             <Container>
-                <Reveal>
-                    <h2 className="mx-auto flex max-w-[760px] flex-wrap items-center justify-center gap-x-3 gap-y-2 text-center font-sans text-[32px] font-semibold leading-tight tracking-tight text-ink-900 md:text-[44px]">
-                        <span className="sr-only">O que dizem sobre a RevHackers.</span>
-                        <span aria-hidden="true">O que dizem sobre a</span>
-                        <img src="/brand/revhackers-wordmark-white.png" alt="" aria-hidden="true" className="h-[0.9em] w-auto brightness-0" />
-                    </h2>
-                </Reveal>
-                <div ref={track} onScroll={onScroll} className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
-                    {depos.map((d) => (
-                        <figure key={d.author} className="flex h-[380px] w-[84vw] max-w-[356px] shrink-0 snap-start flex-col rounded-3xl border border-ink-200 p-7 md:w-[356px]">
-                            <blockquote className="line-clamp-[8] text-base leading-relaxed text-ink-800">“{d.quote}”</blockquote>
-                            {d.quote.length > 230 ? (
-                                <button type="button" onClick={() => setOpen(d)} className="mt-3 self-start text-sm font-semibold text-[#00853F]">Ler mais</button>
-                            ) : null}
-                            <figcaption className="mt-auto flex items-center gap-4 border-t border-ink-200 pt-4 text-sm">
-                                {d.image ? <img src={d.image} alt={`Foto de ${d.author}`} loading="lazy" className="h-12 w-12 shrink-0 rounded-full object-cover object-top" /> : <span className="h-12 w-12 shrink-0 rounded-full bg-ink-100" />}
-                                <span className="min-w-0"><span className="block font-semibold text-ink-900">{d.author}</span><span className="block text-ink-500">{d.role}</span></span>
-                            </figcaption>
+                <Heading2 />
+                <div className="mt-10 overflow-hidden rounded-3xl bg-black text-white" style={{ backgroundImage: 'radial-gradient(60% 80% at 50% 0%, rgba(0,204,106,0.14), transparent 70%)' }}>
+                    <div className="flex min-h-[460px] flex-col items-center px-6 pb-8 pt-12 text-center md:min-h-[440px] md:px-16">
+                        <span className="text-6xl font-bold leading-none text-[#00CC6A]" aria-hidden="true">“</span>
+                        <blockquote className="mt-2 line-clamp-[8] max-w-[860px] text-[20px] font-medium leading-snug tracking-tight md:line-clamp-[6] md:text-[28px]">{d.quote}</blockquote>
+                        {d.quote.length > 260 ? <button type="button" onClick={() => setOpen(d)} className="mt-3 text-sm font-semibold text-[#00CC6A]">Ler mais</button> : null}
+                        <div className="mt-auto pt-8"><Who d={d} dark big /></div>
+                    </div>
+                    <div className="grid grid-cols-3 gap-2 border-t border-white/10 p-4 md:grid-cols-6 md:p-6">
+                        {depos.map((x, k) => <Chip key={x.author} d={x} active={k === i} onClick={() => setI(k)} />)}
+                    </div>
+                </div>
+                <div className="mt-5 flex justify-center gap-3">
+                    <button type="button" aria-label="Anterior" onClick={() => setI((i + depos.length - 1) % depos.length)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900"><ArrowRight className="h-4 w-4 rotate-180" strokeWidth={1.75} /></button>
+                    <button type="button" aria-label="Próximo" onClick={() => setI((i + 1) % depos.length)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900"><ArrowRight className="h-4 w-4" strokeWidth={1.75} /></button>
+                </div>
+            </Container>
+            <Modal d={open} onClose={() => setOpen(null)} />
+        </Section>
+    );
+};
+
+/** Opção B: um depoimento grande em destaque e grade de cartões idênticos abaixo. */
+const ReviewsB: React.FC = () => {
+    const depos = React.useMemo(buildDepos, []);
+    const [open, setOpen] = React.useState<Depo | null>(null);
+    const [all, setAll] = React.useState(false);
+    const feat = depos[depos.length - 1];
+    const rest = depos.slice(0, -1);
+    const shown = all ? rest : rest.slice(0, 6);
+    return (
+        <Section tone="light" className="pt-0">
+            <Container>
+                <Heading2 />
+                <div className="mt-10 grid gap-8 rounded-3xl bg-black p-8 text-white md:grid-cols-[1fr_auto] md:p-14" style={{ backgroundImage: 'radial-gradient(60% 80% at 20% 0%, rgba(0,204,106,0.14), transparent 70%)' }}>
+                    <div>
+                        <span className="text-6xl font-bold leading-none text-[#00CC6A]" aria-hidden="true">“</span>
+                        <blockquote className="mt-2 max-w-[760px] text-[22px] font-medium leading-snug tracking-tight md:text-[32px]">{feat.quote}</blockquote>
+                        <div className="mt-8"><Who d={feat} dark big /></div>
+                    </div>
+                </div>
+                <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                    {shown.map((d) => (
+                        <figure key={d.author} className="flex h-[400px] flex-col rounded-3xl border border-ink-200 p-7">
+                            <div className="flex h-10 items-center">{d.logo ? <img src={d.logo} alt={`Logo ${d.company}`} className="max-h-full max-w-[140px] object-contain" /> : null}</div>
+                            <blockquote className="mt-4 line-clamp-[7] text-base leading-relaxed text-ink-800">“{d.quote}”</blockquote>
+                            {d.quote.length > 200 ? <button type="button" onClick={() => setOpen(d)} className="mt-3 self-start text-sm font-semibold text-[#00853F]">Ler mais</button> : null}
+                            <figcaption className="mt-auto border-t border-ink-200 pt-4"><Who d={d} /></figcaption>
                         </figure>
                     ))}
                 </div>
-                <div className="mt-6 flex items-center justify-center gap-4">
-                    <button type="button" aria-label="Anterior" onClick={() => go(-1)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900"><ArrowRight className="h-4 w-4 rotate-180" strokeWidth={1.75} /></button>
-                    <div className="flex items-center gap-2">
-                        {depos.map((d, i) => (
-                            <button key={d.author} type="button" aria-label={`Depoimento ${i + 1}`} onClick={() => goTo(i)} className={`h-2 rounded-full transition-all ${i === active ? 'w-6 bg-[#00CC6A]' : 'w-2 bg-ink-200'}`} />
-                        ))}
-                    </div>
-                    <button type="button" aria-label="Próximo" onClick={() => go(1)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900"><ArrowRight className="h-4 w-4" strokeWidth={1.75} /></button>
-                </div>
+                {!all && rest.length > 6 ? (
+                    <div className="mt-8 flex justify-center"><button type="button" onClick={() => setAll(true)} className="h-11 rounded-lg border border-ink-200 px-6 text-sm font-semibold text-ink-900">Ver todos os depoimentos</button></div>
+                ) : null}
             </Container>
-            {open ? (
-                <div className="fixed inset-0 z-[80] flex items-center justify-center bg-black/60 p-5" role="dialog" aria-modal="true" onClick={() => setOpen(null)}>
-                    <div className="max-h-[85vh] w-full max-w-[560px] overflow-y-auto rounded-3xl bg-white p-8" onClick={(e) => e.stopPropagation()}>
-                        <blockquote className="text-lg leading-relaxed text-ink-800">“{open.quote}”</blockquote>
-                        <div className="mt-6 flex items-center gap-4 border-t border-ink-200 pt-4 text-sm">
-                            {open.image ? <img src={open.image} alt="" className="h-12 w-12 rounded-full object-cover object-top" /> : null}
-                            <span><span className="block font-semibold text-ink-900">{open.author}</span><span className="block text-ink-500">{open.role}</span></span>
-                        </div>
-                        <button type="button" onClick={() => setOpen(null)} className="mt-6 h-11 rounded-lg border border-ink-200 px-5 text-sm font-semibold text-ink-900">Fechar</button>
-                    </div>
-                </div>
-            ) : null}
+            <Modal d={open} onClose={() => setOpen(null)} />
         </Section>
     );
+};
+
+export const ReviewsPlaceholder: React.FC = () => {
+    const b = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('dep') === 'b';
+    return b ? <ReviewsB /> : <ReviewsA />;
 };
