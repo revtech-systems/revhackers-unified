@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Database, Layers, Target, Cpu, Network, Lock, Zap, CheckCircle2 } from 'lucide-react';
-import Header from '@/components/layout/Header';
-import Footer from '@/components/layout/Footer';
+import { Header } from '@/fnhome/components/layout/Header';
+import { Footer } from '@/fnhome/components/layout/Footer';
 import Section from '@/components/ui/Section';
 import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';

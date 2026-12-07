@@ -354,7 +354,7 @@ const FounderVideoWidget = () => {
                 </span>
                 <span className="text-[10px] text-zinc-400 font-medium flex items-center gap-1.5 mt-0.5">
                   <span className="w-2 h-2 rounded-full bg-[#00CC6A] animate-pulse inline-block shrink-0" />
-                  Founder RevHackers • Online
+                  Founder RevHackers
                 </span>
               </div>
             </div>
