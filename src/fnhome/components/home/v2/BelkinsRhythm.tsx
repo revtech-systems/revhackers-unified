@@ -191,7 +191,7 @@ const ReviewsA: React.FC = () => {
                     <div className="flex min-h-[460px] flex-col items-center px-6 pb-8 pt-12 text-center md:min-h-[440px] md:px-16">
                         <span className="text-6xl font-bold leading-none text-[#00CC6A]" aria-hidden="true">“</span>
                         <blockquote className="mt-2 line-clamp-[8] max-w-[860px] text-[20px] font-medium leading-snug tracking-tight md:line-clamp-[6] md:text-[28px]">{d.quote}</blockquote>
-                        {d.quote.length > 260 ? <button type="button" onClick={() => setOpen(d)} className="mt-3 text-sm font-semibold text-[#00CC6A]">Ler mais</button> : null}
+                        {d.quote.length > 170 ? <button type="button" onClick={() => setOpen(d)} className="mt-3 text-sm font-semibold text-[#00CC6A]">Ler mais</button> : null}
                         <div className="mt-auto pt-8"><Who d={d} dark big /></div>
                     </div>
                     <div className="grid grid-cols-3 gap-2 border-t border-white/10 p-4 md:grid-cols-6 md:p-6">
