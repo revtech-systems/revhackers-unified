@@ -5,9 +5,10 @@ import { Container } from '../ui';
 import NewsletterForm from '@/components/shared/NewsletterForm';
 import { Linkedin } from 'lucide-react';
 
-export const Footer = () => {
+export const Footer = ({ dark = false }: { dark?: boolean }) => {
     return (
-        <footer className="bg-surface-1 text-ink-900 pt-24 pb-10 border-t border-ink-100">
+        <footer className={dark ? 'dark-footer bg-black text-white pt-24 pb-10' : 'bg-surface-1 text-ink-900 pt-24 pb-10 border-t border-ink-100'}>
+            {dark && <style dangerouslySetInnerHTML={{ __html: '.dark-footer .text-ink-900{color:#fff}.dark-footer .text-ink-500{color:#a3a3a3}.dark-footer .text-ink-300{color:#737373}.dark-footer .border-ink-100{border-color:#262626}.dark-footer h4{text-transform:none!important;letter-spacing:0!important;font-size:14px!important;font-family:inherit!important}.dark-footer img.brightness-0{filter:none!important}' }} />}
             <Container>
                 <div className="grid grid-cols-1 md:grid-cols-12 gap-16 mb-24">
 
@@ -75,7 +76,7 @@ export const Footer = () => {
                     {/* Newsletter Column (embed GHL existente, inalterado) */}
                     <div className="md:col-span-3">
                         <h4 className="font-bold text-[10px] mb-6 text-ink-900 uppercase tracking-widest font-space">Newsletter</h4>
-                        <NewsletterForm variant="footer" />
+                        <div className={dark ? 'rounded-lg bg-white p-4 text-ink-900' : ''}><NewsletterForm variant="footer" /></div>
                     </div>
 
                 </div>

@@ -1,0 +1,131 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowRight } from 'lucide-react';
+import { Section } from '../../ui/Section';
+import { Container } from '../../ui/Container';
+import { Eyebrow } from '../../ui/Eyebrow';
+import { Heading } from '../../ui/Heading';
+import { Reveal } from '../../ui/Reveal';
+import { FEATURE_GRID } from './FeatureGridV2.data';
+import { casesData } from '../../../../data/cases';
+
+const Placeholder: React.FC<{ label: string; need: string; className?: string }> = ({ label, need, className = '' }) => (
+    <div className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-ink-300 px-6 py-10 text-center ${className}`}>
+        <p className="text-sm font-semibold text-ink-700">{label}</p>
+        <p className="mt-1 max-w-[340px] text-sm text-ink-500">A preencher: {need}</p>
+    </div>
+);
+
+const SERVICES = [
+    { t: 'GTM e ABM', to: '/servicos' },
+    { t: 'Tração e mídia paga', to: '/servicos/tracao' },
+    { t: 'CRM e pipeline', to: '/servicos/crm' },
+    { t: 'Automação e IA', to: '/servicos/automacao' },
+    { t: 'Dados e dashboards', to: '/servicos' },
+    { t: 'Founder-led growth', to: '/servicos' },
+];
+
+/** Bloco "plano de aquisição feito para você": painel do time (espaço marcado) + grade de serviços. */
+export const ServicesBlock: React.FC = () => (
+    <Section tone="light">
+        <Container>
+            <Reveal className="max-w-[760px]">
+                <Eyebrow>Operação feita para você</Eyebrow>
+                <Heading level="section" as="h2" className="mt-4 text-inherit">
+                    Um time da RevHackers dentro da sua operação de ABM.
+                </Heading>
+                <p className="mt-4 text-lg text-ink-600">Estratégia, execução e rotina semanal conduzidas por especialistas, no seu CRM e com a sua aprovação.</p>
+            </Reveal>
+            <div className="mt-12 grid gap-6 md:grid-cols-2">
+                <Placeholder label="Foto real do time RevHackers" need="foto do time em trabalho (autorizada)" className="min-h-[320px] bg-ink-50" />
+                <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                    {SERVICES.map((s) => (
+                        <li key={s.t}>
+                            <Link to={s.to} className="flex h-full items-center justify-between rounded-lg border border-ink-200 px-5 py-5 text-lg font-semibold text-ink-900 transition-colors hover:border-[#00CC6A]">
+                                {s.t}
+                                <ArrowRight className="h-4 w-4 text-ink-400" strokeWidth={1.75} />
+                            </Link>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </Container>
+    </Section>
+);
+
+/** Grade 3x2 "desafios que você nos confia", com as frentes já publicadas. */
+export const ChallengesGrid: React.FC = () => (
+    <Section tone="light" className="pt-0">
+        <Container>
+            <Reveal className="max-w-[760px]">
+                <Heading level="section" as="h2" className="text-inherit">O que você pode nos confiar.</Heading>
+            </Reveal>
+            <div className="mt-10 grid gap-x-10 gap-y-0 md:grid-cols-3">
+                {FEATURE_GRID.slice(0, 6).map((f) => (
+                    <div key={f.id} className="border-t border-ink-200 py-7">
+                        <h3 className="text-xl font-semibold text-ink-900">{f.title}</h3>
+                        <p className="mt-2 text-base leading-relaxed text-ink-600">{f.description}</p>
+                    </div>
+                ))}
+            </div>
+        </Container>
+    </Section>
+);
+
+const CASE_KEYS = ['heineken', 'fmu-virtual', 'cruzeiro-sul'];
+
+/** Cases: logo, título e link. Métricas só entram quando a RH liberar cada medição. */
+export const CasesRow: React.FC = () => (
+    <Section tone="light">
+        <Container>
+            <Reveal className="flex flex-wrap items-end justify-between gap-4">
+                <Heading level="section" as="h2" className="max-w-[640px] text-inherit">Como empresas conduzem ABM com a RevHackers.</Heading>
+                <Link to="/cases" className="text-base font-semibold text-ink-900 underline-offset-4 hover:underline">Ver todos os cases</Link>
+            </Reveal>
+            <div className="mt-10 grid gap-6 md:grid-cols-3">
+                {CASE_KEYS.map((k) => {
+                    const c = (casesData as Record<string, { title: string; category: string; logo: string }>)[k];
+                    if (!c) return null;
+                    return (
+                        <Link key={k} to={`/cases/${k}`} className="flex min-h-[260px] flex-col justify-between rounded-lg border border-ink-200 p-7 transition-colors hover:border-[#00CC6A]">
+                            <div>
+                                <div className="flex h-10 items-center"><img src={c.logo} alt={`Logo ${c.title}`} className="max-h-full max-w-[140px] object-contain" /></div>
+                                <p className="mt-6 text-xl font-semibold text-ink-900">{c.title}</p>
+                                <p className="mt-1 text-sm text-ink-500">{c.category}</p>
+                            </div>
+                            <div className="mt-8 flex items-center justify-between border-t border-ink-200 pt-4 text-sm text-ink-500">
+                                <span>Métrica: a confirmar com o cliente</span>
+                                <span className="flex items-center gap-1 font-semibold text-ink-900">Ler case <ArrowRight className="h-4 w-4" strokeWidth={1.75} /></span>
+                            </div>
+                        </Link>
+                    );
+                })}
+            </div>
+        </Container>
+    </Section>
+);
+
+/** Selos e avaliações: espaço marcado até haver prova real. */
+const QUOTES = ['fmu-virtual', 'cruzeiro-sul', 'bldn'];
+
+/** Depoimentos já publicados no site atual (revhackers.com.br, seção de resultados e cases). */
+export const ReviewsPlaceholder: React.FC = () => (
+    <Section tone="light" className="pt-0">
+        <Container>
+            <Reveal><Heading level="section" as="h2" className="max-w-[640px] text-inherit">O que dizem sobre a RevHackers.</Heading></Reveal>
+            <div className="mt-10 grid gap-6 md:grid-cols-3">
+                {QUOTES.map((k) => {
+                    const c = (casesData as Record<string, { quote?: string; author?: string; role?: string }>)[k];
+                    if (!c || !c.quote) return null;
+                    return (
+                        <figure key={k} className="flex flex-col justify-between rounded-2xl border border-ink-200 p-7">
+                            <blockquote className="text-base leading-relaxed text-ink-800">“{c.quote}”</blockquote>
+                            <figcaption className="mt-6 border-t border-ink-200 pt-4 text-sm"><span className="font-semibold text-ink-900">{c.author}</span><br /><span className="text-ink-500">{c.role}</span></figcaption>
+                        </figure>
+                    );
+                })}
+            </div>
+            <Placeholder label="Notas e avaliações" need="notas verificáveis (Google, G2 etc.), com link da fonte" className="mt-6" />
+        </Container>
+    </Section>
+);

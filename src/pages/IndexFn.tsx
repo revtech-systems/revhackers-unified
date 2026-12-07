@@ -10,6 +10,9 @@ import { WeekV2 } from '@/fnhome/components/home/v2/WeekV2';
 import { IntegrationsFlowV2 } from '@/fnhome/components/home/v2/IntegrationsFlowV2';
 import { BeforeAfterV2 } from '@/fnhome/components/home/v2/BeforeAfterV2';
 import { FaqV2 } from '@/fnhome/components/home/v2/FaqV2';
+import { ServicesBlock, ChallengesGrid, CasesRow, ReviewsPlaceholder } from '@/fnhome/components/home/v2/BelkinsRhythm';
+import { JourneyBlock, DifferenceCards } from '@/fnhome/components/home/v2/JourneyBlock';
+import { StackStrip, CasesCarousel, ContentRow } from '@/fnhome/components/home/v2/BelkinsExtra';
 import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
 
 /**
@@ -17,6 +20,7 @@ import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
  * Mesma ordem de seções da home Funnels; sem números, selos ou depoimentos sem prova.
  */
 const IndexFn = () => {
+  const bk = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('hero') === 'b';
   return (
     <div className="min-h-screen bg-white">
       <SEO
@@ -34,17 +38,29 @@ const IndexFn = () => {
       <Header />
       <main>
         <HeroV2 />
+        {bk ? (<>
+          <JourneyBlock />
+          <ServicesBlock />
+          <ChallengesGrid />
+          <DifferenceCards />
+          <WeekV2 />
+          <CasesCarousel />
+          <ReviewsPlaceholder />
+          <ContentRow />
+        </>) : (<>
         <ProofV2 />
         <PillarsV2 />
         <FeatureGridV2 />
         <TeamsV2 />
         <WeekV2 />
+        </>)}
         <IntegrationsFlowV2 />
         <BeforeAfterV2 />
         <FaqV2 />
         <FinalCtaV2 />
+      {bk && <StackStrip />}
       </main>
-      <Footer />
+      <Footer dark={bk} />
     </div>
   );
 };
