@@ -52,11 +52,6 @@ export const PillarFlow: React.FC<{ id: string; label: string }> = ({ id, label 
     return (
         <div ref={ref} className="overflow-hidden rounded-md border border-ink-800 bg-[#111111]" role="img" aria-label={label}>
             <div className="flex items-center justify-between border-b border-ink-800 px-4 py-2.5">
-                <div className="flex gap-1.5" aria-hidden="true">
-                    <span className="h-2 w-2 rounded-full bg-ink-800" />
-                    <span className="h-2 w-2 rounded-full bg-ink-800" />
-                    <span className="h-2 w-2 rounded-full bg-ink-800" />
-                </div>
                 <span className="text-xs text-ink-300">Como conduzimos, exemplo ilustrativo</span>
             </div>
             <div className="flex flex-col px-5 py-6 md:px-10 md:py-8" aria-hidden="true">

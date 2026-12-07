@@ -48,11 +48,6 @@ export const CadenceFlow: React.FC = () => {
     return (
         <div ref={ref} className="overflow-hidden rounded-md border border-ink-800 bg-[#111111]">
             <div className="flex items-center justify-between gap-4 border-b border-ink-800 px-4 py-2.5">
-                <div className="flex items-center gap-1.5" aria-hidden="true">
-                    <span className="h-2 w-2 rounded-full bg-ink-800" />
-                    <span className="h-2 w-2 rounded-full bg-ink-800" />
-                    <span className="h-2 w-2 rounded-full bg-ink-800" />
-                </div>
                 <span className="truncate text-xs text-ink-300">Entregável: cadência ABM instalada no seu CRM</span>
                 <span className="hidden text-xs text-ink-300 sm:block">exemplo ilustrativo</span>
             </div>
