@@ -50,7 +50,7 @@ export interface CaseStudy {
 }
 
 // Combine all cases into a single object
-export const casesData: Record<string, CaseStudy> = {
+const rawCases: Record<string, CaseStudy> = {
   "heineken": heinekenCase,
   "lindoya": lindoyaCase,
   "fmu-virtual": fmuVirtualCase,
@@ -71,5 +71,30 @@ export const casesData: Record<string, CaseStudy> = {
   "bldn": bldnCase,
   "innova-steel": innovaSteelCase
 };
+
+/**
+ * Pré-produção: resultados numéricos de cases ainda sem prova/liberação do cliente não são exibidos.
+ * Remove métricas, lista de resultados, depoimentos e qualquer frase com percentual, múltiplo ou valor em R$.
+ * Para voltar a exibir um número, ele precisa de fonte e liberação (campos period/source).
+ */
+const NUM = /\d+([.,]\d+)?\s?(%|x\b|M\b|mil\b)|R\$|\bROI\b|\bROAS\b/i;
+const clean = (t?: string) => {
+  if (!t) return t;
+  return t.split('\n\n').map((par) => par.split(/(?<=[.!?])\s+/).filter((x) => !NUM.test(x)).join(' ')).filter(Boolean).join('\n\n');
+};
+export const casesData: Record<string, CaseStudy> = Object.fromEntries(
+  Object.entries(rawCases).map(([k, c]) => [k, {
+    ...c,
+    metrics: [],
+    results: [],
+    quote: c.quote && NUM.test(c.quote) ? undefined : c.quote,
+    author: c.quote && NUM.test(c.quote) ? undefined : c.author,
+    role: c.quote && NUM.test(c.quote) ? undefined : c.role,
+    challenge: clean(c.challenge) || '',
+    solution: clean(c.solution) || '',
+    description: clean(c.description),
+    preview_description: clean((c.preview_description || '').replace(/^[^:]+:\s*/, '')) || c.category,
+  }])
+);
 
 export type CaseStudyKey = keyof typeof casesData;
