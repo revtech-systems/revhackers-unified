@@ -220,10 +220,10 @@ const ReviewsB: React.FC = () => {
         <Section tone="light" className="pt-0">
             <Container>
                 <Heading2 />
-                <div className="mt-10 grid gap-8 rounded-3xl bg-black p-8 text-white md:grid-cols-[1fr_auto] md:p-14" style={{ backgroundImage: 'radial-gradient(60% 80% at 20% 0%, rgba(0,204,106,0.14), transparent 70%)' }}>
+                <div className="mt-10 rounded-3xl bg-black p-8 text-white md:p-14" style={{ backgroundImage: 'radial-gradient(60% 80% at 20% 0%, rgba(0,204,106,0.14), transparent 70%)' }}>
                     <div>
                         <span className="text-6xl font-bold leading-none text-[#00CC6A]" aria-hidden="true">“</span>
-                        <blockquote className="mt-2 max-w-[760px] text-[22px] font-medium leading-snug tracking-tight md:text-[32px]">{feat.quote}</blockquote>
+                        <blockquote className="mt-2 max-w-[900px] text-[22px] font-medium leading-snug tracking-tight md:text-[32px]">{feat.quote}</blockquote>
                         <div className="mt-8"><Who d={feat} dark big /></div>
                     </div>
                 </div>
