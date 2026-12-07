@@ -7,7 +7,8 @@ import DOMPurify from 'dompurify';
 import Section from '@/components/ui/Section';
 import { Input } from '@/components/ui/input';
 import SEO from '@/components/shared/SEO';
-import DarkHeroSection from '@/components/shared/DarkHeroSection';
+import { PageHero } from '@/fnhome/components/home/v2/PageHero';
+import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
 import { removeEmojis } from '@/utils/stringUtils';
 import { materialsData } from '@/data/materialsData';
 
@@ -67,86 +68,69 @@ const Materiais = () => {
           { name: "Materiais", url: "https://revhackers.com.br/materiais" }
         ]}
       />
-      <DarkHeroSection
-        eyebrow="Materiais"
-        title={
-          <>
-            Implemente os melhores frameworks de{' '}
-            <span className="text-[#00CC6A]">Growth, GTM Engineering e ABM + IA</span> na sua operação.
-          </>
-        }
-        subtitle="Blueprints de arquitetura, scripts de automação e templates de Go-To-Market prontos para rodar no seu CRM hoje."
-        searchPlaceholder="BUSCAR MATERIAIS..."
-        searchQuery={searchQuery}
-        onSearchChange={setSearchQuery}
-        categories={categories}
-        activeCategory={activeCategory}
-        onCategoryChange={setActiveCategory}
+      <PageHero
+        compact
+        title={<>Frameworks e playbooks para <span className="text-[#00CC6A]">rodar a sua operação de receita</span>.</>}
+        sub="Guias, frameworks e templates de GTM prontos para aplicar no seu CRM."
+        cta={null}
       />
 
-      {/* Content Section (White Background) */}
-      <section className="bg-white min-h-screen relative pb-24">
-        
-
-        <div className="container-custom relative z-10 pt-12">
+      <section className="bg-white pb-20 pt-10 md:pt-14">
+        <div className="mx-auto max-w-[1216px] px-5 md:px-6">
+          <div className="flex flex-col gap-4 pb-8 lg:flex-row lg:items-center lg:justify-between">
+            <div className="flex flex-wrap gap-2">
+              {categories.map((c) => (
+                <button
+                  key={c}
+                  type="button"
+                  aria-pressed={activeCategory === c}
+                  onClick={() => setActiveCategory(c)}
+                  className={`rounded-full border px-4 py-2 text-sm transition-colors ${activeCategory === c ? 'border-[#00CC6A] bg-[#00CC6A]/10 text-black' : 'border-black/10 text-ink-600 hover:border-black/30 hover:text-black'}`}
+                >
+                  {c}
+                </button>
+              ))}
+            </div>
+            <input
+              type="search"
+              aria-label="Buscar materiais"
+              placeholder="Buscar materiais"
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="h-11 w-full rounded-full border border-black/10 bg-white px-5 text-sm text-black outline-none placeholder:text-ink-400 focus:border-black/40 lg:w-64"
+            />
+          </div>
 
           {filteredMaterials.length === 0 ? (
-            <div className="text-center py-20 border border-dashed border-zinc-200 bg-zinc-50/50 max-w-2xl mx-auto">
-              <div className="mx-auto w-16 h-16 bg-zinc-100 rounded-lg flex items-center justify-center mb-6">
-                <BookOpen className="h-8 w-8 text-zinc-300" />
-              </div>
-              <h3 className="text-base md:text-lg font-bold text-zinc-900">Nenhum material encontrado</h3>
-              <p className="text-zinc-500 text-xxs font-bold uppercase tracking-tight">Tente ajustar seus termos de busca.</p>
-              <Button
-                variant="link"
-                className="text-black uppercase text-xxs font-bold tracking-tight mt-6 hover:text-revgreen transition-colors"
-                onClick={() => { setSearchQuery(''); setActiveCategory('Todos'); }}
-              >
+            <div className="mx-auto max-w-2xl rounded-3xl border border-black/10 py-16 text-center">
+              <h3 className="text-lg font-bold text-black">Nenhum material encontrado</h3>
+              <p className="mt-2 text-ink-600">Tente ajustar os termos da busca.</p>
+              <button type="button" className="mt-5 text-sm font-semibold text-black underline" onClick={() => { setSearchQuery(''); setActiveCategory('Todos'); }}>
                 Limpar filtros
-              </Button>
+              </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {filteredMaterials.map((material) => {
-                const type = material.type || "Geral";
-                const IconComponent = IconMap[type] || FileText;
-                const title = material.title || "Sem título";
-
+                const title = material.title || 'Sem título';
                 return (
                   <Link
                     key={material.slug}
                     to={`/materiais/${material.slug}`}
-                    className="group rounded-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900 focus-visible:ring-offset-2"
+                    className="group flex h-full flex-col rounded-3xl border border-black/10 bg-white p-6 transition-colors hover:border-black/30 md:p-7"
                     aria-label={`${title}: acessar material`}
                   >
-                    <article className="h-full flex flex-col p-8 rounded-xl border border-zinc-200 bg-white shadow-sm hover:-translate-y-1 transition-all duration-500 relative cursor-pointer">
-                      <div className="flex justify-between items-start mb-4">
-                        <span className="text-2xs font-bold uppercase tracking-tight text-black bg-white px-2 py-1 rounded-sm border border-zinc-200">
-                          {type}
-                        </span>
-                        <IconComponent aria-hidden="true" className="h-5 w-5 text-zinc-200 group-hover:text-black transition-all duration-500" />
-                      </div>
-
-                      <p className="text-2xs font-bold uppercase tracking-tight text-zinc-500 mb-2">
-                        {material.category || 'Material'} · Gratuito
-                      </p>
-
-                      <h3
-                        className="text-base md:text-lg font-bold text-zinc-900 mb-3"
-                        dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(removeEmojis(title)) }}
-                      ></h3>
-
-                      <p className="text-sm text-zinc-600 font-normal leading-relaxed mb-8 flex-1 line-clamp-3">
-                        {truncateWords(plainText(material.description || ''))}
-                      </p>
-
-                      <div className="mt-auto pt-6 border-t border-zinc-50 flex items-center justify-between">
-                        <span className="text-xxs font-bold text-black uppercase tracking-tight transition-all flex items-center group-hover:gap-2">
-                          Acessar material
-                          <ArrowRight className="ml-2 h-3 w-3 transition-all" />
-                        </span>
-                      </div>
-                    </article>
+                    <p className="text-sm font-medium text-[#00995a]">{material.type || 'Material'}</p>
+                    <h3
+                      className="mt-3 text-[21px] font-bold leading-snug tracking-tight text-black"
+                      dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(removeEmojis(title)) }}
+                    />
+                    <p className="mt-3 line-clamp-3 flex-1 text-base text-ink-600">
+                      {truncateWords(plainText(material.description || ''))}
+                    </p>
+                    <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-black">
+                      Acessar material <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" strokeWidth={1.75} />
+                    </span>
                   </Link>
                 );
               })}
@@ -155,36 +139,7 @@ const Materiais = () => {
         </div>
       </section>
 
-      {/* 3. CTA Footer, dois caminhos honestos: implementar sozinho ou auditar */}
-      <div className="py-20 bg-white border-t border-zinc-200/80">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-            <div className="max-w-2xl text-center md:text-left space-y-2">
-              <h2 className="text-zinc-900 text-2xl sm:text-3xl font-extrabold tracking-tight">
-                Vai implementar sozinho ou quer a auditoria da operação?
-              </h2>
-              <p className="text-zinc-500 text-sm md:text-base leading-relaxed">
-                Os materiais acima são para execução própria. Se preferir, nossa engenharia audita seu funil e mostra onde a operação perde receita antes de qualquer contratação.
-              </p>
-            </div>
-            <div className="flex-shrink-0 flex flex-col sm:flex-row md:flex-col lg:flex-row gap-3">
-              <Button
-                size="lg"
-                onClick={() => navigate('/booking')}
-              >
-                Auditar Minha Operação →
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                onClick={() => navigate('/metodologia')}
-              >
-                Ver metodologia
-              </Button>
-            </div>
-          </div>
-        </div>
-      </div>
+      <FinalCtaV2 />
     </PageLayout>
   );
 };

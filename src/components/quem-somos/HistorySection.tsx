@@ -1,67 +1,26 @@
-
-import React from 'react';
-
-const HistorySection = () => {
-  return (
-    <section className="py-24 md:py-32 bg-white overflow-hidden">
-      <div className="container-custom">
-        {/* Compact Header - Definitive Surgical Scale */}
-        <div className="max-w-6xl mx-auto mb-20 md:mb-24">
-          <div className="flex flex-col items-center gap-8 text-center">
-            <div className="space-y-6">
-              <div className="flex items-center justify-center gap-3">
-                <span className="text-revgreen text-xs">•</span>
-                <span className="font-sans text-xs text-zinc-400 uppercase tracking-wider font-bold">
-                  ENGENHARIA DE GTM
-                </span>
-              </div>
-              <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-black leading-[0.85] mb-6">
-                ARQUITETURA <br />
-                DE RECEITA<span className="text-revgreen">.</span>
-              </h2>
-            </div>
-            <div className="max-w-2xl animate-fade-in [animation-delay:200ms]">
-              <p className="text-xl md:text-2xl text-zinc-900 font-bold tracking-tight leading-[1.1]">
-                Substituímos o "achismo" por uma estrutura de vendas previsível e automatizada.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        {/* Narrative Flow - Definitive Lab Style */}
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-px bg-zinc-100 border border-zinc-100">
-            {/* Era 01 */}
-            <div className="bg-white p-12 space-y-8 animate-fade-in [animation-delay:400ms] group hover:bg-zinc-50 transition-colors duration-500">
-              <div className="flex justify-between items-start">
-                <span className="text-xs font-sans text-zinc-400 font-bold uppercase tracking-wider">
-                  01. Origem
-                </span>
-                <div className="w-1.5 h-1.5 bg-[#00CC6A] rounded-full" />
-              </div>
-              <p className="text-zinc-600 text-base leading-relaxed font-normal">
-                Nascemos como <span className="text-black font-bold">GrowthAG</span>. Percebemos cedo que vaidade e métrica de fachada não sustentam operações sérias. Onde o mercado via criatividade, instalamos processos.
-              </p>
-            </div>
-
-            {/* Era 02 */}
-            <div className="bg-white p-12 space-y-6 animate-fade-in [animation-delay:600ms] group hover:bg-zinc-50 transition-colors duration-500">
-              <div className="flex justify-between items-start">
-                <span className="text-xs font-sans text-zinc-400 font-bold uppercase tracking-wider">
-                  02. Evolução
-                </span>
-                <div className="w-1.5 h-1.5 bg-[#00CC6A] rounded-full" />
-              </div>
-              <p className="text-zinc-600 text-base leading-relaxed font-normal">
-                Evoluímos para a <span className="text-black font-bold">RevHackers</span>. Deixamos de ser agência para ser laboratório. Hoje, instalamos a arquitetura de receita que suporta o próximo nível de escala B2B.
-              </p>
-            </div>
-          </div>
-        </div>
-
+const HistorySection = () => (
+  <section className="bg-white py-16 md:py-24">
+    <div className="mx-auto max-w-[1216px] px-5 md:px-6">
+      <div className="mx-auto max-w-[760px] text-center">
+        <span className="block text-sm font-semibold text-[#00853F]">Nossa história</span>
+        <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">Arquitetura de receita no lugar do achismo.</h2>
+        <p className="mt-5 text-lg leading-relaxed text-ink-600">Substituímos o "achismo" por uma estrutura de vendas previsível e automatizada.</p>
       </div>
-    </section>
-  );
-};
+      <div className="mt-12 grid gap-5 md:mt-16 md:grid-cols-2">
+        {[
+          { n: 'Origem', t: <>Nascemos como <strong className="text-black">GrowthAG</strong>. Percebemos cedo que vaidade e métrica de fachada não sustentam operações sérias. Onde o mercado via criatividade, instalamos processos.</> },
+          { n: 'Evolução', t: <>Evoluímos para a <strong className="text-black">RevHackers</strong>. Deixamos de ser agência para ser laboratório. Hoje, instalamos a arquitetura de receita que suporta o próximo nível de escala B2B.</> },
+        ].map((c, i) => (
+          <div key={c.n} className="relative overflow-hidden rounded-3xl border border-black/10 bg-white p-8 md:p-10">
+            <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(45% 60% at 100% 0%, rgba(0,204,106,0.07), transparent 70%)' }} />
+            <span className="relative inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#00CC6A] text-sm font-semibold text-black">{i + 1}</span>
+            <h3 className="relative mt-5 text-2xl font-bold tracking-tight text-black">{c.n}</h3>
+            <p className="relative mt-3 text-lg leading-relaxed text-ink-600">{c.t}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+);
 
 export default HistorySection;

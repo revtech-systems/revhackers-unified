@@ -44,8 +44,8 @@ const QuemSomos = () => {
         <ValuesSection />
 
         {/* Booking Widget Section, Fundo 100% Branco Puro */}
-        <section className="py-20 bg-white border-t border-zinc-200/80">
-          <div className="max-w-4xl mx-auto px-6">
+        <section className="bg-white pb-20 pt-4 md:pb-24">
+          <div className="mx-auto max-w-4xl px-5">
             <GhlBookingEmbed calendarId={GHL_CALENDARS.diagnostico} title="Agendar diagnóstico" />
           </div>
         </section>

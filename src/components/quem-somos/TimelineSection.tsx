@@ -35,59 +35,22 @@ const TimelineSection = () => {
   ];
 
   return (
-    <section className="py-24 md:py-48 bg-white overflow-hidden border-y border-zinc-100">
-      <div className="container-custom">
-        <div className="max-w-6xl mx-auto mb-32">
-          <div className="flex flex-col items-center gap-8 text-center">
-            <div className="space-y-6">
-              <div className="flex items-center justify-center gap-3">
-                <div className="w-1 h-1 bg-black rounded-full" />
-                <span className="font-sans text-xs text-zinc-400 uppercase tracking-wider font-bold">
-                  Jornada & Trajetória
-                </span>
-              </div>
-              <h2 className="text-2xl md:text-3xl font-bold text-black tracking-tight leading-[0.85]">
-                JORNADA <br />
-                EVOLUTIVA<span className="text-revgreen">.</span>
-              </h2>
-            </div>
-            <p className="text-lg text-zinc-500 max-w-md font-medium tracking-tight leading-relaxed">
-              De Agência Local para um Ecossistema de Inteligência Integrada.
-            </p>
-          </div>
+    <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(50% 50% at 80% 100%, rgba(0,204,106,0.12), transparent 70%)' }} />
+      <div className="relative mx-auto max-w-[1216px] px-5 md:px-6">
+        <div className="mx-auto max-w-[760px] text-center">
+          <span className="block text-sm font-semibold text-[#00CC6A]">Trajetória</span>
+          <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">De agência local a um ecossistema integrado.</h2>
         </div>
-
-        <div className="space-y-24 relative max-w-6xl mx-auto">
-          {/* Vertical Technical Line */}
-          <div className="absolute left-0 bottom-0 top-0 w-px bg-zinc-100" />
-
-          {timelineEvents.map((event, index) => (
-            <div key={index} className="relative pl-12 group">
-              {/* Year Marker */}
-              <div className="absolute left-0 -translate-x-1/2 top-1.5 flex flex-col items-center">
-                <div className="w-3 h-3 bg-black rounded-full border-4 border-white shadow-[0_0_0_1px_rgba(0,0,0,0.1)] group-hover:bg-revgreen transition-colors" />
-              </div>
-
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                <div className="lg:col-span-2">
-                  <span className="text-2xl md:text-3xl font-bold text-black tracking-tight leading-none">
-                    {event.year}
-                  </span>
-                </div>
-                <div className="lg:col-span-10">
-                  <div className="p-8 border border-zinc-100 rounded-none bg-white hover:border-black transition-all duration-500">
-                    <h3 className="text-sm font-sans font-bold text-zinc-400 uppercase tracking-wider mb-4">
-                      PROTOCOL :: {event.title}
-                    </h3>
-                    <p className="text-zinc-600 font-medium leading-relaxed text-base max-w-3xl">
-                      {event.description}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <ol className="relative mt-12 grid gap-4 md:mt-16 md:grid-cols-2 lg:grid-cols-3">
+          {timelineEvents.map((event) => (
+            <li key={event.year} className="rounded-3xl border border-white/10 bg-white/[0.03] p-7">
+              <span className="text-3xl font-bold tracking-tight text-[#00CC6A]">{event.year}</span>
+              <h3 className="mt-3 text-xl font-bold text-white">{event.title}</h3>
+              <p className="mt-2 text-base leading-relaxed text-ink-300">{event.description}</p>
+            </li>
           ))}
-        </div>
+        </ol>
       </div>
     </section>
   );

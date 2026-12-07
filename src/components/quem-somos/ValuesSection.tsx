@@ -1,5 +1,4 @@
 
-import { CheckCircle } from 'lucide-react';
 
 interface ValueItem {
   title: string;
@@ -35,48 +34,18 @@ const ValuesSection = () => {
   ];
 
   return (
-    <section className="py-24 md:py-48 bg-white">
-      <div className="container-custom">
-        <div className="max-w-6xl mx-auto mb-32">
-          <div className="flex flex-col items-center gap-8 text-center">
-            <div className="space-y-6">
-              <div className="flex items-center justify-center gap-3">
-                <div className="w-1 h-1 bg-black rounded-full" />
-                <span className="font-sans text-xs text-zinc-400 uppercase tracking-wider font-bold">
-                  Nossos Princípios
-                </span>
-              </div>
-              <h2 className="text-2xl md:text-3xl font-bold text-black tracking-tight leading-[0.85]">
-                NOSSOS <br />
-                VALORES<span className="text-revgreen">.</span>
-              </h2>
-            </div>
-            <p className="text-lg text-zinc-500 max-w-md font-medium tracking-tight leading-relaxed">
-              Princípios que guiam nossa atuação e nosso compromisso inegociável.
-            </p>
-          </div>
+    <section className="bg-white py-16 md:py-24">
+      <div className="mx-auto max-w-[1216px] px-5 md:px-6">
+        <div className="mx-auto max-w-[760px] text-center">
+          <span className="block text-sm font-semibold text-[#00853F]">Princípios</span>
+          <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">O que guia a nossa atuação.</h2>
         </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-zinc-100 border border-zinc-100 max-w-7xl mx-auto shadow-sm shadow-zinc-200/50">
+        <div className="mt-12 grid gap-4 md:mt-16 md:grid-cols-2 lg:grid-cols-3">
           {values.map((value, index) => (
-            <div
-              key={index}
-              className="p-12 bg-white hover:bg-zinc-50 transition-all duration-500 group"
-            >
-              <div className="space-y-12">
-                <div className="flex justify-between items-center text-xxs font-sans text-zinc-300 font-bold tracking-wider uppercase">
-                  <span>PR_VAL.{index + 1}</span>
-                  <CheckCircle className="h-4 w-4 text-zinc-100 group-hover:text-revgreen transition-colors" />
-                </div>
-                <div className="space-y-4">
-                  <h3 className="text-2xl font-bold text-black tracking-tight leading-none uppercase italic">
-                    {value.title}
-                  </h3>
-                  <p className="text-zinc-500 leading-relaxed text-sm font-medium">
-                    {value.description}
-                  </p>
-                </div>
-              </div>
+            <div key={value.title} className="rounded-3xl border border-black/10 bg-white p-7">
+              <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-black text-xs font-semibold text-[#00CC6A]">{index + 1}</span>
+              <h3 className="mt-5 text-xl font-bold tracking-tight text-black">{value.title}</h3>
+              <p className="mt-2 text-base leading-relaxed text-ink-600">{value.description}</p>
             </div>
           ))}
         </div>
