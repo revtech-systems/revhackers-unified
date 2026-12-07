@@ -25,29 +25,40 @@ const SERVICES = [
     { t: 'Founder-led growth', to: '/servicos' },
 ];
 
-/** Bloco "plano de aquisição feito para você": painel do time (espaço marcado) + grade de serviços. */
+/** Operação feita para você: painel preto com gradiente verde, lista de frentes em linhas finas e imagem ambiente (duotone). */
 export const ServicesBlock: React.FC = () => (
     <Section tone="light">
         <Container>
-            <Reveal className="max-w-[760px]">
-                <Eyebrow>Operação feita para você</Eyebrow>
-                <Heading level="section" as="h2" className="mt-4 text-inherit">
-                    Um time da RevHackers dentro da sua operação de ABM.
-                </Heading>
-                <p className="mt-4 text-lg text-ink-600">Estratégia, execução e rotina semanal conduzidas por especialistas, no seu CRM e com a sua aprovação.</p>
-            </Reveal>
-            <div className="mt-12 grid gap-6 md:grid-cols-2">
-                <Placeholder label="Foto real do time RevHackers" need="foto do time em trabalho (autorizada)" className="min-h-[320px] bg-ink-50" />
-                <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                    {SERVICES.map((s) => (
-                        <li key={s.t}>
-                            <Link to={s.to} className="flex h-full items-center justify-between rounded-lg border border-ink-200 px-5 py-5 text-lg font-semibold text-ink-900 transition-colors hover:border-[#00CC6A]">
-                                {s.t}
-                                <ArrowRight className="h-4 w-4 text-ink-400" strokeWidth={1.75} />
-                            </Link>
-                        </li>
-                    ))}
-                </ul>
+            <div className="relative overflow-hidden rounded-3xl bg-black px-6 py-12 text-white md:px-14 md:py-16">
+                <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(70% 80% at 100% 0%, rgba(0,204,106,0.30) 0%, rgba(0,204,106,0.06) 45%, transparent 70%), radial-gradient(50% 60% at 0% 100%, rgba(0,204,106,0.14) 0%, transparent 70%)' }} />
+                <div className="relative grid gap-10 md:grid-cols-2 md:gap-14">
+                    <div>
+                        <Reveal>
+                            <Eyebrow>Operação feita para você</Eyebrow>
+                            <Heading level="section" as="h2" className="mt-4 text-inherit">
+                                A RevHackers dentro da sua operação de ABM, com agentes de IA.
+                            </Heading>
+                            <p className="mt-4 text-lg text-ink-300">Estratégia, execução e rotina semanal no seu CRM, conduzidas pelo fundador com agentes de IA e com a sua aprovação.</p>
+                        </Reveal>
+                        <ul className="mt-8">
+                            {SERVICES.map((s) => (
+                                <li key={s.t}>
+                                    <Link to={s.to} className="group flex items-center justify-between border-t border-white/15 py-4 text-lg font-semibold transition-colors hover:text-[#00CC6A]">
+                                        {s.t}
+                                        <ArrowRight className="h-4 w-4 text-ink-500 transition-transform group-hover:translate-x-1 group-hover:text-[#00CC6A]" strokeWidth={1.75} />
+                                    </Link>
+                                </li>
+                            ))}
+                            <li className="border-t border-white/15" />
+                        </ul>
+                    </div>
+                    <figure className="relative min-h-[320px] overflow-hidden rounded-2xl md:min-h-[460px]">
+                        <img src="/images/ambient-pexels-8037019.jpg" alt="" loading="lazy" className="absolute inset-0 h-full w-full object-cover grayscale contrast-125 brightness-110" />
+                        <div className="absolute inset-0 mix-blend-multiply" style={{ background: 'linear-gradient(160deg, #00CC6A 0%, #04331c 70%, #000 100%)' }} />
+                        <div className="absolute inset-0" style={{ background: 'linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 55%)' }} />
+                        <figcaption className="absolute bottom-3 left-4 right-4 text-[11px] text-white/60">Imagem ilustrativa. Foto: SHVETS production, Pexels.</figcaption>
+                    </figure>
+                </div>
             </div>
         </Container>
     </Section>
@@ -57,16 +68,20 @@ export const ServicesBlock: React.FC = () => (
 export const ChallengesGrid: React.FC = () => (
     <Section tone="light" className="pt-0">
         <Container>
-            <Reveal className="max-w-[760px]">
-                <Heading level="section" as="h2" className="text-inherit">O que você pode nos confiar.</Heading>
-            </Reveal>
-            <div className="mt-10 grid gap-x-10 gap-y-0 md:grid-cols-3">
-                {FEATURE_GRID.slice(0, 6).map((f) => (
-                    <div key={f.id} className="border-t border-ink-200 py-7">
-                        <h3 className="text-xl font-semibold text-ink-900">{f.title}</h3>
-                        <p className="mt-2 text-base leading-relaxed text-ink-600">{f.description}</p>
-                    </div>
-                ))}
+            <div className="relative overflow-hidden rounded-3xl bg-black px-6 py-12 text-white md:px-14 md:py-16">
+                <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 70% at 0% 0%, rgba(0,204,106,0.26) 0%, transparent 65%), radial-gradient(40% 50% at 100% 100%, rgba(0,204,106,0.12) 0%, transparent 70%)' }} />
+                <Reveal className="relative max-w-[760px]">
+                    <Heading level="section" as="h2" className="text-inherit">O que você pode nos confiar.</Heading>
+                </Reveal>
+                <div className="relative mt-10 grid gap-x-12 md:grid-cols-3">
+                    {FEATURE_GRID.slice(0, 6).map((f, i) => (
+                        <div key={f.id} className="border-t border-white/15 py-7">
+                            <p className="text-sm font-semibold text-[#00CC6A]">{String(i + 1).padStart(2, '0')}</p>
+                            <h3 className="mt-2 text-xl font-semibold">{f.title}</h3>
+                            <p className="mt-2 text-base leading-relaxed text-ink-300">{f.description}</p>
+                        </div>
+                    ))}
+                </div>
             </div>
         </Container>
     </Section>

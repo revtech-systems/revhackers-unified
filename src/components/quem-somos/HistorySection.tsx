@@ -40,7 +40,7 @@ const HistorySection = () => {
                 <div className="w-1.5 h-1.5 bg-[#00CC6A] rounded-full" />
               </div>
               <p className="text-zinc-600 text-base leading-relaxed font-normal">
-                Nascemos como <span className="text-black font-bold">GrowthAG</span>. Percebemos cedo que "vibe code" e vaidade não sustentam operações sérias. Onde o mercado via criatividade, instalamos processos.
+                Nascemos como <span className="text-black font-bold">GrowthAG</span>. Percebemos cedo que vaidade e métrica de fachada não sustentam operações sérias. Onde o mercado via criatividade, instalamos processos.
               </p>
             </div>
 
@@ -66,7 +66,7 @@ const HistorySection = () => {
           </span>
           <div className="flex gap-8">
             <span className="text-3xs font-sans font-bold uppercase tracking-wider">LATENCY: NULL</span>
-            <span className="text-3xs font-sans font-bold uppercase tracking-wider">SYNC: 2026.RH</span>
+            <span className="text-3xs font-sans font-bold uppercase tracking-wider">SYNC: 2026.REVHACKERS</span>
           </div>
         </div>
       </div>

@@ -23,31 +23,13 @@ export const HeroV2: React.FC = () => {
                     <Heading
                         level="display"
                         as="h1"
-                        className="text-inherit text-[38px] font-extrabold leading-[1.12] tracking-[0] md:text-[50px] md:leading-[1.12]"
+                        className="text-inherit text-[32px] font-extrabold leading-[1.15] tracking-[0] md:text-[50px] md:leading-[1.12]"
                     >
                         {variant === 'b' ? (<>
-                        <span className="sr-only">Mais reuniões com as contas que importam, em 90 dias.</span>
-                        <span className="hidden md:block" aria-hidden="true">
-                            <span className="block">Mais reuniões com as contas</span>
-                            <span className="block">que importam, em <span className="text-[#00CC6A]">90 dias</span>.</span>
-                        </span>
-                        <span className="block md:hidden" aria-hidden="true">
-                            <span className="block text-[36px]">Mais reuniões com</span>
-                            <span className="block text-[36px]">as contas que</span>
-                            <span className="block text-[36px]">importam, em</span>
-                            <span className="block text-[36px]"><span className="text-[#00CC6A]">90 dias</span>.</span>
-                        </span></>) : (<>
-                    <span className="sr-only">Sua máquina de prospecção ABM com IA, rodando em 90 dias.</span>
-                        <span className="hidden md:block" aria-hidden="true">
-                            <span className="block">Sua máquina de prospecção ABM com IA,</span>
-                            <span className="block">rodando em <span className="text-[#00CC6A]">90 dias</span>.</span>
-                        </span>
-                        <span className="block md:hidden" aria-hidden="true">
-                            <span className="block text-[38px]">Sua máquina de</span>
-                            <span className="block text-[34px]">prospecção ABM</span>
-                            <span className="block text-[30px]">com IA, rodando</span>
-                            <span className="block text-[26px]">em <span className="text-[#00CC6A]">90 dias</span>.</span>
-                        </span></>)}
+                            Mais reuniões com<br className="md:hidden" />{' '}as contas<br className="hidden md:block" />{' '}que importam,<br className="md:hidden" />{' '}em <span className="text-[#00CC6A]">90 dias</span>.
+                        </>) : (<>
+                            Sua máquina de prospecção ABM com IA,<br className="hidden md:block" />{' '}rodando em <span className="text-[#00CC6A]">90 dias</span>.
+                        </>)}
                     </Heading>
                     <p className="mt-6 max-w-[700px] text-lg leading-relaxed text-ink-300 md:text-xl">
                         Construímos a engenharia de GTM e ABM dentro do seu CRM para colocar

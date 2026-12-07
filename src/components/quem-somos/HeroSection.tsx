@@ -21,7 +21,7 @@ const HeroSection = () => {
           <span className="text-[#00CC6A]">Instalamos sistemas de engenharia de receita.</span>
         </h1>
         <p className="text-zinc-400 text-base md:text-lg font-normal leading-relaxed max-w-2xl mx-auto text-center mb-8">
-          Combinamos engenharia de dados, IA e estratégia Go-To-Market para transformar vendas B2B. Claude Partner, Google for Startups, Funnels Partner.
+          Combinamos engenharia de dados, IA e estratégia Go-To-Market para transformar vendas B2B. Claude Partner Network e Google for Startups.
         </p>
 
         {/* Buttons - Single as requested */}
