@@ -136,7 +136,7 @@ const Cadence: React.FC = () => {
 };
 
 /** Três seções separadas, com fundos e ritmos diferentes: entregas (claro, linhas finas), cadência (preto, fluxo), jornada (cinza claro, funil). */
-export const JourneyBlock: React.FC = () => {
+export const JourneyBlock: React.FC<{ afterCadence?: React.ReactNode }> = ({ afterCadence }) => {
     const [i, setI] = useState(0);
     const jref = useRef<HTMLElement>(null);
     useEffect(() => {
@@ -167,6 +167,7 @@ export const JourneyBlock: React.FC = () => {
                     <div className="relative mt-12"><Cadence /></div>
                 </Container>
             </section>
+            {afterCadence}
 
             <Section tone="light">
                 <Container>

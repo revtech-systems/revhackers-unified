@@ -190,17 +190,21 @@ export const ContentRow: React.FC = () => (
 
 /** Faixa de logos: fundo branco, cores originais, marquee contínuo (loop sem salto, pausa no hover, estática com prefers-reduced-motion). */
 const STRIP = [...CLIENT_LOGOS.slice(0, 7), { src: '/uploads/fn/blueforecast-logo.png', name: 'BlueForecast' }, ...CLIENT_LOGOS.slice(7)];
+/** Altura visual por logo (px) para equilibrar o peso entre marcas com proporções e margens diferentes. */
+const LOGO_H: Record<string, number> = { Heineken: 26, Lindoya: 40, FMU: 26, 'Anhembi Morumbi': 30, 'Cruzeiro do Sul': 24, Agence: 34, BLDN: 22, 'Idee Seguros': 40, Emagrecentro: 54, BT: 32, Tegra: 64, Tikpag: 34, Placlux: 30, ENICS: 34, BlueForecast: 18 };
 export const LogoStrip: React.FC = () => (
-    <section className="border-b border-ink-200 bg-white py-10 md:py-12" aria-label="Empresas que confiam na RevHackers">
-        <style>{`@keyframes lstrip{from{transform:translateX(0)}to{transform:translateX(-50%)}} .lstrip-track{animation:lstrip 45s linear infinite} .lstrip:hover .lstrip-track,.lstrip:focus-within .lstrip-track{animation-play-state:paused} @media (prefers-reduced-motion: reduce){.lstrip-track{animation:none}.lstrip{overflow-x:auto}.lstrip-dup{display:none}}`}</style>
-        <p className="text-center text-sm text-ink-500">Empresas que confiam na RevHackers</p>
-        <div className="lstrip relative mt-8 overflow-hidden" style={{ maskImage: 'linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)', WebkitMaskImage: 'linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)' }}>
-            <div className="lstrip-track flex w-max items-center">
-                {[0, 1].map((r) => STRIP.map((l) => (
-                    <div key={`${r}-${l.name}`} className={`mx-8 flex h-12 w-[130px] shrink-0 items-center justify-center md:mx-10 md:w-[150px] ${r ? 'lstrip-dup' : ''}`} aria-hidden={r ? true : undefined}>
-                        <img src={l.src} alt={r ? '' : `Logo ${l.name}`} loading="lazy" draggable={false} className="max-h-full max-w-full object-contain" />
-                    </div>
-                )))}
+    <section className="bg-black px-4 pb-14 pt-2 md:px-6 md:pb-20" aria-label="Empresas que confiam na RevHackers">
+        <style>{`@keyframes lstrip{from{transform:translateX(0)}to{transform:translateX(-50%)}} .lstrip-track{animation:lstrip 55s linear infinite} .lstrip:hover .lstrip-track,.lstrip:focus-within .lstrip-track{animation-play-state:paused} @media (prefers-reduced-motion: reduce){.lstrip-track{animation:none}}`}</style>
+        <div className="mx-auto max-w-[1216px] overflow-hidden rounded-3xl bg-[#f3f3f0] py-6 md:py-7">
+            <p className="text-center text-xs text-ink-500">Empresas que confiam na RevHackers</p>
+            <div className="lstrip relative mt-5 overflow-hidden" style={{ maskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)', WebkitMaskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)' }}>
+                <div className="lstrip-track flex w-max items-center">
+                    {[0, 1].map((r) => STRIP.map((l) => (
+                        <div key={`${r}-${l.name}`} className={`mx-7 flex h-[64px] w-[120px] shrink-0 items-center justify-center md:mx-9 md:w-[140px] ${r ? 'lstrip-dup' : ''}`} aria-hidden={r ? true : undefined}>
+                            <img src={l.src} alt={r ? '' : `Logo ${l.name}`} loading="lazy" draggable={false} style={{ height: LOGO_H[l.name] || 30 }} className="w-auto max-w-full object-contain" />
+                        </div>
+                    )))}
+                </div>
             </div>
         </div>
     </section>

@@ -39,8 +39,7 @@ const IndexFn = () => {
       <main>
         <HeroV2 />
         {bk ? (<>
-          <LogoStrip />
-          <JourneyBlock />
+          <JourneyBlock afterCadence={<LogoStrip />} />
           <ServicesBlock />
           <ChallengesGrid />
           <DifferenceCards />
