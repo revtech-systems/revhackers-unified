@@ -13,27 +13,17 @@ const PostListItem = ({ post, featured = false }: PostListItemProps) => {
   const author = authors[post.author];
 
   return (
-    <article className="border-b border-zinc-200 py-6 sm:grid sm:grid-cols-[8.5rem_minmax(0,1fr)] sm:gap-8">
-      <div className="mb-2 flex gap-3 font-mono text-xs text-zinc-500 sm:mb-0 sm:block sm:space-y-1">
-        <p>{formatDateShort(post.date)}</p>
-        <p className="uppercase">{post.category}</p>
-      </div>
-      <div>
-        <h2
-          className={cn(
-            'text-zinc-950',
-            featured ? 'text-[2rem] font-black leading-tight sm:text-[2.5rem]' : 'text-[1.375rem] font-extrabold leading-snug sm:text-2xl',
-          )}
-        >
-          <Link to={'/blog/' + post.slug} className="hover:underline">
-            {post.title}
-          </Link>
-        </h2>
-        <p className={cn('mt-2 text-zinc-600', featured ? 'text-lg' : 'line-clamp-2 text-base')}>{post.description}</p>
-        <p className="mt-3 text-sm text-zinc-500">
-          {author?.name} · {post.readingMinutes} min de leitura
-        </p>
-      </div>
+    <article className={cn('group relative flex h-full flex-col rounded-3xl border border-black/10 bg-white p-6 transition-colors hover:border-black/30 md:p-7', featured && 'md:col-span-2 lg:col-span-3 md:p-10')}>
+      <p className="text-sm font-medium text-[#00995a]">{post.category}</p>
+      <h2 className={cn('mt-3 font-bold tracking-tight text-black', featured ? 'text-[28px] leading-tight md:text-[40px]' : 'text-[21px] leading-snug')}>
+        <Link to={'/blog/' + post.slug} className="after:absolute after:inset-0">
+          {post.title}
+        </Link>
+      </h2>
+      <p className={cn('mt-3 text-ink-600', featured ? 'max-w-[760px] text-lg' : 'line-clamp-3 text-base')}>{post.description}</p>
+      <p className="mt-auto pt-6 text-sm text-ink-500">
+        {formatDateShort(post.date)} · {author?.name} · {post.readingMinutes} min de leitura
+      </p>
     </article>
   );
 };

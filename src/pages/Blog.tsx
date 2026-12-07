@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import PageLayout from '@/components/layout/PageLayout';
 import PostListItem from '@/components/blog/PostListItem';
 import SEO from '@/components/shared/SEO';
+import { PageHero } from '@/fnhome/components/home/v2/PageHero';
 import { posts } from '@/lib/blog';
 import { cn } from '@/lib/utils';
 
@@ -62,14 +63,11 @@ const Blog = () => {
           { name: 'Blog', url: 'https://revhackers.com.br/blog' },
         ]}
       />
-      <div className="mx-auto max-w-[64rem] bg-white px-5 pb-20 pt-28 sm:px-8 sm:pt-32">
-        <header className="border-b-2 border-zinc-900 pb-6">
-          <h1 className="text-[2.5rem] font-black text-zinc-950 sm:text-5xl">Blog</h1>
-          <p className="mt-2 text-zinc-600">Artigos sobre operações de receita B2B.</p>
-        </header>
-
-        <div className="flex flex-col gap-4 border-b border-zinc-200 py-4 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex flex-wrap gap-x-5 gap-y-2">
+      <PageHero compact title="Blog" sub="Artigos sobre operações de receita B2B." cta={null} />
+      <section className="bg-white pb-24 pt-10 md:pt-14">
+        <div className="mx-auto max-w-[1216px] px-5 md:px-6">
+        <div className="flex flex-col gap-4 pb-8 lg:flex-row lg:items-center lg:justify-between">
+          <div className="flex flex-wrap gap-2">
             {['', ...categories].map((name) => {
               const active = category === name;
               return (
@@ -79,8 +77,8 @@ const Blog = () => {
                   aria-pressed={active}
                   onClick={() => update({ categoria: name, pagina: '' })}
                   className={cn(
-                    'border-b-2 pb-0.5 font-mono text-xs uppercase',
-                    active ? 'border-zinc-950 text-zinc-950' : 'border-transparent text-zinc-500 hover:text-zinc-950',
+                    'rounded-full border px-4 py-2 text-sm transition-colors',
+                    active ? 'border-[#00CC6A] bg-[#00CC6A]/10 text-black' : 'border-black/10 text-ink-600 hover:border-black/30 hover:text-black',
                   )}
                 >
                   {name || 'Todos'}
@@ -91,30 +89,30 @@ const Blog = () => {
           <input
             type="search"
             aria-label="Buscar no blog"
-            placeholder="Buscar"
+            placeholder="Buscar artigos"
             value={query}
             onChange={(event) => update({ q: event.target.value, pagina: '' })}
-            className="w-full border-b border-zinc-300 bg-transparent py-1 text-sm text-zinc-950 outline-none placeholder:text-zinc-400 focus:border-zinc-950 sm:w-48"
+            className="h-11 w-full rounded-full border border-black/10 bg-white px-5 text-sm text-black outline-none placeholder:text-ink-400 focus:border-black/40 lg:w-64"
           />
         </div>
 
         {visible.length > 0 ? (
-          <div>
+          <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {visible.map((post, index) => (
               <PostListItem key={post.slug} post={post} featured={pristine && currentPage === 1 && index === 0} />
             ))}
           </div>
         ) : (
           <div className="py-16">
-            <p className="text-zinc-700">Nenhum artigo encontrado.</p>
-            <Link to="/blog" className="mt-2 inline-block text-zinc-950 underline">
+            <p className="text-ink-700">Nenhum artigo encontrado.</p>
+            <Link to="/blog" className="mt-2 inline-block text-black underline">
               Limpar filtros
             </Link>
           </div>
         )}
 
         {totalPages > 1 && (
-          <nav aria-label="Paginação" className="mt-8 flex items-center justify-between text-sm text-zinc-600">
+          <nav aria-label="Paginação" className="mt-8 flex items-center justify-between text-sm text-ink-600">
             {currentPage > 1 ? (
               <Link to={pageLink(currentPage - 1)} className="text-zinc-950 underline">
                 Mais recentes
@@ -134,7 +132,8 @@ const Blog = () => {
             )}
           </nav>
         )}
-      </div>
+        </div>
+      </section>
     </PageLayout>
   );
 };

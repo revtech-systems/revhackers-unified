@@ -1,6 +1,6 @@
 import { ReactNode } from 'react';
-import Header from './Header';
-import Footer from './Footer';
+import { Header } from '@/fnhome/components/layout/Header';
+import { Footer } from '@/fnhome/components/layout/Footer';
 
 interface PageLayoutProps {
   children: ReactNode;

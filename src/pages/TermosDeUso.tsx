@@ -1,6 +1,7 @@
 
 import PageLayout from '@/components/layout/PageLayout';
 import SEO from '@/components/shared/SEO';
+import { PageHero } from '@/fnhome/components/home/v2/PageHero';
 
 const TermosDeUso = () => {
   return (
@@ -10,12 +11,10 @@ const TermosDeUso = () => {
         description="Termos de uso da plataforma RevHackers. Condições gerais de utilização dos serviços de consultoria em Revenue Operations."
         canonical="https://revhackers.com.br/termos-de-uso"
       />
-      <section className="pt-32 pb-20">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto bg-white p-8 shadow-sm">
-            <h1 className="text-4xl font-bold mb-10 text-zinc-800 border-b pb-4">Termos de Uso</h1>
-            
-            <div className="prose prose-lg max-w-none space-y-8">
+      <PageHero compact title="Termos de Uso" sub="Condições gerais de uso dos serviços da RevHackers." cta={null} />
+      <section className="bg-white pb-24 pt-14 md:pt-20">
+        <div className="mx-auto max-w-[720px] px-5">
+          <div className="space-y-6 text-[17px] leading-[1.75] text-ink-700 [&_h2]:mt-12 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:tracking-tight [&_h2]:text-black [&_p]:text-ink-700 [&_ul]:space-y-2 [&_ul]:pl-5 [&_li]:text-ink-700 [&_a]:text-[#00995a] [&_a]:underline [&_strong]:text-black">
               <h2 className="text-2xl font-black text-zinc-800">1. Aceitação dos Termos</h2>
               <p className="text-zinc-700 leading-relaxed">
                 Ao acessar e utilizar os serviços da RevHackers, você concorda com estes Termos de Uso.
@@ -88,7 +87,6 @@ const TermosDeUso = () => {
               <div className="text-sm text-zinc-500 mt-12 pt-6 border-t border-zinc-200">
                 Última atualização: 8 de Abril de 2025
               </div>
-            </div>
           </div>
         </div>
       </section>

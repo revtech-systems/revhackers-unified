@@ -1,6 +1,7 @@
 
 import PageLayout from '@/components/layout/PageLayout';
 import SEO from '@/components/shared/SEO';
+import { PageHero } from '@/fnhome/components/home/v2/PageHero';
 
 const Privacidade = () => {
   return (
@@ -10,13 +11,11 @@ const Privacidade = () => {
         description="Política de privacidade e proteção de dados da RevHackers. Saiba como tratamos seus dados pessoais de acordo com a LGPD."
         canonical="https://revhackers.com.br/privacidade"
       />
-      <section className="pt-32 pb-20">
-        <div className="container-custom">
-          <div className="max-w-4xl mx-auto bg-white p-8 shadow-sm">
-            <h1 className="text-4xl font-bold mb-10 text-zinc-800 border-b pb-4">Política de Privacidade</h1>
-            
-            <div className="prose prose-lg max-w-none space-y-8">
-              <p className="text-lg text-zinc-700 bg-zinc-50 p-4 border-l-4 border-revgreen">
+      <PageHero compact title="Política de Privacidade" sub="Como a RevHackers trata seus dados pessoais, conforme a LGPD." cta={null} />
+      <section className="bg-white pb-24 pt-14 md:pt-20">
+        <div className="mx-auto max-w-[720px] px-5">
+          <div className="space-y-6 text-[17px] leading-[1.75] text-ink-700 [&_h2]:mt-12 [&_h2]:text-2xl [&_h2]:font-bold [&_h2]:tracking-tight [&_h2]:text-black [&_p]:text-ink-700 [&_ul]:space-y-2 [&_ul]:pl-5 [&_li]:text-ink-700 [&_a]:text-[#00995a] [&_a]:underline [&_strong]:text-black">
+              <p className="text-xl text-black">
                 A RevHackers se compromete a proteger sua privacidade. Esta Política de Privacidade 
                 explica como coletamos, usamos e protegemos suas informações pessoais quando você 
                 utiliza nosso site e serviços.
@@ -120,7 +119,6 @@ const Privacidade = () => {
               <div className="text-sm text-zinc-500 mt-12 pt-6 border-t border-zinc-200">
                 Última atualização: 8 de Abril de 2025
               </div>
-            </div>
           </div>
         </div>
       </section>

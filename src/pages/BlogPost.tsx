@@ -156,10 +156,12 @@ const BlogPostPage = () => {
 
             {related.length > 0 && (
               <section className="mt-16">
-                <h2 className="border-b-2 border-zinc-900 pb-2 text-xl font-extrabold text-zinc-950">Leia também</h2>
+                <h2 className="text-xl font-bold text-zinc-950">Leia também</h2>
+                <div className="mt-5 grid gap-4 md:grid-cols-2">
                 {related.map((post) => (
                   <PostListItem key={post.slug} post={post} />
                 ))}
+                </div>
               </section>
             )}
           </article>
