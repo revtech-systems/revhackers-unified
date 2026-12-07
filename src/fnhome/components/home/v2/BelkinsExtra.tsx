@@ -191,7 +191,7 @@ export const ContentRow: React.FC = () => (
 /** Faixa de logos: fundo branco, cores originais, marquee contínuo (loop sem salto, pausa no hover, estática com prefers-reduced-motion). */
 const STRIP = [...CLIENT_LOGOS.slice(0, 7), { src: '/uploads/fn/blueforecast-logo.png', name: 'BlueForecast' }, ...CLIENT_LOGOS.slice(7)];
 /** Altura visual por logo (px) para equilibrar o peso entre marcas com proporções e margens diferentes. */
-const LOGO_H: Record<string, number> = { Heineken: 32, Lindoya: 50, FMU: 32, 'Anhembi Morumbi': 38, 'Cruzeiro do Sul': 30, Agence: 42, BLDN: 28, 'Idee Seguros': 50, Emagrecentro: 68, BT: 40, Tegra: 80, Tikpag: 42, Placlux: 38, ENICS: 42, BlueForecast: 22 };
+const LOGO_H: Record<string, number> = { Heineken: 28, Lindoya: 42, FMU: 27, 'Anhembi Morumbi': 38, 'Cruzeiro do Sul': 30, Agence: 30, BLDN: 28, 'Idee Seguros': 40, Emagrecentro: 68, BT: 34, Tegra: 80, Tikpag: 42, Placlux: 38, ENICS: 42, BlueForecast: 22 };
 export const LogoStrip: React.FC = () => (
     <section className="bg-black px-4 pb-10 pt-0 md:px-6 md:pb-14" aria-label="Empresas que confiam na RevHackers">
         <style>{`@keyframes lstrip{from{transform:translateX(0)}to{transform:translateX(-50%)}} .lstrip-track{animation:lstrip 55s linear infinite} .lstrip:hover .lstrip-track,.lstrip:focus-within .lstrip-track{animation-play-state:paused} @media (prefers-reduced-motion: reduce){.lstrip-track{animation:none}}`}</style>
