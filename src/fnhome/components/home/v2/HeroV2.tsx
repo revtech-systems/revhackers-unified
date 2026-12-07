@@ -55,7 +55,7 @@ export const HeroV2: React.FC = () => {
                             Operação conduzida por Giulliano Alves, fundador, com agentes de IA
                         </span>
                     </p>
-                    <HeroLogos /></>)}
+                    </>)}
                 {variant !== 'a' && variant !== 'b' && (
                     <div className="mt-12 md:mt-16">
                         <CadenceFlow />

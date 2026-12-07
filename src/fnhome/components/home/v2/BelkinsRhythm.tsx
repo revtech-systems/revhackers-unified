@@ -31,16 +31,16 @@ export const ServicesBlock: React.FC = () => (
         <Container>
             <div className="relative overflow-hidden rounded-3xl bg-black px-6 py-12 text-white md:px-14 md:py-16">
                 <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(70% 80% at 100% 0%, rgba(0,204,106,0.30) 0%, rgba(0,204,106,0.06) 45%, transparent 70%), radial-gradient(50% 60% at 0% 100%, rgba(0,204,106,0.14) 0%, transparent 70%)' }} />
-                <div className="relative grid gap-10 md:grid-cols-2 md:gap-14">
+                <Reveal className="relative mx-auto max-w-[820px] text-center">
+                    <Eyebrow>Operação feita para você</Eyebrow>
+                    <Heading level="section" as="h2" className="mt-4 text-inherit">
+                        A RevHackers dentro da sua operação de ABM, com agentes de IA.
+                    </Heading>
+                    <p className="mt-4 text-lg text-ink-300">Estratégia, execução e rotina semanal no seu CRM, conduzidas pelo fundador com agentes de IA e com a sua aprovação.</p>
+                </Reveal>
+                <div className="relative mt-10 grid gap-10 md:grid-cols-2 md:gap-14">
                     <div>
-                        <Reveal>
-                            <Eyebrow>Operação feita para você</Eyebrow>
-                            <Heading level="section" as="h2" className="mt-4 text-inherit">
-                                A RevHackers dentro da sua operação de ABM, com agentes de IA.
-                            </Heading>
-                            <p className="mt-4 text-lg text-ink-300">Estratégia, execução e rotina semanal no seu CRM, conduzidas pelo fundador com agentes de IA e com a sua aprovação.</p>
-                        </Reveal>
-                        <ul className="mt-8">
+                        <ul>
                             {SERVICES.map((s) => (
                                 <li key={s.t}>
                                     <Link to={s.to} className="group flex items-center justify-between border-t border-white/15 py-4 text-lg font-semibold transition-colors hover:text-[#00CC6A]">
@@ -70,7 +70,7 @@ export const ChallengesGrid: React.FC = () => (
         <Container>
             <div className="relative overflow-hidden rounded-3xl bg-black px-6 py-12 text-white md:px-14 md:py-16">
                 <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 70% at 0% 0%, rgba(0,204,106,0.26) 0%, transparent 65%), radial-gradient(40% 50% at 100% 100%, rgba(0,204,106,0.12) 0%, transparent 70%)' }} />
-                <Reveal className="relative max-w-[760px]">
+                <Reveal className="relative mx-auto max-w-[760px] text-center">
                     <Heading level="section" as="h2" className="text-inherit">O que você pode nos confiar.</Heading>
                 </Reveal>
                 <div className="relative mt-10 grid gap-x-12 md:grid-cols-3">

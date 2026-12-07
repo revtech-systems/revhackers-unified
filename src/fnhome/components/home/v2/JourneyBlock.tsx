@@ -18,7 +18,6 @@ const STAGES = [
     { k: 'Fechamento', f: 'Negócios', n: 'R$ 50 mi+ em pipeline gerado, CAC médio 40% menor', d: 'Sua parte: participar das reuniões, negociar e fechar. A RevHackers segue ajustando a operação toda semana.', you: true },
 ];
 
-const TABS = ['O que entregamos', 'Cadência de automação', 'Jornada até a reunião'];
 
 const DELIVER = [
     { t: 'GTM e ABM', d: 'Lista de contas, mensagens e canais desenhados para os decisores certos.', to: '/servicos' },
@@ -30,92 +29,141 @@ const DELIVER = [
 const FLOW = [
     { c: 'E-mail', d: 'Primeira abordagem à conta', icon: 'gmail' },
     { c: 'LinkedIn', d: 'Conexão e mensagem ao decisor', icon: 'linkedin' },
-    { c: 'WhatsApp', d: 'Follow-up com contexto', icon: 'whatsapp' },
+    { c: 'WhatsApp', d: 'Follow-up', icon: 'whatsapp' },
     { c: 'Ligação', d: 'Contato direto com quem engajou', icon: null },
 ] as const;
 
+type FNode = { id: string; x: number; y: number; t: string; d: string; icon?: 'gmail' | 'linkedin' | 'whatsapp'; kind?: 'cond' | 'goal' };
+const NW = 150;
+const NH = 72;
+const NODES: FNode[] = [
+    { id: 'email', x: 20, y: 150, t: 'E-mail', d: 'Primeira abordagem', icon: 'gmail' },
+    { id: 'espera', x: 206, y: 150, t: 'Espera', d: 'Intervalo por conta' },
+    { id: 'li', x: 392, y: 150, t: 'LinkedIn', d: 'Conexão e mensagem', icon: 'linkedin' },
+    { id: 'wa', x: 578, y: 150, t: 'WhatsApp', d: 'Follow-up', icon: 'whatsapp' },
+    { id: 'cond', x: 764, y: 150, t: 'Respondeu?', d: 'Condição', kind: 'cond' },
+    { id: 'ia', x: 950, y: 36, t: 'IA qualifica', d: 'Atendimento inicial' },
+    { id: 'lig', x: 950, y: 264, t: 'Ligação', d: 'Contato direto' },
+    { id: 'reu', x: 1136, y: 150, t: 'Reunião marcada', d: 'Na agenda do time', kind: 'goal' },
+];
+const byId = (id: string) => NODES.find((n) => n.id === id)!;
+const edge = (a: string, b: string) => {
+    const A = byId(a), B = byId(b);
+    const x1 = A.x + NW, y1 = A.y + NH / 2, x2 = B.x, y2 = B.y + NH / 2;
+    const m = (x1 + x2) / 2;
+    return `M${x1} ${y1} C${m} ${y1} ${m} ${y2} ${x2} ${y2}`;
+};
+const MAIN = ['email>espera', 'espera>li', 'li>wa', 'wa>cond'];
+const EDGES = [...MAIN, 'cond>ia', 'cond>lig', 'ia>reu', 'lig>reu'].map((k) => { const [a, b] = k.split('>'); return { k, d: edge(a, b) }; });
+const ROUTE_SIM = MAIN.concat(['cond>ia', 'ia>reu']).map((k) => { const [a, b] = k.split('>'); return edge(a, b); }).join(' ');
+const ROUTE_NAO = MAIN.concat(['cond>lig', 'lig>reu']).map((k) => { const [a, b] = k.split('>'); return edge(a, b); }).join(' ');
+
 const Cadence: React.FC = () => {
-    const [n, setN] = useState(0);
-    useEffect(() => {
-        const t = setInterval(() => setN((v) => (v + 1) % (FLOW.length + 2)), 1400);
-        return () => clearInterval(t);
-    }, []);
+    const [reduce, setReduce] = useState(false);
+    useEffect(() => { setReduce(window.matchMedia('(prefers-reduced-motion: reduce)').matches); }, []);
     return (
         <div>
-            <div className="grid gap-4 md:grid-cols-6 md:gap-0">
-                {[...FLOW.map((f) => ({ ...f })), { c: 'Resposta', d: 'IA atende e qualifica', icon: null }, { c: 'Reunião', d: 'Agendada na agenda do seu time', icon: null }].map((f, k) => {
-                    const on = k <= n;
-                    const last = k === FLOW.length + 1;
-                    return (
-                        <div key={f.c} className="relative flex items-center gap-4 md:flex-col md:gap-0 md:text-center">
-                            {k > 0 && <span className="absolute -top-4 left-[22px] h-4 w-px md:hidden" style={{ background: on ? G : 'rgba(255,255,255,0.15)' }} />}
-                            {k < 5 && <span className="absolute left-1/2 top-[22px] hidden h-px w-full md:block" style={{ background: k < n ? G : 'rgba(255,255,255,0.15)', transition: 'background 0.4s' }} />}
-                            <span className="relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full border transition-all duration-300" style={{ borderColor: on ? G : 'rgba(255,255,255,0.2)', background: on ? (last ? G : 'rgba(0,204,106,0.18)') : '#0b0b0b', boxShadow: k === n ? '0 0 0 6px rgba(0,204,106,0.15)' : 'none' }}>
-                                {f.icon ? <svg viewBox="0 0 24 24" className="h-5 w-5"><path d={BRAND_ICONS[f.icon as 'gmail'].d} fill={on ? '#fff' : 'rgba(255,255,255,0.5)'} /></svg> : <span className="text-sm font-semibold" style={{ color: last && on ? '#000' : on ? '#fff' : 'rgba(255,255,255,0.5)' }}>{k + 1}</span>}
-                            </span>
-                            <div className="md:mt-4 md:px-2">
-                                <p className={`text-base font-semibold ${on ? 'text-white' : 'text-ink-400'}`}>{f.c}</p>
-                                <p className="mt-1 text-sm text-ink-400">{f.d}</p>
-                            </div>
-                        </div>
-                    );
-                })}
+            <div className="overflow-x-auto rounded-3xl border border-white/10 bg-black/40 [scrollbar-width:thin]" data-flow-scroll>
+                <svg viewBox="0 0 1306 360" className="block h-auto w-[1000px] min-w-[1000px] md:w-full md:min-w-0" role="img" aria-label="Fluxo ilustrativo de automação: e-mail, espera, LinkedIn, WhatsApp, condição Respondeu?, com ramificação para IA qualifica ou ligação, até reunião agendada">
+                    <defs>
+                        <pattern id="fgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="rgba(255,255,255,0.07)" /></pattern>
+                        <linearGradient id="fnode" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stopColor="#0a2a1a" /><stop offset="55%" stopColor="#111111" /></linearGradient>
+                        <linearGradient id="fgoal" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stopColor="#00CC6A" stopOpacity="0.35" /><stop offset="70%" stopColor="#111111" /></linearGradient>
+                    </defs>
+                    <style>{`@keyframes fdash{to{stroke-dashoffset:-40}} .fline{stroke-dasharray:8 12;animation:fdash 1.6s linear infinite} @media (prefers-reduced-motion: reduce){.fline{animation:none}}`}</style>
+                    <rect width="1306" height="360" fill="url(#fgrid)" />
+                    {EDGES.map((e) => (
+                        <g key={e.k}>
+                            <path d={e.d} fill="none" stroke="rgba(255,255,255,0.16)" strokeWidth="1.5" />
+                            <path d={e.d} fill="none" stroke={G} strokeWidth="1.5" className="fline" strokeLinecap="round" opacity="0.85" />
+                        </g>
+                    ))}
+                    {NODES.map((n) => (
+                        <g key={n.id} transform={`translate(${n.x} ${n.y})`}>
+                            <rect width={NW} height={NH} rx="16" fill={n.kind === 'goal' ? 'url(#fgoal)' : 'url(#fnode)'} stroke={n.kind === 'goal' ? G : 'rgba(255,255,255,0.14)'} strokeWidth="1" />
+                            {n.icon ? <svg x="14" y="14" width="20" height="20" viewBox="0 0 24 24"><path d={BRAND_ICONS[n.icon].d} fill="#fff" /></svg> : <circle cx="24" cy="24" r="4" fill={G} />}
+                            <text x="44" y="29" fill="#fff" fontSize={n.kind === 'goal' ? 12 : 14} fontWeight="600" fontFamily="inherit">{n.t}</text>
+                            <text x="14" y="54" fill="rgba(255,255,255,0.55)" fontSize="12" fontFamily="inherit">{n.d}</text>
+                            <circle cx="0" cy={NH / 2} r="3.5" fill="#111" stroke={G} />
+                            {n.id !== 'reu' && n.id !== 'cond' && <circle cx={NW} cy={NH / 2} r="3.5" fill="#111" stroke={G} />}
+                        </g>
+                    ))}
+                    <g fontSize="12" fontWeight="600" fill={G} fontFamily="inherit">
+                        <text x="918" y="132" textAnchor="end">Sim</text>
+                        <text x="918" y="258" textAnchor="end">Não</text>
+                    </g>
+                    {!reduce && (
+                        <>
+                            <circle r="6" fill={G}><animateMotion dur="9s" repeatCount="indefinite" path={ROUTE_SIM} keyPoints="0;1" keyTimes="0;1" calcMode="linear" /></circle>
+                            <circle r="6" fill={G} opacity="0.7"><animateMotion dur="9s" begin="4.5s" repeatCount="indefinite" path={ROUTE_NAO} keyPoints="0;1" keyTimes="0;1" calcMode="linear" /></circle>
+                        </>
+                    )}
+                </svg>
             </div>
-            <p className="mt-8 text-sm text-ink-400">Fluxo ilustrativo. Canais, ordem e intervalos são ajustados a cada conta, com a sua aprovação antes de sair.</p>
+            <p className="mt-6 text-sm text-ink-400">Fluxo ilustrativo. Canais, ordem e intervalos são ajustados a cada conta, com a sua aprovação antes de sair.<span className="md:hidden"> Arraste para o lado para ver o fluxo inteiro.</span></p>
         </div>
     );
 };
 
-/** Bloco escuro com abas: entregas, cadência de automação e jornada (funil animado). */
+/** Três seções separadas, com fundos e ritmos diferentes: entregas (claro, linhas finas), cadência (preto, fluxo), jornada (cinza claro, funil). */
 export const JourneyBlock: React.FC = () => {
-    const [tab, setTab] = useState(2);
     const [i, setI] = useState(0);
     useEffect(() => {
-        if (tab !== 2) return;
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (reduce) return;
         const t = setInterval(() => setI((v) => (v + 1) % STAGES.length), 3500);
         return () => clearInterval(t);
-    }, [tab, i]);
+    }, [i]);
     return (
-        <Section tone="light" className="py-0">
-            <Container>
-                <div className="relative overflow-hidden rounded-3xl bg-[#0b0b0b] px-6 py-12 text-white md:px-14 md:py-16">
-                    <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 70% at 100% 0%, rgba(0,204,106,0.22) 0%, transparent 65%), radial-gradient(40% 50% at 0% 100%, rgba(0,204,106,0.10) 0%, transparent 70%)' }} />
-                    <div className="relative">
-                    <Reveal className="max-w-[720px]">
-                        <Eyebrow>Como a operação anda</Eyebrow>
-                        <Heading level="section" as="h2" className="mt-4 text-inherit">Cuidamos da jornada até a reunião. Você fecha.</Heading>
-                    </Reveal>
-                    <div role="tablist" className="mt-8 flex gap-2 overflow-x-auto pb-1">
-                        {TABS.map((t, k) => (
-                            <button key={t} role="tab" aria-selected={k === tab} onClick={() => setTab(k)}
-                                className={`shrink-0 rounded-2xl border px-5 py-3 text-base font-semibold transition-colors duration-200 ${k === tab ? 'border-[#00CC6A] bg-white/[0.08] text-white' : 'border-white/10 text-ink-400 hover:text-white'}`}>{t}</button>
-                        ))}
-                    </div>
-                    <div className="mt-8 min-h-[420px]">
-                    {tab === 0 && (
-                        <ul className="grid gap-x-12 md:grid-cols-2">
+        <>
+            <Section tone="light">
+                <Container>
+                    <div>
+                        <Reveal className="mx-auto max-w-[760px] text-center">
+                            <Eyebrow>O que entregamos</Eyebrow>
+                            <Heading level="section" as="h2" className="mt-4 text-inherit">Cuidamos da jornada até a reunião. Você fecha.</Heading>
+                        </Reveal>
+                        <ul className="mx-auto mt-10 max-w-[860px]">
                             {DELIVER.map((x) => (
                                 <li key={x.t}>
-                                    <Link to={x.to} className="group flex items-start justify-between gap-4 border-t border-white/15 py-6 transition-colors hover:text-[#00CC6A]">
-                                        <span><span className="block text-xl font-semibold">{x.t}</span><span className="mt-1 block text-base text-ink-300">{x.d}</span></span>
-                                        <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-ink-500 transition-transform group-hover:translate-x-1" strokeWidth={1.75} />
+                                    <Link to={x.to} className="group flex items-start justify-between gap-4 border-t border-ink-200 py-6 transition-colors hover:text-[#00A858]">
+                                        <span><span className="block text-xl font-semibold text-ink-900 group-hover:text-inherit">{x.t}</span><span className="mt-1 block text-base text-ink-500">{x.d}</span></span>
+                                        <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-ink-400 transition-transform group-hover:translate-x-1" strokeWidth={1.75} />
                                     </Link>
                                 </li>
                             ))}
                         </ul>
-                    )}
-                    {tab === 1 && <div className="pt-4"><Cadence /></div>}
-                    {tab === 2 && (
-                    <div className="grid gap-10 md:grid-cols-2 md:gap-14">
+                    </div>
+                </Container>
+            </Section>
+
+            <section className="relative overflow-clip bg-black py-16 text-white md:py-24">
+                <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(50% 60% at 50% 0%, rgba(0,204,106,0.16) 0%, transparent 70%)' }} />
+                <Container>
+                    <Reveal className="relative mx-auto max-w-[760px] text-center">
+                        <Eyebrow>Cadência de automação</Eyebrow>
+                        <Heading level="section" as="h2" className="mt-4 text-inherit">Uma cadência que conversa por todos os canais.</Heading>
+                    </Reveal>
+                    <div className="relative mt-12"><Cadence /></div>
+                </Container>
+            </section>
+
+            <section className="bg-[#f3f3f0] py-16 md:py-24">
+                <Container>
+                    <Reveal className="mx-auto max-w-[760px] text-center">
+                        <Eyebrow>Jornada até a reunião</Eyebrow>
+                        <Heading level="section" as="h2" className="mt-4 text-inherit">Do primeiro contato à reunião com o decisor.</Heading>
+                    </Reveal>
+                    <div className="mt-10 grid gap-10 md:grid-cols-2 md:gap-14">
                         <div className="flex flex-col gap-3">
                             {STAGES.map((s, k) => (
                                 <button key={s.k} onClick={() => setI(k)} aria-expanded={k === i}
-                                    className={`rounded-xl border px-5 py-4 text-left transition-colors ${k === i ? 'border-white/20 bg-white/[0.06]' : 'border-transparent bg-white/[0.03] hover:bg-white/[0.05]'}`}>
-                                    <span className="flex items-center justify-between text-lg font-semibold">
-                                        <span>{s.k}{s.you && <span className="ml-2 text-sm font-normal text-ink-400">sua parte</span>}</span>
-                                        <span className={k === i ? 'text-[#00CC6A]' : 'text-ink-500'} aria-hidden="true">{k === i ? '−' : '+'}</span>
+                                    className={`rounded-2xl border px-5 py-4 text-left transition-colors ${k === i ? 'border-ink-300 bg-white' : 'border-transparent bg-white/60 hover:bg-white'}`}>
+                                    <span className="flex items-center justify-between text-lg font-semibold text-ink-900">
+                                        <span>{s.k}{s.you && <span className="ml-2 text-sm font-normal text-ink-500">sua parte</span>}</span>
+                                        <span className={k === i ? 'text-[#00A858]' : 'text-ink-400'} aria-hidden="true">{k === i ? '−' : '+'}</span>
                                     </span>
-                                    {k === i && <span className="mt-2 block text-base leading-relaxed text-ink-300">{s.d}</span>}
+                                    {k === i && <span className="mt-2 block text-base leading-relaxed text-ink-600">{s.d}</span>}
                                 </button>
                             ))}
                         </div>
@@ -125,22 +173,19 @@ export const JourneyBlock: React.FC = () => {
                                 const on = k === i;
                                 return (
                                     <div key={s.f} className="flex h-[88px] items-center justify-center text-center transition-colors duration-300"
-                                        style={{ width: `${w}%`, marginTop: k ? 6 : 0, clipPath: 'polygon(0 0, 100% 0, 94% 100%, 6% 100%)', background: on ? G : 'rgba(255,255,255,0.07)', color: on ? '#000' : '#fff' }}>
+                                        style={{ width: `${w}%`, marginTop: k ? 6 : 0, clipPath: 'polygon(0 0, 100% 0, 94% 100%, 6% 100%)', background: on ? G : '#0b0b0b', color: on ? '#000' : '#fff' }}>
                                         <div>
                                             <p className="text-base font-semibold md:text-lg">{s.f}</p>
-                                            <p className={`px-4 text-xs ${on ? 'text-black/70' : 'text-ink-400'}`}>{(s as { n?: string }).n || 'a preencher com dado real'}</p>
+                                            <p className={`px-4 text-xs ${on ? 'text-black/70' : 'text-white/60'}`}>{(s as { n?: string }).n || 'a preencher com dado real'}</p>
                                         </div>
                                     </div>
                                 );
                             })}
                         </div>
                     </div>
-                    )}
-                    </div>
-                    </div>
-                </div>
-            </Container>
-        </Section>
+                </Container>
+            </section>
+        </>
     );
 };
 
@@ -224,7 +269,7 @@ export const DifferenceCards: React.FC = () => (
             <div className="relative grid gap-10 md:grid-cols-[5fr_6fr] md:gap-16">
                 <div className="md:sticky md:top-28 md:self-start">
                   <Reveal>
-                    <Heading level="section" as="h2" className="text-inherit">O que nos diferencia.</Heading>
+                    <Heading level="section" as="h2" className="text-left text-inherit">O que nos diferencia.</Heading>
                     <p className="mt-5 max-w-[460px] text-lg leading-relaxed text-ink-300">
                         A RevHackers implementa dentro do seu CRM em vez de entregar relatório. É isso que muda o resultado:
                     </p>

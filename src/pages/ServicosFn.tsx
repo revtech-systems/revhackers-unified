@@ -9,7 +9,7 @@ import { Heading } from '@/fnhome/components/ui/Heading';
 import { Eyebrow } from '@/fnhome/components/ui/Eyebrow';
 import { Reveal } from '@/fnhome/components/ui/Reveal';
 import { PageHero } from '@/fnhome/components/home/v2/PageHero';
-import { HeroLogos } from '@/fnhome/components/home/v2/hero/HeroLogos';
+import { LogoStrip } from '@/fnhome/components/home/v2/BelkinsExtra';
 import { WeekV2 } from '@/fnhome/components/home/v2/WeekV2';
 import { FaqV2 } from '@/fnhome/components/home/v2/FaqV2';
 import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
@@ -35,11 +35,11 @@ const ServicosFn = () => (
                 title={<>Quatro frentes, uma operação de <span className="text-[#00CC6A]">ABM</span> rodando junto.</>}
                 sub="Estratégia, execução e rotina semanal conduzidas por especialistas, dentro do seu CRM e com a sua aprovação."
             />
-            <Section tone="dark" className="pt-0 md:pt-0"><Container><HeroLogos /></Container></Section>
+            <LogoStrip />
 
             <Section tone="light">
                 <Container>
-                    <Reveal className="max-w-[720px]">
+                    <Reveal className="mx-auto max-w-[760px] text-center">
                         <Eyebrow>O que fazemos</Eyebrow>
                         <Heading level="section" as="h2" className="mt-4 text-inherit">Cada frente com passos claros.</Heading>
                     </Reveal>

@@ -22,6 +22,7 @@ const LEVELS = {
 } as const;
 
 const COLOR = 'text-ink-900 [.surface-dark_&]:text-white';
+const LEFT = /(^|\s)text-left(\s|$)/;
 const INHERITS_TEXT = /(^|\s)text-inherit(\s|$)/;
 
 export const Heading: React.FC<{
@@ -31,9 +32,10 @@ export const Heading: React.FC<{
     children: React.ReactNode;
 }> = ({ level = 'section', as = 'h2', className = '', children }) => {
     const Tag = as;
+    const center = (level === 'section' || level === 'sub') && !LEFT.test(className) ? 'text-center mx-auto' : '';
     const color = INHERITS_TEXT.test(className) ? '' : COLOR;
     return (
-        <Tag className={cn('font-sans text-balance', color, LEVELS[level], className)}>
+        <Tag className={cn('font-sans text-balance', center, color, LEVELS[level], className)}>
             {children}
         </Tag>
     );

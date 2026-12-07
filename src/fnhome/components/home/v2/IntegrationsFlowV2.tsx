@@ -50,7 +50,7 @@ export const IntegrationsFlowV2 = () => {
                 </Reveal>
 
                 <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-                    <div className="lg:col-span-5 lg:sticky lg:top-1/2 lg:-translate-y-1/2">
+                    <div className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
                         <Reveal>
                             <p className="text-base leading-relaxed text-ink-600">
                                 Nada de trocar de stack à força: conectamos CRM, mídia, WhatsApp e
@@ -71,7 +71,7 @@ export const IntegrationsFlowV2 = () => {
                                 <span aria-hidden="true" className="absolute left-3 top-0 bottom-0 w-px bg-ink-300" />
                                 <ul className="space-y-4">
                                     {INTEGRATIONS.map((item, i) => (
-                                        <li key={item.name} className="relative pl-10">
+                                        <motion.li key={item.name} className="relative pl-10" initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '0px 0px -12% 0px' }} transition={{ duration: 0.5, ease: 'easeOut' }}>
                                             <span
                                                 aria-hidden="true"
                                                 className="absolute left-3 top-1/2 h-px w-7 bg-ink-300"
@@ -101,7 +101,7 @@ export const IntegrationsFlowV2 = () => {
                                                 </Heading>
                                                 <p className="mt-1 text-sm leading-relaxed text-ink-600">{item.desc}</p>
                                             </div>
-                                        </li>
+                                        </motion.li>
                                     ))}
                                 </ul>
                             </div>

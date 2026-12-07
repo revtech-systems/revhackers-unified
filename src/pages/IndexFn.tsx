@@ -12,7 +12,7 @@ import { BeforeAfterV2 } from '@/fnhome/components/home/v2/BeforeAfterV2';
 import { FaqV2 } from '@/fnhome/components/home/v2/FaqV2';
 import { ServicesBlock, ChallengesGrid, CasesRow, ReviewsPlaceholder } from '@/fnhome/components/home/v2/BelkinsRhythm';
 import { JourneyBlock, DifferenceCards } from '@/fnhome/components/home/v2/JourneyBlock';
-import { StackStrip, CasesCarousel, ContentRow } from '@/fnhome/components/home/v2/BelkinsExtra';
+import { StackStrip, CasesCarousel, ContentRow, LogoStrip } from '@/fnhome/components/home/v2/BelkinsExtra';
 import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
 
 /**
@@ -39,6 +39,7 @@ const IndexFn = () => {
       <main>
         <HeroV2 />
         {bk ? (<>
+          <LogoStrip />
           <JourneyBlock />
           <ServicesBlock />
           <ChallengesGrid />
