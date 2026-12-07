@@ -47,10 +47,10 @@ const STEP_MS = 1100;
 const HOLD_MS = 2600;
 const G = '#00853F';
 const LINE = '#D4D4D4';
-const CARD_H = 172;
-const DEC_H = 76;
-const DEC_Y = 232;
-const ROW2_Y = 336;
+const CARD_H = 196;
+const DEC_H = 84;
+const DEC_Y = 238;
+const ROW2_Y = 362;
 const TOTAL_H = ROW2_Y + CARD_H;
 
 const LogoMark: React.FC<{ logo: Logo }> = ({ logo }) => {
@@ -135,7 +135,7 @@ export const CadenceFlow: React.FC = () => {
         c3: { x: colX(3), y: 0, w: cw, h: CARD_H },
         c4: { x: colX(4), y: 0, w: cw, h: CARD_H },
         c5: { x: colX(5), y: 0, w: cw, h: CARD_H },
-        d: { x: w / 2 - cw * 1.1, y: DEC_Y, w: cw * 2.2, h: DEC_H },
+        d: { x: w / 2 - cw * 0.55, y: DEC_Y, w: cw * 1.1, h: DEC_H },
         s0: { x: colX(0), y: ROW2_Y, w: cw, h: CARD_H },
         s1: { x: colX(1), y: ROW2_Y, w: cw, h: CARD_H },
         s2: { x: colX(2), y: ROW2_Y, w: cw, h: CARD_H },
@@ -164,19 +164,19 @@ export const CadenceFlow: React.FC = () => {
         {
             a: 'c5',
             b: 'd',
-            d: `M${cx('c5')},${CARD_H} V${CARD_H + 30 - R} Q${cx('c5')},${CARD_H + 30} ${cx('c5') - R},${CARD_H + 30} H${cx('d') + R} Q${cx('d')},${CARD_H + 30} ${cx('d')},${CARD_H + 30 + R} V${DEC_Y - 1}`,
+            d: `M${cx('c5')},${CARD_H} V${CARD_H + 20 - R} Q${cx('c5')},${CARD_H + 20} ${cx('c5') - R},${CARD_H + 20} H${cx('d') + R} Q${cx('d')},${CARD_H + 20} ${cx('d')},${CARD_H + 20 + R} V${DEC_Y - 1}`,
         },
         {
             a: 'd',
             b: 's0',
             d: `M${pos.d.x},${DEC_Y + DEC_H / 2} H${cx('s0') + R} Q${cx('s0')},${DEC_Y + DEC_H / 2} ${cx('s0')},${DEC_Y + DEC_H / 2 + R} V${ROW2_Y - 1}`,
-            pill: { text: 'sim', x: (pos.d.x + cx('s0')) / 2, y: DEC_Y + DEC_H / 2 },
+            pill: { text: 'sim', x: cx('s0'), y: (DEC_Y + DEC_H / 2 + ROW2_Y) / 2 },
         },
         {
             a: 'd',
             b: 'n0',
             d: `M${pos.d.x + pos.d.w},${DEC_Y + DEC_H / 2} H${cx('n0') - R} Q${cx('n0')},${DEC_Y + DEC_H / 2} ${cx('n0')},${DEC_Y + DEC_H / 2 + R} V${ROW2_Y - 1}`,
-            pill: { text: 'não', x: (pos.d.x + pos.d.w + cx('n0')) / 2, y: DEC_Y + DEC_H / 2 },
+            pill: { text: 'não', x: cx('n0'), y: (DEC_Y + DEC_H / 2 + ROW2_Y) / 2 },
         },
         hArrow('s0', 's1'),
         hArrow('s1', 's2'),
@@ -200,7 +200,7 @@ export const CadenceFlow: React.FC = () => {
     };
 
     const cardCls = (id: Id) =>
-        `flex flex-col rounded-[8px] border p-3 transition-colors duration-300 ${
+        `flex flex-col rounded-[8px] border p-3 pb-2.5 transition-colors duration-300 ${
             active(id) ? 'border-[#00853F] bg-[#F4FAF6]' : reached(id) ? 'border-[#BDBDBD] bg-white' : 'border-[#E5E5E5] bg-white'
         }`;
 
@@ -300,13 +300,13 @@ export const CadenceFlow: React.FC = () => {
                                     key={id}
                                     initial={false}
                                     animate={{ opacity: 1 }}
-                                    className={`absolute flex items-center gap-3 rounded-[8px] border px-4 transition-colors duration-300 ${
+                                    className={`absolute flex items-center gap-2 rounded-[8px] border px-3 transition-colors duration-300 ${
                                         active(id) ? 'border-[#00853F] bg-[#F4FAF6]' : reached(id) ? 'border-[#BDBDBD] bg-white' : 'border-[#E5E5E5] bg-white'
                                     }`}
                                     style={{ left: p.x, top: p.y, width: p.w, height: p.h }}
                                 >
                                     <div className="min-w-0">
-                                        <p className="text-[15px] font-semibold text-ink-900">{NODES.d.title}</p>
+                                        <p className="text-[14px] font-semibold leading-snug text-ink-900">{NODES.d.title}</p>
                                         <p className="mt-0.5 text-[12px] leading-snug text-ink-600">{NODES.d.body}</p>
                                     </div>
                                     {done(id) && (
