@@ -144,7 +144,7 @@ const Metodologia = () => {
 
             <section className="bg-white py-16 md:py-24">
                 <div className="mx-auto max-w-[1216px] px-5 md:px-6">
-                    <div className="mx-auto max-w-[760px] text-center"><span className="block text-sm font-semibold text-[#00853F]">Na rotina</span><h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">Agentes de IA executam. O fundador conduz.</h2><p className="mt-4 text-lg leading-relaxed text-ink-600">A RevHackers não tem time de consultores. A operação é conduzida pelo Giulliano, com agentes de IA cuidando da rotina.</p></div>
+                    <div className="mx-auto max-w-[760px] text-center"><span className="block text-sm font-semibold text-[#00853F]">Na rotina</span><h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">Agentes de IA executam. O fundador conduz.</h2><p className="mt-4 text-lg leading-relaxed text-ink-600">A operação é conduzida pelo Giulliano Alves, fundador, com agentes de IA cuidando da rotina.</p></div>
                     <div className="mx-auto mt-12 grid max-w-[960px] gap-10 md:mt-16 md:grid-cols-2">
                         <div>
                             <h3 className="text-xl font-bold tracking-tight text-black">O que os agentes fazem</h3>
