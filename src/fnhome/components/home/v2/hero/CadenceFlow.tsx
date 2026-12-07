@@ -17,9 +17,9 @@ interface N {
 }
 
 const W = 125;
-const H = 112;
-const A = 20;
-const B = 188;
+const H = 130;
+const A = 14;
+const B = 182;
 
 /** Exemplo fictício e ilustrativo de cadência. Sem métricas e sem clientes reais. */
 const NODES: Record<Id, N> = {
@@ -28,7 +28,7 @@ const NODES: Record<Id, N> = {
     em: { tag: 'E-mail', title: 'Mensagem por cargo', mark: 'gmail', x: 350, y: A, foot: 'Escrito pelo time RH' },
     ab: { tag: 'Condição', title: 'Abriu o e-mail?', mark: null, x: 525, y: A, foot: 'Regra desenhada com você' },
     wa: { tag: 'WhatsApp', title: 'Mensagem curta', mark: 'whatsapp', x: 700, y: A, foot: 'Escrito pelo time RH' },
-    ag: { tag: 'Google Agenda', title: 'Reunião marcada', mark: 'gcal', x: 875, y: A, foot: 'A cadência pausa sozinha' },
+    ag: { tag: 'Google Agenda', title: 'Reunião marcada', mark: 'gcal', x: 875, y: A, foot: 'Respondeu: a cadência pausa' },
     li: { tag: 'LinkedIn', title: 'Outro ângulo', mark: 'linkedin', x: 700, y: B, foot: 'Escrito pelo time RH' },
     ta: { tag: 'Tarefa', title: 'Ligar para o dono', mark: null, x: 875, y: B, foot: 'Lembrete para o seu time' },
 };
@@ -52,12 +52,12 @@ const EDGES: Edge[] = [
     { a: 'pe', b: 'em', d: straight('pe', 'em') },
     { a: 'em', b: 'ab', d: straight('em', 'ab'), wait: '2 dias' },
     { a: 'ab', b: 'wa', d: straight('ab', 'wa'), label: { text: 'sim', x: 664, y: mid('ab') - 14 } },
-    { a: 'wa', b: 'ag', d: straight('wa', 'ag'), label: { text: 'respondeu', x: 850, y: mid('wa') - 14 } },
+    { a: 'wa', b: 'ag', d: straight('wa', 'ag'), label: { text: 'sim', x: 839, y: mid('wa') - 14 } },
     {
         a: 'ab',
         b: 'li',
         d: `M${NODES.ab.x + W / 2},${NODES.ab.y + H} V${mid('li') - 12} Q${NODES.ab.x + W / 2},${mid('li')} ${NODES.ab.x + W / 2 + 12},${mid('li')} H${NODES.li.x}`,
-        label: { text: 'não', x: NODES.ab.x + W / 2 + 18, y: 172 },
+        label: { text: 'não', x: NODES.ab.x + W / 2 + 18, y: 190 },
     },
     { a: 'li', b: 'ta', d: straight('li', 'ta'), wait: '1 dia' },
 ];
@@ -164,8 +164,8 @@ export const CadenceFlow: React.FC = () => {
 
             {/* Canvas de workflow, desktop */}
             <div className="hidden px-6 py-6 lg:block xl:px-8">
-                <div className="relative w-full" style={{ aspectRatio: '1000 / 320' }}>
-                    <svg viewBox="0 0 1000 320" className="absolute inset-0 h-full w-full" fill="none" aria-hidden="true">
+                <div className="relative w-full" style={{ aspectRatio: '1000 / 326' }}>
+                    <svg viewBox="0 0 1000 326" className="absolute inset-0 h-full w-full" fill="none" aria-hidden="true">
                         {EDGES.map((e) => (
                             <g key={e.a + e.b}>
                                 <path d={e.d} stroke="#D4D4D4" strokeWidth={1.5} />
@@ -184,7 +184,7 @@ export const CadenceFlow: React.FC = () => {
                         <span
                             key={'w' + e.a + e.b}
                             className={`absolute -translate-x-1/2 -translate-y-1/2 ${chipCls(edgeLit(e))}`}
-                            style={{ left: `${(right(e.a) + NODES[e.b].x) / 2 / 10}%`, top: `${mid(e.a) / 3.2}%` }}
+                            style={{ left: `${(right(e.a) + NODES[e.b].x) / 2 / 10}%`, top: `${mid(e.a) / 3.26}%` }}
                         >
                             {e.wait}
                         </span>
@@ -193,7 +193,7 @@ export const CadenceFlow: React.FC = () => {
                         <span
                             key={'l' + e.a + e.b}
                             className={`absolute -translate-x-1/2 -translate-y-1/2 text-[12px] font-medium xl:text-[13px] ${edgeLit(e) ? 'text-[#00853F]' : 'text-ink-600'}`}
-                            style={{ left: `${(e.label as { x: number }).x / 10}%`, top: `${(e.label as { y: number }).y / 3.2}%` }}
+                            style={{ left: `${(e.label as { x: number }).x / 10}%`, top: `${(e.label as { y: number }).y / 3.26}%` }}
                         >
                             {e.label?.text}
                         </span>
@@ -201,7 +201,7 @@ export const CadenceFlow: React.FC = () => {
                     <motion.span
                         aria-hidden="true"
                         initial={false}
-                        animate={{ left: `${(NODES[path[i]].x + W - 16) / 10}%`, top: `${(NODES[path[i]].y - 12) / 3.2}%` }}
+                        animate={{ left: `${(NODES[path[i]].x + W - 16) / 10}%`, top: `${(NODES[path[i]].y - 12) / 3.26}%` }}
                         transition={{ duration: reduce ? 0 : 0.6, ease: EASE_PREMIUM }}
                         className="absolute z-10 flex h-7 w-7 items-center justify-center rounded-full border border-[#00853F] bg-white text-[11px] font-semibold text-[#00853F]"
                     >
@@ -211,7 +211,7 @@ export const CadenceFlow: React.FC = () => {
                         <div
                             key={id}
                             className="absolute"
-                            style={{ left: `${NODES[id].x / 10}%`, top: `${NODES[id].y / 3.2}%`, width: `${W / 10}%`, height: `${H / 3.2}%` }}
+                            style={{ left: `${NODES[id].x / 10}%`, top: `${NODES[id].y / 3.26}%`, width: `${W / 10}%`, height: `${H / 3.26}%` }}
                         >
                             {card(id, 'h-full')}
                         </div>
@@ -232,7 +232,7 @@ export const CadenceFlow: React.FC = () => {
                     <div>
                         <p className={`mb-1.5 text-[12px] font-medium ${edgeLit(edgeOf('ab', 'wa')) ? 'text-[#00853F]' : 'text-ink-600'}`}>sim</p>
                         {card('wa', '', true)}
-                                                {link('respondeu', edgeLit(edgeOf('wa', 'ag')))}
+                                                {link('sim, respondeu', edgeLit(edgeOf('wa', 'ag')))}
                         {card('ag', '', true)}
                     </div>
                     <div>
