@@ -66,7 +66,7 @@ export const IntegrationsFlowV2 = () => {
                         <Reveal delay={100}>
                             <div ref={listRef} className="relative">
                                 <span aria-hidden="true" className="absolute left-3 top-0 bottom-0 w-px bg-ink-300" />
-                                <ul className="space-y-4">
+                                <ul className="space-y-4 lg:space-y-24 lg:py-[12vh]">
                                     {INTEGRATIONS.map((item, i) => (
                                         <motion.li key={item.name} className="relative pl-10" initial={{ opacity: 0, y: 28 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '0px 0px -12% 0px' }} transition={{ duration: 0.5, ease: 'easeOut' }}>
                                             <span
