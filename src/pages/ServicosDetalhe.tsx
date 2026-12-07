@@ -1,13 +1,9 @@
 
-import { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import PageLayout from '@/components/layout/PageLayout';
-import { Button } from '@/components/ui/button';
-import { CheckCircle, ArrowRight, BarChart3, Settings, Users, Zap, TrendingUp, Target, Database, MessageSquare, LayoutTemplate, Cpu, X, Calendar } from 'lucide-react';
-import Section from '@/components/ui/Section';
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
-import BookingModal from '@/components/shared/BookingModal';
+import { Users, Zap, TrendingUp, Database, LayoutTemplate, Cpu } from 'lucide-react';
+import { PageHero } from '@/fnhome/components/home/v2/PageHero';
+import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
 import SEO from '@/components/shared/SEO';
 
 // --- DATA SOURCE ---
@@ -194,18 +190,14 @@ const servicosData = {
 const ServicosDetalhe = () => {
   const { slug } = useParams<{ slug: string }>();
   const service = slug ? servicosData[slug as keyof typeof servicosData] : null;
-  const [isBookingOpen, setIsBookingOpen] = useState(false);
-  const [selectedService, setSelectedService] = useState<{ title: string; description: string } | null>(null);
 
   if (!service) {
     return (
       <PageLayout>
-        <Section variant="dark" className="py-32 min-h-screen flex flex-col justify-center items-center">
-          <h1 className="text-2xl md:text-3xl text-white font-bold mb-4">Serviço não encontrado</h1>
-          <Button asChild className="btn-green-flat">
-            <Link to="/servicos">Voltar para Serviços</Link>
-          </Button>
-        </Section>
+        <PageHero title="Serviço não encontrado" cta={null} />
+        <section className="bg-white py-16 text-center">
+          <Link to="/servicos" className="inline-flex h-12 items-center rounded-lg bg-[#00CC6A] px-6 text-sm font-semibold text-black">Voltar para Serviços</Link>
+        </section>
       </PageLayout>
     );
   }
@@ -222,208 +214,52 @@ const ServicosDetalhe = () => {
           { name: service.title, url: `https://revhackers.com.br/servicos/${slug}` }
         ]}
       />
-      {/* 1. HERO SECTION - Black Standard Hero */}
-      <section className="relative py-20 md:py-28 bg-black border-b border-zinc-900">
-        <div className="max-w-4xl mx-auto px-6 text-center space-y-6">
-          <h1 className="font-sans text-3xl sm:text-4xl md:text-5xl font-extrabold text-white leading-[1.2] tracking-tight text-center max-w-3xl mx-auto">
-            {service.title}
-          </h1>
-          <p className="text-zinc-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed max-w-2xl mx-auto text-center">
-            {service.subtitle}
-          </p>
-          <div className="pt-2 flex justify-center">
-            <Button
-              onClick={() => setIsBookingOpen(true)}
-              className="bg-[#00CC6A] text-zinc-950 hover:bg-[#00b35e] font-extrabold text-sm sm:text-base h-12 px-8 rounded-xl shadow-lg transition-all"
-            >
-              <span>Auditar Minha Operação →</span>
-            </Button>
-          </div>
-        </div>
-      </section>
+      <PageHero title={service.title} sub={service.subtitle} />
 
-      {/* 2. O QUE FAZEMOS (What We Do), Fundo 100% Branco Puro */}
-      <section className="py-20 bg-white text-zinc-900 border-b border-zinc-200/80">
-        <div className="max-w-6xl mx-auto px-6 space-y-12">
-          <div className="max-w-2xl mx-auto text-center space-y-2">
-            <h2 className="text-zinc-900 text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-              A Engenharia de Execução
-            </h2>
-            <p className="text-zinc-500 text-xs sm:text-sm leading-relaxed max-w-xl mx-auto">
-              Conheça as entregas técnicas e os módulos que compõem este sistema.
-            </p>
+      <section className="bg-white py-16 md:py-24">
+        <div className="mx-auto max-w-[1216px] px-5 md:px-6">
+          <div className="mx-auto max-w-[760px] text-center">
+            <span className="block text-sm font-semibold text-[#00853F]">O que fazemos</span>
+            <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">As entregas deste serviço.</h2>
           </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="mt-12 grid gap-4 md:mt-16 md:grid-cols-2 lg:grid-cols-4">
             {service.whatWeDo.map((item, i) => (
-              <div
-                key={i}
-                className="p-5 rounded-xl bg-zinc-50/70 border border-zinc-200/80 hover:border-zinc-300 hover:bg-zinc-50 transition-all flex flex-col justify-between space-y-4 cursor-pointer group"
-                onClick={() => setSelectedService(item)}
-              >
-                <div className="space-y-2">
-                  <h3 className="text-zinc-900 font-bold text-base tracking-tight">
-                    {item.title}
-                  </h3>
-                  <p className="text-zinc-500 text-xs leading-relaxed font-normal">
-                    {item.description}
-                  </p>
-                </div>
-                <div className="pt-3 border-t border-zinc-200/60 flex items-center justify-between text-xs font-bold text-zinc-900 group-hover:text-zinc-600 transition-colors">
-                  <span>Saiba Mais</span>
-                  <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-all" />
-                </div>
+              <div key={item.title} className="relative overflow-hidden rounded-3xl border border-black/10 bg-white p-7">
+                <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 50% at 100% 0%, rgba(0,204,106,0.07), transparent 70%)' }} />
+                <span className="relative inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#00CC6A] text-sm font-semibold text-black">{i + 1}</span>
+                <h3 className="relative mt-5 text-xl font-bold leading-snug tracking-tight text-black">{item.title}</h3>
+                <p className="relative mt-2 text-base leading-relaxed text-ink-600">{item.description}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 3. COMO FUNCIONA (How It Works), Timeline Horizontal 1px no Fundo Branco */}
-      <section className="py-20 bg-white text-zinc-900 border-b border-zinc-200/80">
-        <div className="max-w-6xl mx-auto px-6 space-y-12">
-          <div className="max-w-2xl mx-auto text-center space-y-2">
-            <h2 className="text-zinc-900 text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-              Teardown Logístico (Passo a Passo)
-            </h2>
-            <p className="text-zinc-500 text-xs sm:text-sm leading-relaxed max-w-xl mx-auto">
-              Como implementamos e ativamos este módulo na sua operação B2B.
-            </p>
+      <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 50% at 80% 100%, rgba(0,204,106,0.14), transparent 70%), radial-gradient(40% 40% at 0% 0%, rgba(0,204,106,0.08), transparent 70%)' }} />
+        <div className="relative mx-auto max-w-[1216px] px-5 md:px-6">
+          <div className="mx-auto max-w-[760px] text-center">
+            <span className="block text-sm font-semibold text-[#00CC6A]">Como funciona</span>
+            <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">Do primeiro passo à operação rodando.</h2>
           </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {service.howItWorks.map((step, i) => (
-              <div key={i} className="border-t border-zinc-200 pt-5 space-y-2">
-                <span className="text-zinc-400 font-sans font-semibold text-xs tracking-wider block">
-                  {step.step} / Passo
-                </span>
-                <h3 className="text-zinc-900 font-bold text-base tracking-tight">
-                  {step.title}
-                </h3>
-                <p className="text-zinc-500 text-xs leading-relaxed font-normal">
-                  {step.description}
-                </p>
-              </div>
-            ))}
+          <div className="relative mt-12 md:mt-16">
+            <div className="absolute left-0 right-0 top-[14px] hidden h-px bg-white/15 lg:block" aria-hidden="true" />
+            <ol className="relative grid gap-4 md:grid-cols-2 lg:grid-cols-4 lg:gap-5">
+              {service.howItWorks.map((step, i) => (
+                <li key={step.title} className="relative lg:pt-10">
+                  <span className="mb-3 flex h-[29px] w-[29px] items-center justify-center rounded-full border border-[#00CC6A] bg-black text-xs font-semibold text-white lg:absolute lg:left-0 lg:top-0 lg:mb-0">{i + 1}</span>
+                  <div className="h-full rounded-3xl border border-white/10 bg-white/[0.03] p-6">
+                    <h3 className="text-xl font-bold leading-snug text-white">{step.title}</h3>
+                    <p className="mt-2 text-base leading-relaxed text-ink-300">{step.description}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
         </div>
       </section>
 
-      {/* 4. RESULTADOS (Results), Fundo 100% Branco Puro com Números Pretos */}
-      <section className="py-20 bg-white text-zinc-900 border-b border-zinc-200/80">
-        <div className="max-w-5xl mx-auto px-6 space-y-10">
-          <div className="max-w-2xl mx-auto text-center space-y-2">
-            <h2 className="text-zinc-900 text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-              Eficiência Pós-Implementação
-            </h2>
-            <p className="text-zinc-500 text-xs sm:text-sm leading-relaxed max-w-xl mx-auto">
-              Resultados médios auditados conquistados por operações parceiras.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
-            {service.results.map((result, i) => (
-              <div key={i} className="p-6 rounded-xl bg-zinc-50/70 border border-zinc-200/80 text-center space-y-2">
-                <div className="text-3xl sm:text-4xl font-extrabold text-zinc-950 tracking-tight">
-                  {result.value}
-                </div>
-                <p className="text-zinc-500 text-xs font-semibold uppercase tracking-wider">
-                  {result.label}
-                </p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 5. CTA FINAL, Fundo Branco Puro */}
-      <section className="py-20 bg-white text-zinc-900">
-        <div className="max-w-3xl mx-auto px-6 text-center space-y-4">
-          <h2 className="text-zinc-900 text-2xl sm:text-3xl font-extrabold tracking-tight">
-            Está com o caixa sangrando?
-          </h2>
-          <p className="text-zinc-500 text-sm max-w-xl mx-auto leading-relaxed">
-            Avaliaremos sua operação tecnicamente e te diremos exatamente porque seu marketing não fecha a conta. Call bruta e pontual.
-          </p>
-          <div className="pt-2">
-            <Button
-              onClick={() => setIsBookingOpen(true)}
-              className="bg-zinc-950 text-white hover:bg-zinc-800 font-bold text-sm h-12 px-8 rounded-xl shadow-xs transition-all"
-            >
-              Auditar Minha Operação →
-            </Button>
-          </div>
-        </div>
-      </section>
-
-      {/* Booking Modal */}
-      <BookingModal
-        isOpen={isBookingOpen}
-        onClose={() => setIsBookingOpen(false)}
-      />
-
-      {/* Service Detail Popup - Design System Match */}
-      {selectedService && (
-        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
-          {/* Dark Overlay */}
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            onClick={() => setSelectedService(null)}
-            className="absolute inset-0 bg-black/95 backdrop-blur-xl"
-          />
-
-          {/* Modal Content */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95, y: 20 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.95, y: 20 }}
-            className="relative w-full max-w-2xl bg-white rounded-lg shadow-sm overflow-hidden border border-zinc-200"
-          >
-            {/* Header - Same as CallDiagnosticModal */}
-            <div className="p-8 md:p-12 border-b border-zinc-100 flex justify-between items-start">
-              <div className="space-y-2">
-                <span className="text-xs font-sans font-bold text-revgreen uppercase tracking-wider">{service?.number}. {service?.title}</span>
-                <h2 className="text-xl md:text-2xl font-bold text-zinc-900 tracking-tight">
-                  {selectedService.title}
-                </h2>
-              </div>
-              <button onClick={() => setSelectedService(null)} className="p-2 hover:bg-zinc-100 transition-colors">
-                <X className="w-6 h-6 text-black" />
-              </button>
-            </div>
-
-            {/* Body */}
-            <div className="p-8 md:p-12 space-y-8">
-              {/* Description */}
-              <p className="text-lg text-zinc-500 font-light leading-relaxed">
-                {selectedService.description}
-              </p>
-
-              {/* Context Badge */}
-              <div className="border-l-2 border-revgreen pl-6 py-2">
-                <span className="text-xxs font-bold uppercase tracking-wider text-zinc-400 block mb-1">Parte do Projeto</span>
-                <span className="text-lg font-bold text-black tracking-tight">{service?.title}</span>
-              </div>
-
-              {/* CTA */}
-              <Button
-                onClick={() => {
-                  setSelectedService(null);
-                  setIsBookingOpen(true);
-                }}
-                className="w-full h-20 bg-black text-white hover:bg-revgreen hover:text-black font-bold uppercase tracking-[0.2em] text-xs transition-all duration-500 cursor-pointer rounded-lg"
-              >
-                <Calendar className="w-5 h-5 mr-4" />
-                Agendar Diagnóstico de {selectedService.title}
-                <ArrowRight className="w-5 h-5 ml-4" />
-              </Button>
-            </div>
-          </motion.div>
-        </div>
-      )}
-
+      <FinalCtaV2 />
     </PageLayout>
   );
 };
