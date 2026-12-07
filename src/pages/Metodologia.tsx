@@ -179,15 +179,15 @@ const Metodologia = () => {
                 </div>
             </section>
 
-            <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
+            <section className="relative overflow-x-clip bg-black py-16 text-white md:py-24">
                 <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: "radial-gradient(55% 50% at 80% 100%, rgba(0,204,106,0.16) 0%, transparent 70%), radial-gradient(40% 40% at 0% 0%, rgba(0,204,106,0.08) 0%, transparent 70%)" }} />
-                <div className="relative mx-auto grid max-w-[1216px] gap-10 px-5 md:px-6 lg:grid-cols-[5fr_7fr] lg:gap-16">
-                    <div className="lg:sticky lg:top-40 lg:self-start">
+                <div className="relative mx-auto grid max-w-[1216px] gap-10 px-5 md:px-6 lg:grid-cols-[7fr_5fr] lg:gap-16">
+                    <div className="lg:order-2 lg:sticky lg:top-40 lg:self-start">
                         <span className="block text-sm font-semibold text-[#00CC6A]">Ciclo de implementação</span>
                         <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] md:text-[48px]">O que fazemos e o que você recebe em cada etapa.</h2>
                         <p className="mt-5 max-w-[440px] text-lg leading-relaxed text-ink-300">O ciclo inicial dura 90 dias, em quatro etapas.</p>
                     </div>
-                    <ol className="space-y-4">
+                    <ol className="space-y-4 lg:order-1">
                         {ETAPAS.map((e, i) => (
                             <li key={e.t} className="rounded-3xl border border-white/10 bg-[#111] p-7">
                                 <div className="flex items-center gap-4">
