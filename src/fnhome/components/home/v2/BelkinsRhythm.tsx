@@ -121,12 +121,12 @@ export const CasesRow: React.FC = () => (
     </Section>
 );
 
-/** Depoimentos dos clientes, texto literal como já publicado no site atual (revhackers.com.br). Os de Daniel Lestinge vêm do site usefunnels.io. */
+/** Depoimentos dos clientes, texto literal como já publicado no site atual (revhackers.com.br). O de Daniel Lestinge foi ditado pelo fundador. */
 type Depo = { quote: string; author: string; role: string; image?: string };
 const ORDER = ['fmu-virtual', 'anhembi-morumbi', 'cruzeiro-sul', 'bldn', 'heineken', 'lindoya', 'emagrecentro', 'toefl', 'agence-mr', 'placlux', 'idee'];
 const PHOTOS: Record<string, string> = { 'cruzeiro-sul': '/uploads/oftw/author-cruzeiro-sul.jpg' };
 const LESTINGE: Depo = {
-    quote: 'Cancelei HubSpot (R$ 1.200/mês), Mailchimp (R$ 400/mês) e RD Station (R$ 800/mês). Economizo R$ 2.400/mês com resultado melhor.',
+    quote: 'Contratei a RevHackers e o Giulliano fez um excelente trabalho. Criou nossa máquina de prospecção com IA e já nos gerou reuniões nos primeiros 30 dias.',
     author: 'Daniel Lestinge',
     role: 'CEO, BlueForecast',
     image: '/uploads/daniel-lestinge.png',
