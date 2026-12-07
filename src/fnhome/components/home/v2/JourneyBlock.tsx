@@ -58,12 +58,42 @@ const EDGES = [...MAIN, 'cond>ia', 'cond>lig', 'ia>reu', 'lig>reu'].map((k) => {
 const ROUTE_SIM = MAIN.concat(['cond>ia', 'ia>reu']).map((k) => { const [a, b] = k.split('>'); return edge(a, b); }).join(' ');
 const ROUTE_NAO = MAIN.concat(['cond>lig', 'lig>reu']).map((k) => { const [a, b] = k.split('>'); return edge(a, b); }).join(' ');
 
+
+const MNode: React.FC<{ n: FNode; goal?: boolean }> = ({ n, goal }) => (
+    <div className="flex items-center gap-3 rounded-2xl border px-4 py-3" style={{ borderColor: goal ? G : 'rgba(255,255,255,0.14)', background: goal ? 'linear-gradient(135deg, rgba(0,204,106,0.3), #111 70%)' : 'linear-gradient(135deg, #0a2a1a, #111 55%)' }}>
+        {n.icon ? <svg width="20" height="20" viewBox="0 0 24 24" className="shrink-0"><path d={BRAND_ICONS[n.icon].d} fill="#fff" /></svg> : <span className="h-2 w-2 shrink-0 rounded-full" style={{ background: G }} />}
+        <div className="min-w-0"><p className="text-sm font-semibold leading-tight text-white">{n.t}</p><p className="text-xs leading-tight text-white/55">{n.d}</p></div>
+    </div>
+);
+const MLine: React.FC<{ label?: string }> = ({ label }) => (
+    <div className="relative mx-auto flex h-6 w-px items-center" style={{ background: 'repeating-linear-gradient(to bottom, #00CC6A 0 4px, transparent 4px 8px)' }}>
+        {label && <span className="absolute left-3 text-[11px] font-semibold" style={{ color: G }}>{label}</span>}
+    </div>
+);
+const MobileFlow: React.FC = () => {
+    const b = (id: string) => byId(id);
+    return (
+        <div className="rounded-3xl border border-white/10 bg-black/40 p-4 md:hidden">
+            {['email', 'espera', 'li', 'wa', 'cond'].map((id, k) => (
+                <React.Fragment key={id}>{k > 0 && <MLine />}<MNode n={b(id)} /></React.Fragment>
+            ))}
+            <div className="mx-auto h-4 w-px" style={{ background: G }} />
+            <div className="grid grid-cols-2 gap-3 border-t pt-0" style={{ borderColor: G }}>
+                <div className="relative pt-4"><span className="absolute left-1/2 top-0 h-4 w-px" style={{ background: G }} /><p className="mb-1 text-center text-[11px] font-semibold" style={{ color: G }}>Sim</p><MNode n={b('ia')} /></div>
+                <div className="relative pt-4"><span className="absolute left-1/2 top-0 h-4 w-px" style={{ background: G }} /><p className="mb-1 text-center text-[11px] font-semibold" style={{ color: G }}>Não</p><MNode n={b('lig')} /></div>
+            </div>
+            <MLine />
+            <MNode n={b('reu')} goal />
+        </div>
+    );
+};
 const Cadence: React.FC = () => {
     const [reduce, setReduce] = useState(false);
     useEffect(() => { setReduce(window.matchMedia('(prefers-reduced-motion: reduce)').matches); }, []);
     return (
         <div>
-            <div className="overflow-x-auto rounded-3xl border border-white/10 bg-black/40 [scrollbar-width:thin]" data-flow-scroll>
+            <MobileFlow />
+            <div className="hidden overflow-x-auto rounded-3xl border border-white/10 bg-black/40 [scrollbar-width:thin] md:block" data-flow-scroll>
                 <svg viewBox="0 0 1306 360" className="block h-auto w-[1000px] min-w-[1000px] md:w-full md:min-w-0" role="img" aria-label="Fluxo ilustrativo de automação: e-mail, espera, LinkedIn, WhatsApp, condição Respondeu?, com ramificação para IA qualifica ou ligação, até reunião agendada">
                     <defs>
                         <pattern id="fgrid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1" fill="rgba(255,255,255,0.07)" /></pattern>
@@ -100,7 +130,7 @@ const Cadence: React.FC = () => {
                     )}
                 </svg>
             </div>
-            <p className="mt-6 text-sm text-ink-400">Fluxo ilustrativo. Canais, ordem e intervalos são ajustados a cada conta, com a sua aprovação antes de sair.<span className="md:hidden"> Arraste para o lado para ver o fluxo inteiro.</span></p>
+            <p className="mt-6 text-sm text-ink-400">Fluxo ilustrativo. Canais, ordem e intervalos são ajustados a cada conta, com a sua aprovação antes de sair.</p>
         </div>
     );
 };
@@ -108,14 +138,36 @@ const Cadence: React.FC = () => {
 /** Três seções separadas, com fundos e ritmos diferentes: entregas (claro, linhas finas), cadência (preto, fluxo), jornada (cinza claro, funil). */
 export const JourneyBlock: React.FC = () => {
     const [i, setI] = useState(0);
+    const jref = useRef<HTMLElement>(null);
     useEffect(() => {
         const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (reduce) return;
-        const t = setInterval(() => setI((v) => (v + 1) % STAGES.length), 3500);
-        return () => clearInterval(t);
-    }, [i]);
+        const desk = window.matchMedia('(min-width: 768px)');
+        const onScroll = () => {
+            if (!desk.matches || !jref.current) return;
+            const r = jref.current.getBoundingClientRect();
+            const span = r.height - window.innerHeight;
+            if (span <= 0) return;
+            const pr = Math.min(0.999, Math.max(0, -r.top / span));
+            setI(Math.floor(pr * STAGES.length));
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+        const t = reduce ? undefined : setInterval(() => { if (!desk.matches) setI((v) => (v + 1) % STAGES.length); }, 3500);
+        return () => { window.removeEventListener('scroll', onScroll); if (t) clearInterval(t); };
+    }, []);
     return (
         <>
+            <section className="relative overflow-clip bg-black py-16 text-white md:py-24">
+                <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(50% 60% at 50% 0%, rgba(0,204,106,0.16) 0%, transparent 70%)' }} />
+                <Container>
+                    <Reveal className="relative mx-auto max-w-[760px] text-center">
+                        <Eyebrow>Cadência de automação</Eyebrow>
+                        <Heading level="section" as="h2" className="mt-4 text-inherit">Uma cadência que conversa por todos os canais.</Heading>
+                    </Reveal>
+                    <div className="relative mt-12"><Cadence /></div>
+                </Container>
+            </section>
+
             <Section tone="light">
                 <Container>
                     <div>
@@ -137,18 +189,8 @@ export const JourneyBlock: React.FC = () => {
                 </Container>
             </Section>
 
-            <section className="relative overflow-clip bg-black py-16 text-white md:py-24">
-                <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(50% 60% at 50% 0%, rgba(0,204,106,0.16) 0%, transparent 70%)' }} />
-                <Container>
-                    <Reveal className="relative mx-auto max-w-[760px] text-center">
-                        <Eyebrow>Cadência de automação</Eyebrow>
-                        <Heading level="section" as="h2" className="mt-4 text-inherit">Uma cadência que conversa por todos os canais.</Heading>
-                    </Reveal>
-                    <div className="relative mt-12"><Cadence /></div>
-                </Container>
-            </section>
-
-            <section className="bg-[#f3f3f0] py-16 md:py-24">
+            <section ref={jref} className="bg-[#f3f3f0] py-16 md:h-[340vh] md:py-0">
+                <div className="md:sticky md:top-[88px] md:flex md:h-[calc(100vh-88px)] md:items-center">
                 <Container>
                     <Reveal className="mx-auto max-w-[760px] text-center">
                         <Eyebrow>Jornada até a reunião</Eyebrow>
@@ -157,8 +199,8 @@ export const JourneyBlock: React.FC = () => {
                     <div className="mt-10 grid gap-10 md:grid-cols-2 md:gap-14">
                         <div className="flex flex-col gap-3">
                             {STAGES.map((s, k) => (
-                                <button key={s.k} onClick={() => setI(k)} aria-expanded={k === i}
-                                    className={`rounded-2xl border px-5 py-4 text-left transition-colors ${k === i ? 'border-ink-300 bg-white' : 'border-transparent bg-white/60 hover:bg-white'}`}>
+                                <button key={s.k} onClick={() => setI(k)} onMouseEnter={() => setI(k)} aria-expanded={k === i}
+                                    className={`rounded-2xl border px-5 py-5 md:py-6 text-left transition-colors ${k === i ? 'border-ink-300 bg-white' : 'border-transparent bg-white/60 hover:bg-white'}`}>
                                     <span className="flex items-center justify-between text-lg font-semibold text-ink-900">
                                         <span>{s.k}{s.you && <span className="ml-2 text-sm font-normal text-ink-500">sua parte</span>}</span>
                                         <span className={k === i ? 'text-[#00A858]' : 'text-ink-400'} aria-hidden="true">{k === i ? '−' : '+'}</span>
@@ -172,10 +214,10 @@ export const JourneyBlock: React.FC = () => {
                                 const w = 100 - k * 11;
                                 const on = k === i;
                                 return (
-                                    <div key={s.f} className="flex h-[88px] items-center justify-center text-center transition-colors duration-300"
+                                    <div key={s.f} className="flex h-[88px] items-center justify-center text-center transition-colors duration-300 md:h-[112px]"
                                         style={{ width: `${w}%`, marginTop: k ? 6 : 0, clipPath: 'polygon(0 0, 100% 0, 94% 100%, 6% 100%)', background: on ? G : '#0b0b0b', color: on ? '#000' : '#fff' }}>
                                         <div>
-                                            <p className="text-base font-semibold md:text-lg">{s.f}</p>
+                                            <p className="text-base font-semibold md:text-xl">{s.f}</p>
                                             <p className={`px-4 text-xs ${on ? 'text-black/70' : 'text-white/60'}`}>{(s as { n?: string }).n || 'a preencher com dado real'}</p>
                                         </div>
                                     </div>
@@ -184,6 +226,7 @@ export const JourneyBlock: React.FC = () => {
                         </div>
                     </div>
                 </Container>
+                </div>
             </section>
         </>
     );
@@ -267,7 +310,7 @@ export const DifferenceCards: React.FC = () => (
         <div className="pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full" style={{ background: 'radial-gradient(circle, rgba(0,204,106,0.22) 0%, rgba(0,204,106,0.05) 55%, transparent 70%)' }} />
         <Container>
             <div className="relative grid gap-10 md:grid-cols-[5fr_6fr] md:gap-16">
-                <div className="md:sticky md:top-28 md:self-start">
+                <div className="md:sticky md:top-[88px] md:flex md:h-[calc(100vh-88px)] md:items-center md:self-start">
                   <Reveal>
                     <Heading level="section" as="h2" className="text-left text-inherit">O que nos diferencia.</Heading>
                     <p className="mt-5 max-w-[460px] text-lg leading-relaxed text-ink-300">

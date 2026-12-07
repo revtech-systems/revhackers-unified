@@ -38,9 +38,9 @@ const TimelineSection = () => {
     <section className="py-24 md:py-48 bg-white overflow-hidden border-y border-zinc-100">
       <div className="container-custom">
         <div className="max-w-6xl mx-auto mb-32">
-          <div className="flex flex-col md:flex-row justify-between items-baseline gap-12">
+          <div className="flex flex-col items-center gap-8 text-center">
             <div className="space-y-6">
-              <div className="flex items-center gap-3">
+              <div className="flex items-center justify-center gap-3">
                 <div className="w-1 h-1 bg-black rounded-full" />
                 <span className="font-sans text-xs text-zinc-400 uppercase tracking-wider font-bold">
                   Jornada & Trajetória
@@ -51,7 +51,7 @@ const TimelineSection = () => {
                 EVOLUTIVA<span className="text-revgreen">.</span>
               </h2>
             </div>
-            <p className="text-lg text-zinc-500 max-w-xs font-medium tracking-tight leading-relaxed">
+            <p className="text-lg text-zinc-500 max-w-md font-medium tracking-tight leading-relaxed">
               De Agência Local para um Ecossistema de Inteligência Integrada.
             </p>
           </div>

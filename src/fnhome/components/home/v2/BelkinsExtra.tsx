@@ -142,20 +142,20 @@ export const CasesCarousel: React.FC = () => {
                         onClickCapture={(e) => { if (drag.current?.moved) e.preventDefault(); }}
                     >
                         {loop.map(({ k, c }, i) => (
-                            <Link key={`${k}-${i}`} to={`/cases/${k}`} draggable={false} aria-hidden={i < n || i >= 2 * n ? true : undefined} tabIndex={i < n || i >= 2 * n ? -1 : 0} className="grid min-h-[300px] w-[88%] shrink-0 snap-start grid-cols-1 gap-6 rounded-3xl border border-ink-200 p-7 transition-colors hover:border-[#00CC6A] md:w-[720px] md:grid-cols-[1fr_240px]">
-                                <div className="flex flex-col justify-between">
+                            <Link key={`${k}-${i}`} to={`/cases/${k}`} draggable={false} aria-hidden={i < n || i >= 2 * n ? true : undefined} tabIndex={i < n || i >= 2 * n ? -1 : 0} className="grid min-h-[280px] w-[84%] shrink-0 snap-start grid-cols-1 gap-5 rounded-3xl border border-ink-200 p-6 transition-colors hover:border-[#00CC6A] md:w-[560px] md:grid-cols-[minmax(0,1fr)_190px]">
+                                <div className="flex min-w-0 flex-col justify-between">
                                     <div>
                                         <div className="flex h-10 items-center"><img src={c.logo} alt={`Logo ${c.title}`} draggable={false} className="max-h-full max-w-[140px] object-contain" /></div>
-                                        <p className="mt-6 text-2xl font-semibold leading-snug text-ink-900">{c.title}</p>
+                                        <p className="mt-5 break-words text-xl font-semibold leading-snug text-ink-900">{c.title}</p>
                                         <p className="mt-1 text-sm text-ink-500">{c.category}</p>
                                     </div>
                                     <span className="mt-6 flex items-center gap-2 text-base font-semibold text-ink-900">Ler o case <ArrowRight className="h-4 w-4" strokeWidth={1.75} /></span>
                                 </div>
                                 <div className="flex flex-col gap-3">
                                     {(c.metrics || []).slice(0, 2).map((m) => (
-                                        <div key={m.label} className="flex flex-1 flex-col justify-center rounded-xl border border-ink-200 px-5 py-4">
-                                            <p className="text-3xl font-semibold text-ink-900">{m.value}</p>
-                                            <p className="text-sm text-ink-500">{m.label}</p>
+                                        <div key={m.label} className="flex min-w-0 flex-1 flex-col justify-center rounded-xl border border-ink-200 px-4 py-3">
+                                            <p className="text-2xl font-semibold text-ink-900">{m.value}</p>
+                                            <p className="break-words text-xs text-ink-500">{m.label}</p>
                                         </div>
                                     ))}
                                 </div>

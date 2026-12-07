@@ -53,7 +53,7 @@ export const FounderShowcase = () => {
           </div>
 
           {/* Founder Bio & Strategic Credentials */}
-          <div className="w-full lg:w-7/12 space-y-6 text-left">
+          <div className="w-full lg:w-7/12 space-y-6 text-center">
             <div className="inline-flex items-center gap-2 border-l-2 border-[#00CC6A] pl-3">
               <span className="text-[#00CC6A] text-xs font-mono font-bold uppercase tracking-[0.2em]">Engenharia de GTM & Founder-Led Growth</span>
             </div>

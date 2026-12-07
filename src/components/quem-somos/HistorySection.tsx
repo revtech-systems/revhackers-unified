@@ -7,9 +7,9 @@ const HistorySection = () => {
       <div className="container-custom">
         {/* Compact Header - Definitive Surgical Scale */}
         <div className="max-w-6xl mx-auto mb-20 md:mb-24">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-baseline">
-            <div className="space-y-6 lg:col-span-8">
-              <div className="flex items-center gap-3">
+          <div className="flex flex-col items-center gap-8 text-center">
+            <div className="space-y-6">
+              <div className="flex items-center justify-center gap-3">
                 <span className="text-revgreen text-xs">•</span>
                 <span className="font-sans text-xs text-zinc-400 uppercase tracking-wider font-bold">
                   ENGENHARIA DE GTM
@@ -20,7 +20,7 @@ const HistorySection = () => {
                 DE RECEITA<span className="text-revgreen">.</span>
               </h2>
             </div>
-            <div className="lg:col-span-4 lg:pt-8 animate-fade-in [animation-delay:200ms]">
+            <div className="max-w-2xl animate-fade-in [animation-delay:200ms]">
               <p className="text-xl md:text-2xl text-zinc-900 font-bold tracking-tight leading-[1.1]">
                 Substituímos o "achismo" por uma estrutura de vendas previsível e automatizada.
               </p>
