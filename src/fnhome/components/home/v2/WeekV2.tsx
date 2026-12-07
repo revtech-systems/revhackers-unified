@@ -15,22 +15,32 @@ const MARCOS = [
     { name: 'Escala', text: 'Operamos ao lado do seu time, ajustamos toda semana e passamos a rotina quando ela anda sozinha.', deliver: 'Operação rodando e time treinado' },
 ] as const;
 
-/** Elemento visual por marco (abstrato, sem dados). */
-const Visual: React.FC<{ k: number }> = ({ k }) => (
+const clamp = (v: number) => Math.min(1, Math.max(0, v));
+const ease = (v: number) => 1 - Math.pow(1 - clamp(v), 3);
+
+/** Visual por marco, dirigido pelo progresso local t (0 a 1). Em t=1 é o desenho final. */
+const Visual: React.FC<{ k: number; t: number }> = ({ k, t }) => (
     <svg viewBox="0 0 240 120" className="h-full w-full" aria-hidden="true">
         {k === 0 && (<g fill="none" stroke="rgba(255,255,255,0.28)" strokeWidth="1">
             <circle cx="120" cy="60" r="18" /><circle cx="120" cy="60" r="36" /><circle cx="120" cy="60" r="54" />
-            <path d="M120 60 L190 22" stroke={G} strokeWidth="1.5" />
-            <circle cx="190" cy="22" r="4" fill={G} stroke="none" /><circle cx="70" cy="88" r="3" fill="#fff" stroke="none" /><circle cx="150" cy="96" r="3" fill="#fff" stroke="none" />
+            <g transform={`rotate(${(t - 1) * 540 - 28.5} 120 60)`}>
+                <path d="M120 60 L190 60" stroke={G} strokeWidth="1.5" />
+                <path d="M120 60 L190 60 L190 44 Z" fill={G} fillOpacity="0.12" stroke="none" />
+            </g>
+            <circle cx="190" cy="22" r="4" fill={G} stroke="none" opacity={ease((t - 0.7) * 3.3)} />
+            <circle cx="70" cy="88" r="3" fill="#fff" stroke="none" opacity={ease((t - 0.25) * 4)} />
+            <circle cx="150" cy="96" r="3" fill="#fff" stroke="none" opacity={ease((t - 0.5) * 4)} />
         </g>)}
-        {k === 1 && (<g stroke="rgba(255,255,255,0.28)" strokeWidth="1">
-            <rect x="40" y="76" width="160" height="22" rx="6" fill="rgba(255,255,255,0.04)" />
-            <rect x="60" y="48" width="120" height="22" rx="6" fill="rgba(255,255,255,0.06)" />
-            <rect x="80" y="20" width="80" height="22" rx="6" fill={G} fillOpacity="0.35" stroke={G} />
+        {k === 1 && (<g strokeWidth="1">
+            {[
+                { x: 40, y: 76, w: 160, from: 0, fill: 'rgba(255,255,255,0.04)', stroke: 'rgba(255,255,255,0.28)' },
+                { x: 60, y: 48, w: 120, from: 0.3, fill: 'rgba(255,255,255,0.06)', stroke: 'rgba(255,255,255,0.28)' },
+                { x: 80, y: 20, w: 80, from: 0.6, fill: 'rgba(0,204,106,0.35)', stroke: G },
+            ].map((r, n) => { const e = ease((t - r.from) / 0.4); return <rect key={n} x={r.x} y={r.y - (1 - e) * 36} width={r.w} height="22" rx="6" fill={r.fill} stroke={r.stroke} opacity={e} />; })}
         </g>)}
         {k === 2 && (<g>
-            {[0, 1, 2, 3, 4].map((n) => (<rect key={n} x={44 + n * 36} y={96 - (n + 1) * 15} width="20" height={(n + 1) * 15} rx="4" fill={n === 4 ? G : 'rgba(255,255,255,0.14)'} />))}
-            <path d="M44 84 L80 72 L116 62 L152 44 L188 24" fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth="1" strokeDasharray="3 4" />
+            {[0, 1, 2, 3, 4].map((n) => { const h = (n + 1) * 15 * ease((t * 1.5 - n * 0.14) / 0.6); return <rect key={n} x={44 + n * 36} y={96 - h} width="20" height={h} rx="4" fill={n === 4 ? G : 'rgba(255,255,255,0.14)'} />; })}
+            <path d="M44 84 L80 72 L116 62 L152 44 L188 24" fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth="1" strokeDasharray="3 4" opacity={ease((t - 0.75) * 4)} />
         </g>)}
     </svg>
 );
@@ -45,6 +55,7 @@ export const WeekV2 = () => {
     const scaleX = useTransform(scrollYProgress, [0, 1], [0, 1]);
     const scaleY = scaleX;
     const act = (i: number) => prog >= (i + 0.15) / MARCOS.length - 0.05;
+    const local = (i: number) => (reduce ? 1 : clamp((prog - i * 0.28) / 0.42));
 
     return (
         <section className="relative overflow-clip bg-black py-16 text-white md:py-24">
@@ -63,16 +74,16 @@ export const WeekV2 = () => {
                     <div className="absolute bottom-0 left-[14px] top-0 w-px bg-white/15 md:hidden" aria-hidden="true" />
                     <motion.div className="absolute left-[14px] top-0 h-full w-px origin-top md:hidden" style={{ background: G, scaleY: reduce ? 1 : scaleY }} aria-hidden="true" />
 
-                    <ol className="relative grid gap-10 md:grid-cols-3 md:gap-8">
+                    <ol className="relative grid gap-10 md:grid-cols-3 md:items-stretch md:gap-8">
                         {MARCOS.map((m, i) => (
-                            <li key={m.name} className="relative pl-12 md:pl-0" style={{ ['--step' as string]: `${i * 40}px` }}>
+                            <li key={m.name} className="relative pl-12 md:pl-0">
                                 <span className="absolute left-0 top-0 flex h-[29px] w-[29px] items-center justify-center rounded-full border bg-black text-xs font-semibold transition-colors duration-500"
                                     style={{ borderColor: act(i) ? G : 'rgba(255,255,255,0.25)', color: act(i) ? G : 'rgba(255,255,255,0.6)' }}>{i + 1}</span>
-                                <div className="md:mt-14 md:[margin-top:calc(3.5rem+var(--step))]">
-                                    <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-[#111] p-3">
+                                <div className="md:mt-14 md:h-full">
+                                    <div className="relative h-full overflow-hidden rounded-3xl border border-white/10 bg-[#111] p-3">
                                         <div className="relative h-[130px] overflow-hidden rounded-xl bg-[#0b0b0b]">
                                             <div className="absolute inset-0" style={{ background: 'radial-gradient(120% 90% at 85% 0%, rgba(0,204,106,0.34) 0%, rgba(0,204,106,0.06) 50%, transparent 70%)' }} />
-                                            <div className="relative h-full w-full"><Visual k={i} /></div>
+                                            <div className="relative h-full w-full"><Visual k={i} t={local(i)} /></div>
                                         </div>
                                         <div className="px-3 pb-3 pt-5">
                                             <p className="text-sm font-semibold text-[#00CC6A]">Marco {i + 1}</p>

@@ -7,7 +7,7 @@ import { Heading } from '../../ui/Heading';
 
 /** Hero preto de página interna: título, subtítulo e CTA. */
 export const PageHero: React.FC<{ title: React.ReactNode; sub: string; cta?: string }> = ({ title, sub, cta = 'Agendar diagnóstico de 30 minutos' }) => (
-    <Section tone="dark" className="pt-32 pb-16 md:pt-40 md:pb-20">
+    <Section tone="dark" className="pt-32 pb-16 md:pt-40 md:pb-20" style={{ background: '#000' }}>
         <Container>
             <div className="mx-auto max-w-[900px] text-center">
                 <Heading level="display" as="h1" className="text-inherit text-[34px] font-extrabold leading-[1.12] md:text-[50px]">{title}</Heading>
