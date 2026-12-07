@@ -86,16 +86,19 @@ const Metodologia = () => {
             />
 
             <section className="bg-white py-16 md:py-24">
-                <div className="mx-auto max-w-[1216px] px-5 md:px-6">
-                    <div className="mx-auto max-w-[760px] text-center"><span className="block text-sm font-semibold text-[#00853F]">Princípios</span><h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">Quatro regras que guiam toda implementação.</h2></div>
-                    <div className="mt-12 grid gap-x-10 gap-y-10 md:mt-16 md:grid-cols-2 lg:grid-cols-4">
-                        {PRINCIPIOS.map(([t, d]) => (
-                            <div key={t} className="border-t-2 border-[#00CC6A] pt-5">
-                                <h3 className="text-xl font-bold leading-snug tracking-tight text-black">{t}</h3>
-                                <p className="mt-2 text-base leading-relaxed text-ink-600">{d}</p>
-                            </div>
-                        ))}
+                <div className="mx-auto grid max-w-[1216px] gap-10 px-5 md:px-6 lg:grid-cols-[4fr_7fr] lg:gap-16">
+                    <div className="lg:sticky lg:top-32 lg:self-start">
+                        <span className="block text-sm font-semibold text-[#00853F]">Princípios</span>
+                        <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">Quatro regras que guiam toda implementação.</h2>
                     </div>
+                    <ul className="divide-y divide-black/10 border-y border-black/10">
+                        {PRINCIPIOS.map(([t, d]) => (
+                            <li key={t} className="grid gap-2 py-7 md:grid-cols-[2fr_3fr] md:gap-10">
+                                <h3 className="text-xl font-bold leading-snug tracking-tight text-black">{t}</h3>
+                                <p className="text-base leading-relaxed text-ink-600">{d}</p>
+                            </li>
+                        ))}
+                    </ul>
                 </div>
             </section>
 
@@ -124,9 +127,13 @@ const Metodologia = () => {
 
             <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
                 <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 50% at 20% 100%, rgba(0,204,106,0.14), transparent 70%)' }} />
-                <div className="relative mx-auto max-w-[860px] px-5 md:px-6">
-                    <div className="mx-auto max-w-[760px] text-center"><span className="block text-sm font-semibold text-[#00CC6A]">Ciclo de implementação</span><h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">O que fazemos e o que você recebe em cada etapa.</h2><p className="mt-4 text-lg leading-relaxed text-ink-300">O ciclo inicial dura 90 dias.</p></div>
-                    <ol className="mt-12 border-l border-white/15 pl-8 md:mt-16 md:pl-12">
+                <div className="relative mx-auto grid max-w-[1216px] gap-10 px-5 md:px-6 lg:grid-cols-[4fr_7fr] lg:gap-16">
+                    <div className="lg:sticky lg:top-32 lg:self-start">
+                        <span className="block text-sm font-semibold text-[#00CC6A]">Ciclo de implementação</span>
+                        <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">O que fazemos e o que você recebe em cada etapa.</h2>
+                        <p className="mt-4 text-lg leading-relaxed text-ink-300">O ciclo inicial dura 90 dias.</p>
+                    </div>
+                    <ol className="ml-5 border-l border-white/15 pl-8 md:pl-12 lg:ml-0">
                         {ETAPAS.map((e, i) => (
                             <li key={e.t} className="relative pb-12 last:pb-0">
                                 <span className="absolute -left-[49px] top-0 flex h-9 w-9 items-center justify-center rounded-full border border-[#00CC6A] bg-black text-sm font-semibold md:-left-[65px]">{i + 1}</span>
