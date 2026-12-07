@@ -42,17 +42,14 @@ export const IntegrationsFlowV2 = () => {
     return (
         <Section tone="muted">
             <Container>
-                <Reveal className="mx-auto max-w-[760px] text-center">
-                    <Eyebrow>Stack conectada</Eyebrow>
-                    <Heading level="section" as="h2" className="mt-4">
-                        Integramos as ferramentas que você já usa.
-                    </Heading>
-                </Reveal>
-
-                <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
-                    <div className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+                    <div className="lg:col-span-5 lg:sticky lg:top-[88px] lg:flex lg:h-[calc(100vh-88px)] lg:items-center lg:self-start">
                         <Reveal>
-                            <p className="text-base leading-relaxed text-ink-600">
+                            <Eyebrow>Stack conectada</Eyebrow>
+                            <Heading level="section" as="h2" className="mt-4 text-left">
+                                Integramos as ferramentas que você já usa.
+                            </Heading>
+                            <p className="mt-5 text-base leading-relaxed text-ink-600">
                                 Nada de trocar de stack à força: conectamos CRM, mídia, WhatsApp e
                                 sistemas internos em uma operação só, com dados auditáveis.
                             </p>
