@@ -213,8 +213,8 @@ export const CadenceFlow: React.FC = () => {
 
     const Pill: React.FC<{ text: string; lit: boolean }> = ({ text, lit }) => (
         <span
-            className={`rounded-full border bg-white px-2.5 py-0.5 text-[11px] font-semibold transition-colors duration-300 ${
-                lit ? 'border-[#00853F] bg-[#00853F] text-white' : 'border-[#BDBDBD] text-ink-600'
+            className={`rounded-full border px-2.5 py-0.5 text-[11px] font-semibold transition-colors duration-300 ${
+                lit ? 'border-[#00853F] bg-[#00853F] text-white' : 'border-[#BDBDBD] bg-white text-ink-600'
             }`}
         >
             {text}
