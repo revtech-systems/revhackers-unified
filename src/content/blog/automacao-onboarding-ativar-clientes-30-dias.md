@@ -1,12 +1,12 @@
 ---
 title: "Automação de Onboarding: O Playbook para Ativar Clientes nos Primeiros 30 Dias"
-description: "70% do churn começa nos primeiros 90 dias. Automação de onboarding garante que todo cliente passe pelas etapas certas, no tempo certo, sem depender de CS manual."
+description: "Automação de onboarding garante que todo cliente passe pelas etapas certas, no tempo certo, sem depender de CS manual."
 category: "Customer Success"
 author: "giulliano-alves"
 date: "2026-02-23"
 ---
 
-O onboarding é o momento da verdade em SaaS B2B. 70% dos churns têm raiz nos primeiros 90 dias (Gainsight). Se o cliente não ativa o produto e não vê valor rápido, a probabilidade de cancelamento dispara.
+O onboarding é o momento da verdade em SaaS B2B. Se o cliente não ativa o produto e não vê valor rápido, a probabilidade de cancelamento dispara.
 
 Onboarding manual não escala. Automatizar o onboarding garante consistência, velocidade e visibilidade sobre quem está travado.
 

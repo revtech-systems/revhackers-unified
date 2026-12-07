@@ -11,9 +11,7 @@ Founders amam falar de número de usuários e tamanho do time. VCs (Venture Capi
 ## Resumo
 
 - **Growth a qualquer custo morreu**: A era do dinheiro barato (ZIRP) acabou. Hoje, crescer com unit economics ruim é suicídio. O mercado premia crescimento EFICIENTE.
-- **Churn é o assassino silencioso**: Se você tem churn mensal de 5%, você perde metade da empresa em um ano. Arrume o balde furado antes de abrir a torneira de vendas.
 - **Cash Conversion Cycle**: SaaS bom recebe adiantado (Plano Anual). Isso financia o crescimento sem diluir o founder. Venda anual, pague comissão mensal.
-- **O número mágico: 3x**: Seu LTV deve ser pelo menos 3x maior que seu CAC. Se for menor que isso, você está pagando para trabalhar.
 
 ## Unit Economics
 
@@ -27,9 +25,8 @@ A lucratividade direta de uma única unidade vendida (um cliente), desconsideran
 
 ### Burn Multiple
 
-A métrica definitiva de eficiência. Quanto de dinheiro você queima para gerar R$ 1 de ARR novo?
+A métrica definitiva de eficiência.
 
-Bench: < 1.5x (Excelente), 1.5-2.5x (Bom), > 3x (Perigoso)
 
 ### CAC Payback
 
@@ -39,15 +36,13 @@ Bench: < 12 meses (Ideal), < 18 meses (Aceitável para Enterprise)
 
 ### NRR (Net Revenue Retention)
 
-Quanto sua base de clientes cresce sozinha (Upsell - Churn). Se > 100%, você cresce mesmo sem vendas novas.
+Quanto sua base de clientes cresce sozinha (Upsell - Churn).
 
-Bench: > 110% (SaaS B2B saudável)
 
 ### Rule of 40
 
 Growth Rate (%) + Profit Margin (%). A soma deve ser maior que 40.
 
-Bench: Se sua startup cresce 100% ao ano, pode ter margem de -60%.
 
 ## O Teste do Elevador (Para Investors)
 

@@ -21,13 +21,12 @@ O jogo mudou de **Quantidade** para **Relevância Extrema**. Se o seu email não
 
 Cold Email é uma mensagem comercial enviada para um desconhecido, mas altamente direcionada, pesquisada e focada em resolver uma dor provável daquele cargo/indústria.
 
-**Visão Amadora:** "Comprar uma lista de 10.000 emails e enviar a mesma mensagem genérica 'Compre meu serviço' para todos."
 
 **Visão Profissional:** "Selecionar 50 empresas ideais (ICP), pesquisar seus desafios recentes e mandar um email sob medida que agrega valor antes de pedir algo."
 
 ## Por que Cold Email ainda é a melhor máquina de ROI?
 
-Apesar do ruído, o email frio continua gerando um **ROI 4x maior** que mídias pagas para vendas complexas de alto ticket. Por quê? Porque ele é direto, escalável e, se bem feito, cria um relacionamento pessoal com o decisor.
+Por quê? Porque ele é direto, escalável e, se bem feito, cria um relacionamento pessoal com o decisor.
 
 Enquanto no anúncio você espera o cliente levantar a mão, no Cold Email você escolhe quem quer atender. É o controle total da sua receita.
 
@@ -41,7 +40,6 @@ Esqueça 'Vi seu site e achei legal'. Use gatilhos reais: Vagas abertas, Funding
 
 > "Observação: 'Vi que abriram vaga para VP de Vendas'. E-mail: 'A chegada do novo VP sugere expansão em Outbound...'"
 
-**Impacto:** 32% taxa de resposta vs 3% da média de mercado.
 
 ### 2. Problem-Agitation-Solution (PAS)
 
@@ -51,7 +49,6 @@ Apresente um problema específico que eles provavelmente têm, agite a dor e mos
 
 > "'Empresas de SaaS perdem 23% dos leads qualificados na passagem de bastão MKT-Vendas. Isso representa R$ 200k/mês no seu volume...'"
 
-**Impacto:** +45% em taxa de abertura e curiosidade.
 
 ### 3. O 'Break-Up' Email Estratégico
 
@@ -61,7 +58,6 @@ O último email da cadência não é para chorar, é para qualificar através da
 
 > "'Estou assumindo que [Processo X] não é prioridade agora, então vou parar de insistir para não lotar sua caixa. Se mudar de ideia, estou por aqui.'"
 
-**Impacto:** O email que mais gera 'Ressurreição' de leads (24%).
 
 ## Por que seus emails vão para o Spam? (Sinais)
 
@@ -74,7 +70,6 @@ O último email da cadência não é para chorar, é para qualificar através da
 
 - SPF, DKIM e DMARC Configurados (Obrigatório)
 - Domínio aquecido (Warmup) por no mínimo 30 dias
-- Listas Limpas (Bounce rate abaixo de 2% ou bloqueio)
 - CTAs de baixo atrito ('Interesse?' em vez de 'Reunião?')
 - Texto simples (Plain Text) > HTML bonitinho
 

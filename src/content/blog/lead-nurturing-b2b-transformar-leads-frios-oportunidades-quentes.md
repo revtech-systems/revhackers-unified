@@ -1,12 +1,12 @@
 ---
 title: "Lead Nurturing B2B: Como Transformar Leads Frios em Oportunidades Quentes"
-description: "80% dos leads não estão prontos para comprar. Mas 80% vão comprar nos próximos 24 meses. Lead nurturing transforma timing errado em deal no momento certo."
+description: "Lead Nurturing B2B: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Marketing"
 author: "giulliano-alves"
 date: "2026-01-06"
 ---
 
-80% dos leads B2B não estão prontos para comprar quando entram no CRM. Mas 80% deles vão comprar nos próximos 24 meses (Forrester). Nurturing mantém você top-of-mind até o momento certo.
+Nurturing mantém você top-of-mind até o momento certo.
 
 ---
 

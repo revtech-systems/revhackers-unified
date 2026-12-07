@@ -1,12 +1,12 @@
 ---
 title: "Branding B2B: Por que Empresas com Marca Forte Vendem Mais e Mais Rápido"
-description: "Branding em B2B não é logo bonito. É o que faz o prospect escolher você antes mesmo do primeiro contato. Empresas com brand recognition têm sales cycles 30% menores."
+description: "Branding em B2B não é logo bonito. É o que faz o prospect escolher você antes mesmo do primeiro contato."
 category: "Marketing"
 author: "giulliano-alves"
 date: "2026-01-09"
 ---
 
-Branding em B2B não é logo. É a razão pela qual o prospect já confia em você antes do first call. Empresas com brand recognition forte têm sales cycles 30% menores e win rates 20% maiores.
+Branding em B2B não é logo. É a razão pela qual o prospect já confia em você antes do first call.
 
 ---
 

@@ -1,14 +1,13 @@
 ---
-title: "CS para SaaS Low Touch: Escalar Retenção com 1 CSM para 500+ Contas"
-description: "High-touch CS não escala para SMB. Low-touch CS automatiza 90% das interações e deixa o humano para os 10% que realmente precisam. Veja o modelo que funciona."
+title: "CS para SaaS Low Touch: Como Escalar a Retenção sem Aumentar o Time"
+description: "CS para SaaS Low Touch: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Customer Success"
 author: "giulliano-alves"
 date: "2026-02-13"
 ---
 
-Customer Success high-touch funciona para Enterprise: 1 CSM para 20-30 contas, calls mensais, EBRs trimestrais. Mas para SMB com ticket de R$200-2.000/mês? Impossível economicamente.
+Customer Success high-touch funciona para Enterprise: 1 CSM para 20-30 contas, calls mensais, EBRs trimestrais. Impossível economicamente.
 
-CS Low Touch resolve: 1 CSM gerencia 500+ contas, com 90% das interações automatizadas e o humano atuando apenas nos 10% que realmente precisam.
 
 ---
 

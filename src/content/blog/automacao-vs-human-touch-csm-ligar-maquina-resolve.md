@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-02-07"
 ---
 
-O debate entre automação e human touch em CS é falso. Não é "um ou outro". É "cada um no momento certo". Empresas que automatizam 100% perdem a relação humana. Empresas que não automatizam nada não escalam.
+O debate entre automação e human touch em CS é falso. Não é "um ou outro". É "cada um no momento certo". Empresas que não automatizam nada não escalam.
 
 ---
 
@@ -41,4 +41,3 @@ O debate entre automação e human touch em CS é falso. Não é "um ou outro". 
 
 ## Implementação
 
-O [Funnels](https://usefunnels.io) permite configurar essa matriz no CRM: workflows automáticos para os 80% e alertas para o CSM nos 20% que precisam de toque humano.

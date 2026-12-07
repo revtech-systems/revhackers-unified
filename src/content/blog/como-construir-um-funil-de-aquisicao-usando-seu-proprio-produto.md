@@ -19,8 +19,6 @@ Em vez de gastar dinheiro com Ads para levar pessoas a uma Landing Page, gaste d
 
 As pessoas estão cansadas de baixar ebooks que nunca leem. Elas querem resolver problemas. Quando sua marca oferece a solução gratuita para um problema pequeno, você ganha a confiança para vender a solução para o problema grande.
 
-- **5x**: Mais barato que Ads (Longo Prazo)
-- **40%**: Conversão de Ferramenta -> Lead
 - **SEO**: Ímã de Backlinks
 
 ## Anatomia de um Sidecar Product

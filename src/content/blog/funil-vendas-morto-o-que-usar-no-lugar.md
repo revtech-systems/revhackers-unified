@@ -1,12 +1,12 @@
 ---
 title: "Por que o Funil de Vendas Está Morto: E o que Usar no Lugar"
-description: "O funil de vendas foi inventado em 1898. Em receita recorrente, ele ignora até 93% do valor do cliente. Conheça a alternativa e como fazer a transição."
+description: "Por que o Funil de Vendas Está Morto: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "RevOps"
 author: "giulliano-alves"
 date: "2026-03-02"
 ---
 
-O funil de vendas é o modelo mais utilizado no mundo comercial. E também o mais desatualizado. Criado em 1898 por Elias St. Elmo Lewis como modelo AIDA (Attention, Interest, Desire, Action), ele foi projetado para vendas transacionais: o cliente compra uma vez e a relação termina.
+O funil de vendas é o modelo mais utilizado no mundo comercial. E também o mais desatualizado. Elmo Lewis como modelo AIDA (Attention, Interest, Desire, Action), ele foi projetado para vendas transacionais: o cliente compra uma vez e a relação termina.
 
 Em modelos de receita recorrente (SaaS, assinaturas, contratos anuais), essa premissa é fundamentalmente errada. A venda não é o final. É o começo.
 
@@ -14,7 +14,7 @@ Em modelos de receita recorrente (SaaS, assinaturas, contratos anuais), essa pre
 
 ## O Problema Fundamental do Funil
 
-O funil termina na conversão. Em receita recorrente, entre 72% e 93% do Lifetime Value (LTV) de um cliente é gerado **após** a primeira venda (fonte: Totango, Gainsight). Isso significa que uma empresa que otimiza apenas o funil está investindo toda a energia em, no máximo, 28% do valor total.
+O funil termina na conversão.
 
 | O que o Funil Mede | O que o Funil Ignora |
 |---|---|
@@ -40,7 +40,6 @@ Se o funil é tão limitado, por que a maioria das empresas ainda o usa? Existem
 | 4 | Aquisição é mais mensurável | Métricas de pós-venda são mais complexas |
 | 5 | Incentivos são desalinhados | Vendedores são comissionados por new business, não por retenção |
 
-O resultado: empresas investem 80% do budget em aquisição e 20% em retenção, quando a distribuição de valor é exatamente o oposto.
 
 ---
 
@@ -50,7 +49,7 @@ Empresas que operam exclusivamente com mentalidade de funil enfrentam problemas 
 
 ### 1. Churn Alto nos Primeiros 90 Dias
 
-Sem um processo de onboarding e ativação estruturado, os clientes adquiridos pelo funil nunca encontram valor. Segundo a Wyzowl, 86% dos clientes dizem que seriam mais leais a uma empresa que investe em onboarding.
+Sem um processo de onboarding e ativação estruturado, os clientes adquiridos pelo funil nunca encontram valor.
 
 ### 2. NRR Abaixo de 100%
 
@@ -131,7 +130,7 @@ Se vendedores são comissionados apenas por new business, eles vão vender para 
 
 ## Conclusão: Não Abandone o Funil. Expanda Ele.
 
-O funil não precisa morrer. Ele precisa crescer. O lado esquerdo do Bowtie é o funil tradicional. O lado direito é onde 72% a 93% do valor mora.
+O funil não precisa morrer. Ele precisa crescer. O lado esquerdo do Bowtie é o funil tradicional.
 
 A empresa que mede apenas aquisição está cega para a maior parte do valor que gera. A empresa que mede o ciclo completo (aquisição + retenção + expansão) tem visão total e controle real sobre sua receita.
 

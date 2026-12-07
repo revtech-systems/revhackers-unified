@@ -14,7 +14,7 @@ export const FAQS: readonly FaqItem[] = [
     },
     {
         q: 'Como é o diagnóstico de 30 minutos?',
-        a: 'Uma sessão gratuita e objetiva. Olhamos a sua operação, apontamos onde a receita está vazando e indicamos os próximos passos. Sem compromisso.',
+        a: 'Uma sessão gratuita e objetiva. Olhamos a sua operação, apontamos onde a receita está vazando e indicamos os próximos passos.',
     },
     {
         q: 'Quanto tempo dura uma implementação?',

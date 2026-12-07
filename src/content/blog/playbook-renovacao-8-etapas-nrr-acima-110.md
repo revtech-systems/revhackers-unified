@@ -1,6 +1,6 @@
 ---
-title: "Playbook de Renovação: 8 Etapas para NRR Acima de 110%"
-description: "Renovação não começa 30 dias antes do contrato vencer. Começa no dia 1. Este playbook de 8 etapas garante NRR acima de 110% com processo, não sorte."
+title: "Playbook de Renovação: 8 Etapas para Elevar o NRR"
+description: "Renovação não começa 30 dias antes do contrato vencer. Começa no dia 1."
 category: "Customer Success"
 author: "giulliano-alves"
 date: "2026-02-14"
@@ -8,7 +8,6 @@ date: "2026-02-14"
 
 "Quando começa o processo de renovação?" A maioria responde: "30 dias antes do vencimento." Resposta errada. A renovação começa no dia 1 do contrato. Se você só pensa em renovação quando faltam 30 dias, já perdeu.
 
-Este playbook de 8 etapas garante NRR (Net Revenue Retention) acima de 110%, transformando renovação em extensão natural do sucesso.
 
 ---
 

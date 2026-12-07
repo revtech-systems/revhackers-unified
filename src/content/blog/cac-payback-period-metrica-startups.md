@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-03-08"
 ---
 
-A maioria dos líderes de SaaS conhece o LTV:CAC ratio. Quando o LTV é 5 vezes o CAC, parece ótimo. Mas existe um detalhe que muitas vezes passa despercebido: o LTV é calculado ao longo de toda a vida do cliente, que pode ser de 3 a 5 anos. Se o CAC é R$15k e o LTV é R$75k, a matemática parecer perfeita. Mas se o payback desse investimento demora 24 meses, a empresa precisa financiar 24 meses de caixa negativo por cliente antes de ver qualquer retorno.
+A maioria dos líderes de SaaS conhece o LTV:CAC ratio. Quando o LTV é 5 vezes o CAC, parece ótimo. Mas existe um detalhe que muitas vezes passa despercebido: o LTV é calculado ao longo de toda a vida do cliente, que pode ser de 3 a 5 anos. Mas se o payback desse investimento demora 24 meses, a empresa precisa financiar 24 meses de caixa negativo por cliente antes de ver qualquer retorno.
 
 O CAC Payback Period revela exatamente isso: quanto tempo leva para a empresa recuperar o investimento feito na aquisição de cada cliente. É a métrica que separa empresas que crescem de forma saudável daquelas que crescem morrendo devagar.
 
@@ -47,7 +47,7 @@ O LTV:CAC ratio é uma métrica de eficiência de longo prazo. O CAC Payback é 
 | B (perigoso) | 6:1 | 28 meses | Precisa de capital constante |
 | C (eufórico) | 10:1 | 36 meses | LTV alto mas payback tão longo que a empresa não sobrevive |
 
-O cenário B ilustra o problema: um LTV:CAC excelente, mas um payback que exige quase 2.5 anos de financiamento por cliente. Se a empresa adquire 100 clientes por trimestre, precisa de capital para financiar a aquisição de 600 a 1.000 clientes simultaneamente antes que os primeiros comecem a gerar retorno.
+O cenário B ilustra o problema: um LTV:CAC excelente, mas um payback que exige quase 2.5 anos de financiamento por cliente.
 
 ---
 

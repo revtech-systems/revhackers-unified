@@ -32,7 +32,7 @@ Magic Number = Incremento de ARR / Investimento em S&M que gerou esse incremento
 | Gastos S&M no Q1 | R$400.000 |
 | **Magic Number** | **R$500k / R$400k = 1.25** |
 
-Um Magic Number de 1.25 significa que cada R$1 investido em S&M gerou R$1.25 de ARR incremental. Isso é excelente e indica que a empresa deve investir mais.
+Isso é excelente e indica que a empresa deve investir mais.
 
 ---
 
@@ -46,7 +46,7 @@ Um Magic Number de 1.25 significa que cada R$1 investido em S&M gerou R$1.25 de 
 | < 0.5 | Ineficiente | Queimando dinheiro para crescer | Parar, diagnosticar e reorganizar |
 | < 0.25 | Crítico | Destruição de valor | Reavaliar modelo de go-to-market |
 
-Contexto importa. Um Magic Number de 0.6 em uma empresa early-stage que está construindo brand awareness pode ser aceitável temporariamente. O mesmo 0.6 em uma empresa madura com ARR de R$50M é um sinal de problema sério.
+Contexto importa. Um Magic Number de 0.6 em uma empresa early-stage que está construindo brand awareness pode ser aceitável temporariamente.
 
 ---
 
@@ -140,7 +140,7 @@ Retorno existe mas é marginal. Antes de investir mais, otimize:
 
 ### Cenário 3: Magic Number < 0.5
 
-Cada real investido gera menos que R$0.50 de ARR. Pare de escalar e investigue:
+Pare de escalar e investigue:
 
 1. O ICP está errado? Leads que chegam não convertem.
 2. O processo de vendas está quebrado? Win rate muito baixo.

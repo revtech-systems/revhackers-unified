@@ -8,7 +8,7 @@ date: "2024-01-10"
 
 A maioria das startups constrói seu stack de vendas como um monstro de Frankenstein: ferramentas desconexas, coladas com silver tape, gerando dados duplicados e silos de informação.
 
-Um **Revenue Operating System (RevOS)** moderno não é sobre ter mais ferramentas. É sobre fluxo de dados. O objetivo é remover 100% da entrada manual de dados, permitindo que seus vendedores vendam, não preencham formulários.
+Um **Revenue Operating System (RevOS)** moderno não é sobre ter mais ferramentas. É sobre fluxo de dados.
 
 ## Resumo
 

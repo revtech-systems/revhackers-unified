@@ -71,7 +71,6 @@ O SPICED foi criado pela Winning by Design como alternativa ao BANT (Budget, Aut
 | **Tempo de Discovery** | 15 minutos | 45 a 60 minutos | 30 a 45 minutos |
 | **Saída** | Qualificado ou não | Champion validado, economic buyer mapeado | Dor quantificada, urgência identificada |
 
-A recomendação para a maioria das empresas B2B brasileiras é usar **SPICED como framework principal** e complementar com elementos do MEDDIC para deals enterprise (acima de R$100k de ACV).
 
 ---
 
@@ -174,7 +173,7 @@ Forecasting preciso é o que separa operações de vendas maduras de operações
 
 ### A Regra dos 3x
 
-Pipeline qualificado deve ser, no mínimo, 3 vezes a meta de receita do período. Se a meta do trimestre é R$300k e o pipeline é R$600k, há um gap de coverage que exige ação imediata em geração de demanda.
+Pipeline qualificado deve ser, no mínimo, 3 vezes a meta de receita do período.
 
 ---
 

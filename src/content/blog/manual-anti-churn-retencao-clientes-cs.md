@@ -17,7 +17,7 @@ O cliente que reclama ainda quer comprar. O cliente perigoso é aquele que para 
 
 ## O Manual Anti-Churn: Retenção como Estratégia
 
-Manter um cliente é 5x a 25x mais barato que adquirir um novo. Mesmo assim, 80% do budget vai para aquisição. Vamos inverter essa lógica com playbooks de defesa.
+Vamos inverter essa lógica com playbooks de defesa.
 
 ## Health Score
 
@@ -44,7 +44,6 @@ Melhor um cliente pagando menos do que um ex-cliente. Se perceber risco financei
 ## Sinais de Risco (Red Accounts)
 
 - Mudança de Padrinho (Seu campeão saiu da empresa). Isso é alerta vermelho imediato.
-- Queda drástica no uso (Logins caíram 30%).
 - Faturas atrasadas recorrentemente.
 - Fusão ou Aquisição (M&A) do cliente.
 

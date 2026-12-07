@@ -15,7 +15,6 @@ Muitos founders acham que vão contratar "um menino de Growth" que vai resolver 
 - **Growth é Processo, não Pessoa:** Se você contratar um 'Head de Growth' mas não der a ele recursos de engenharia, ele vira apenas um analista de marketing glorificado.
 - **Autonomia Radical:** O time de Growth não pode depender da aprovação do VP de Produto para mudar a cor de um botão. Eles precisam de autonomia para quebrar coisas (com segurança).
 - **T-Shaped Professionals:** Busque generalistas. O Designer que escreve copy. O Dev que entende de SEO. Especialistas sofrem em Growth early-stage.
-- **Cultura de Erro:** Se o time tem medo de falhar, eles vão testar apenas coisas óbvias. Para ter ganhos de 10x, você precisa tolerar 9 testes falhos.
 
 ## Growth Pod (Squad)
 
@@ -51,11 +50,11 @@ Geralmente um Founder ou um T-Shaped Marketer. Faz tudo (Copy, Ads, Dados). O ob
 
 ### Fase 2: A Força-Tarefa (Series A)
 
-Não contrata ninguém novo. Pega emprestado 20% do tempo de um Dev e um Designer 'emprestados' dos times de Core para rodar experimentos focados.
+Não contrata ninguém novo.
 
 ### Fase 3: O Growth Pod (Scale-Up)
 
-Time dedicado e autônomo. Tem meta própria (ex: Aumentar ativação em 20%) e não responde ao Roadmap de Produto tradicional.
+Time dedicado e autônomo.
 
 ## Sinais de Disfunção
 

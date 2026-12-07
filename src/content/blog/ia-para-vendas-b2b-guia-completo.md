@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-03-01"
 ---
 
-A Inteligência Artificial deixou de ser uma promessa e virou ferramenta operacional para vendas B2B. Em 2024, 65% das empresas B2B já utilizam alguma forma de IA no processo comercial (McKinsey).
+A Inteligência Artificial deixou de ser uma promessa e virou ferramenta operacional para vendas B2B.
 
 Mas a adoção é desigual: enquanto algumas empresas usam IA em cada etapa do funil, outras ainda estão presas em "vamos testar ChatGPT para emails". Este guia mapeia todas as aplicações práticas de IA em vendas B2B.
 

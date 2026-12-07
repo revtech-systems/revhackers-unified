@@ -1,12 +1,12 @@
 ---
 title: "Video Marketing B2B: YouTube, Shorts e Vídeo Personalizado para Pipeline"
-description: "Vídeo é consumido por 72% dos B2B buyers no processo de compra. YouTube para awareness, shorts para engagement e vídeo personalizado para conversão."
+description: "YouTube para awareness, shorts para engagement e vídeo personalizado para conversão."
 category: "Marketing"
 author: "giulliano-alves"
 date: "2026-01-05"
 ---
 
-72% dos B2B buyers assistem vídeo durante o processo de decisão (Google). Vídeo não é opcional em 2026 - é obrigatório.
+Vídeo não é opcional em 2026 - é obrigatório.
 
 ---
 

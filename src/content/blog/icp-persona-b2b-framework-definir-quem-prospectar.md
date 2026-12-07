@@ -1,12 +1,11 @@
 ---
 title: "ICP e Persona B2B: O Framework para Definir Quem Você Deveria Estar Prospectando"
-description: "80% dos problemas de prospecção nascem de um ICP mal definido. Prospectar a empresa errada é jogar dinheiro fora. Veja o framework para definir ICP e persona com precisão."
+description: "Prospectar a empresa errada é jogar dinheiro fora. Veja o framework para definir ICP e persona com precisão."
 category: "Estratégia"
 author: "giulliano-alves"
 date: "2026-01-15"
 ---
 
-80% dos problemas de prospecção nascem antes do primeiro email: prospectar a empresa errada. Um ICP bem definido é a diferença entre 2% e 15% de conversion rate.
 
 ---
 

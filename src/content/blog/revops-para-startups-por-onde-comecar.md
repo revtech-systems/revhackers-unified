@@ -115,7 +115,6 @@ Essa reunião substitui dezenas de conversas ad hoc e garante que todos estejam 
 | Dashboard | Google Sheets ou Notion | R$0 | As 5 métricas em um lugar |
 | Automação | Make (Integromat) | R$100/mês | Conectar CRM com outras ferramentas |
 
-Custo total: R$0 a R$800/mês. Tudo que uma startup precisa para os primeiros R$3M de ARR.
 
 ---
 

@@ -6,7 +6,7 @@ author: "equipe-revhackers"
 date: "2025-12-25"
 ---
 
-A maioria dos times de marketing ainda usa IA como um "Google melhorado" ou um "redator júnior". O verdadeiro salto de produtividade (10x-100x) não vem de prompts melhores, mas da construção de **Agentes Autônomos** que não apenas "falam", mas "fazem".
+A maioria dos times de marketing ainda usa IA como um "Google melhorado" ou um "redator júnior".
 
 ## A Anatomia de um Agente de Growth
 
@@ -29,16 +29,14 @@ APIs e integrações que dão ao agente "mãos" para agir: enviar emails, postar
 Como transformamos 1 hora de vídeo bruto em 2 semanas de conteúdo distribuído em 4 canais, sem intervenção humana na criação.
 
 - **Trigger]** Novo arquivo de vídeo upado no Google Drive
-- **Agent 1]** **Transcritor:** Usa Whisper AI para converter áudio em texto com >98% de precisão.
 - **Agent 2]** **Analista:** Identifica 3 temas virais, extrai key takeaways e citações memoráveis.
 - **Agent 3]** **Editor:** Escreve 1 Artigo de Blog (SEO), 5 Posts LinkedIn (Carrossel/Texto), 1 Newsletter.
 - **Action]** Salva rascunhos no Notion/CMS prontos para revisão humana.
 
-**Resultado:** Redução de custo de produção de conteúdo em 90%. Aumento de frequência em 400%.
 
 ## Blueprint #02: O Pesquisador SDR Autônomo
 
-SDRs humanos perdem 40% do tempo pesquisando sobre o lead antes de ligar. Agentes fazem isso em segundos.
+Agentes fazem isso em segundos.
 
 ### Passo 1: Enriquecimento Contextual
 

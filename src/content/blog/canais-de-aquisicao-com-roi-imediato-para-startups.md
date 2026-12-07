@@ -12,7 +12,6 @@ A maioria das startups brasileiras tem a estratégia de aquisição preguiçosa:
 
 ## Resumo
 
-- **A Regra dos 50%:** Você deve gastar 50% do tempo construindo o produto e 50% testando canais de tração. Produto bom sem distribuição morre.
 - **Lei dos Rendimentos Decrescentes:** Todo canal satura. O primeiro milhão em ads é fácil, o décimo é difícil. Esteja sempre testando o próximo canal antes do atual morrer.
 - **Product-Channel Fit:** Produtos complexos (Enterprise) não vendem no Instagram. Produtos impulsivos (B2C) não vendem com Cold Call. O canal deve casar com o produto.
 - **Não Diversifique Cedo:** Achar um canal que funciona é difícil. Quando achar, extraia tudo dele. Só diversifique quando o custo marginal disparar.
@@ -59,11 +58,11 @@ Liste TODOS os 19 canais de tração possíveis (framework Bullseye). Não julgu
 
 ### 2. O Middle Ring (Prováveis)
 
-Selecione 3 a 5 canais que parecem promissores. Rode testes baratos (< R$ 1000) e rápidos (< 1 semana) em cada um.
+Selecione 3 a 5 canais que parecem promissores.
 
 ### 3. O Bullseye (O Canal Principal)
 
-Foque 80% do recurso no ÚNICO canal que funcionou melhor. Escale até saturar. Startups morrem por tentar 5 canais ao mesmo tempo.
+Escale até saturar. Startups morrem por tentar 5 canais ao mesmo tempo.
 
 ## Erros de Distribuição
 

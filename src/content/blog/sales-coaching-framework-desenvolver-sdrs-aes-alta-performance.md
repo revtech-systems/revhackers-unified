@@ -1,12 +1,12 @@
 ---
 title: "Sales Coaching: O Framework para Desenvolver SDRs e AEs de Alta Performance"
-description: "Empresas com sales coaching estruturado têm 28% mais win rate. Não é sobre corrigir - é sobre desenvolver. Veja o framework de coaching."
+description: "Sales Coaching: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2025-12-12"
 ---
 
-Sales coaching estruturado gera 28% mais win rate (CSO Insights). O segredo? Não corrigir - desenvolver.
+O segredo? Não corrigir - desenvolver.
 
 ---
 

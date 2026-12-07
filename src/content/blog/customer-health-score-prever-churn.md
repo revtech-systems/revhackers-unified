@@ -127,7 +127,6 @@ Clientes no vermelho estão em risco iminente de churn. A resposta deve ser imed
 
 ## Como Calibrar os Pesos
 
-Os pesos padrão (40% produto, 30% engajamento, 20% financeiro, 10% suporte) são um bom ponto de partida, mas devem ser calibrados com dados reais.
 
 O processo de calibração:
 

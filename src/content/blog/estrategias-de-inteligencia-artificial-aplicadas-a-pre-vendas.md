@@ -23,13 +23,11 @@ A IA Generativa não serve para escrever emails robóticos em massa. Ela serve p
 
 Automação é colocar um robô para fazer tarefas repetitivas sem supervisão (ex: Disparo de Email). Augmentation (Aumentação) é dar superpoderes ao humano (ex: O robô sussurra a resposta certa no ouvido do vendedor durante a negociação).
 
-**Visão Amadora:** "Quero uma IA para mandar 10.000 emails por dia sozinho."
 
-**Visão Profissional:** "Quero uma IA que analise 10.000 leads e me diga quais os 50 que eu devo ligar pessoalmente agora."
 
 ## O Fim do Trabalho Braçal
 
-Estudos mostram que SDRs gastam apenas 30% do tempo vendendo. O resto é perdido em CRM, pesquisa e tarefas administrativas. A IA inverte essa pirâmide.
+O resto é perdido em CRM, pesquisa e tarefas administrativas. A IA inverte essa pirâmide.
 
 Imagine um estagiário genial que leu toda a internet, decorou seu playbook de vendas e trabalho 24h por dia. Esse é o seu novo assistente de IA.
 
@@ -41,7 +39,6 @@ Esqueça a busca manual por CNAE ou Tech Stack. A IA constrói o dossiê complet
 
 **Exemplo Real:** "Prompt: 'Analise o site da [Empresa], identifique o ICP deles, liste 3 concorrentes diretos e sugira 2 dores latentes para um Diretor de Vendas.'"
 
-**Impacto:** Redução de 70% no tempo de pesquisa pré-call.
 
 ### 2. Hiper-Personalização em Escala
 
@@ -49,15 +46,13 @@ Não é sobre trocar o {{nome}}. É sobre conectar a proposta de valor com o con
 
 **Exemplo Real:** "IA lê o Relatório Anual da empresa alvo, identifica que eles querem 'Expandir para LATAM' e escreve um intro email focado nisso."
 
-**Impacto:** 3x mais respostas positivas em cold emails.
 
 ### 3. Objection Handling em Tempo Real
 
 Durante a call, a IA 'ouve' a objeção e sugere a melhor resposta baseada no playbook da empresa.
 
-**Exemplo Real:** "Cliente: 'Está caro'. IA (na tela do SDR): 'O cliente mencionou preço. Use a técnica de ancoragem com ROI: Mostre que o custo de inação é R$ 50k/mês.'"
+**Exemplo Real:** "Cliente: 'Está caro'. IA (na tela do SDR): 'O cliente mencionou preço.
 
-**Impacto:** Aumento de 24% na conversão de SDRs júnior.
 
 ## Onde a IA falha (Cuidado)
 

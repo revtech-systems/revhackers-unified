@@ -19,9 +19,6 @@ Se ninguém discorda do que você diz, provavelmente ninguém está prestando at
 
 Em um mar de conteúdo gerado por IA e "dicas de especialista" genéricas, a única coisa que não pode ser commoditizada é uma visão de mundo única e corajosa.
 
-- **+326%** Oportunidades Inbound
-- **92%** Aumento de Autoridade
-- **43%** Maior Ticket Médio
 
 ## O Framework PLG (4 Pilares)
 

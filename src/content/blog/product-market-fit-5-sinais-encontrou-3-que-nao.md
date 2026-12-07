@@ -27,7 +27,6 @@ Estar em um bom mercado com um produto que pode satisfazer aquele mercado.
 
 ### A Regra dos 40% (Sean Ellis)
 
-Se 40% dos seus usuários disserem que ficariam 'Muito Desapontados' se seu produto sumisse, você tem PMF.
 
 ### Crescimento Orgânico Real
 
@@ -78,5 +77,4 @@ Abs,
 ## Ilusões de PMF (Falso Positivo)
 
 - Imprensa e Hype: Sair na Forbes não é PMF. É ego.
-- Investimento VC: Levantar R$ 10M não valida o produto, valida seu pitch.
 - Parcerias Grandes: Fechar com a Microsoft pode ser ótimo, mas se o usuário final não usa, é 'Contract-Market Fit', não Product-Market Fit.

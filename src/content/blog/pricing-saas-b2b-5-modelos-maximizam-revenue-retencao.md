@@ -1,12 +1,12 @@
 ---
 title: "Pricing para SaaS B2B: Os 5 Modelos que Maximizam Revenue e Retenção"
-description: "Pricing é a alavanca de crescimento mais subestimada. Uma mudança de 1% no preço gera 11% de aumento em profit. Veja os 5 modelos de pricing."
+description: "Pricing é a alavanca de crescimento mais subestimada. Veja os 5 modelos de pricing."
 category: "Estratégia"
 author: "giulliano-alves"
 date: "2025-12-16"
 ---
 
-Uma melhoria de 1% no pricing gera 11% de aumento em profit (McKinsey). É a alavanca mais poderosa que ninguém otimiza.
+É a alavanca mais poderosa que ninguém otimiza.
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Event Marketing B2B: ROI Real de Eventos Presenciais e Virtuais"
-description: "Eventos B2B geram 3x mais pipeline qualificado que qualquer outro canal, mas só se medidos e executados corretamente. Veja como calcular ROI real de eventos."
+description: "Event Marketing B2B: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Growth"
 author: "giulliano-alves"
 date: "2026-01-29"
 ---
 
-Eventos B2B geram o pipeline mais qualificado: 68% dos marketers B2B dizem que eventos geram a maior quantidade de leads qualificados (Bizzabo). Mas a maioria não sabe calcular o ROI.
+Mas a maioria não sabe calcular o ROI.
 
 ---
 

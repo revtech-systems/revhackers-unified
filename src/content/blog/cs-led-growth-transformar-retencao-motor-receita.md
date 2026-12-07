@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-02-11"
 ---
 
-A narrativa está mudando: Customer Success não é mais centro de custo. É motor de receita. Empresas com NRR acima de 120% crescem 2x mais rápido que empresas com NRR abaixo de 100%, mesmo com o mesmo investimento em aquisição (Bessemer).
+A narrativa está mudando: Customer Success não é mais centro de custo. É motor de receita.
 
 CS-Led Growth é a estratégia que transforma cada conta retida em oportunidade de expansão, referral e advocacy.
 

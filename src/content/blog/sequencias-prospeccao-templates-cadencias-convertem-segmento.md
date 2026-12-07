@@ -22,7 +22,6 @@ Uma sequência que funciona para SMB falha em Enterprise. O volume, canais, timi
 | D5 | Telefone | Quick call | Engajamento |
 | D7 | Email | Breakup | Urgência |
 
-**Total: 5 touches, 7 dias | Response rate: 12-18%**
 
 ### Mid-Market (R$5k-50k ACV)
 
@@ -36,7 +35,6 @@ Uma sequência que funciona para SMB falha em Enterprise. O volume, canais, timi
 | D11 | Email | ROI calculation | Business case |
 | D14 | Email | Breakup | Urgência |
 
-**Total: 7 touches, 14 dias | Response rate: 8-15%**
 
 ### Enterprise (> R$50k ACV)
 
@@ -53,7 +51,6 @@ Uma sequência que funciona para SMB falha em Enterprise. O volume, canais, timi
 | D21 | Gift/swag | Attention grabber | Diferenciação |
 | D25 | Email | Breakup | Catalisador |
 
-**Total: 10 touches, 25 dias | Response rate: 5-12%**
 
 ---
 

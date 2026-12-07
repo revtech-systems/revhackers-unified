@@ -10,7 +10,6 @@ Você pode dobrar seu faturamento de duas formas: dobrando o tráfego (caro e di
 
 ## Resumo
 
-- **Above the Fold**: 100% dos usuários veem o topo do site. Só 20% chegam no rodapé. Coloque sua proposta de valor e CTA antes da dobra.
 - **Mobile First é passado**: Hoje é 'Mobile Only' para B2C e 'Mobile Filter' para B2B (pesquiso no celular, compro no desktop). Se seu site é lento no 4G, você está perdendo dinheiro.
 - **Copy > Design**: Um site feio com copy boa converte mais que um site lindo com copy confusa. O usuário compra palavras, não pixels.
 - **Prova Social**: Logos de clientes e depoimentos não são enfeite. São redutores de ansiedade. Coloque perto do botão de CTA.
@@ -31,7 +30,7 @@ O usuário entende o que você vende em 3 segundos? Se não, ele sai. 'Soluçõe
 
 ### Fricção (O esforço)
 
-Cada campo extra no formulário custa 10-15% de conversão. Peça apenas o email primeiro.
+Peça apenas o email primeiro.
 
 ### Urgência (O porquê agora?)
 

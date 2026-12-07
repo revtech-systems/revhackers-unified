@@ -19,9 +19,6 @@ Se você faz a mesma tarefa no computador mais de 3 vezes por semana, ela deve s
 
 A promessa da automação não é apenas "ganhar tempo". É garantir consistência. Um robô nunca esquece de fazer o follow-up, nunca tem um "dia ruim" e nunca deixa um lead esfriar por distração.
 
-- **14.5%**: Aumento em Produtividade de Vendas
-- **80%**: Leads Nurtured fecham melhor
-- **3x**: Retenção com Onboarding Auto
 
 ## Anatomia de um Workflow
 
@@ -51,7 +48,6 @@ Não trate todos os leads igual. Dê pontos quando eles visitam a página de pre
 
 > "Lead visitou Preços (+20pts). Lead abriu email (+5pts). Se Score > 50, Alertar Vendas."
 
-**Resultado:** Foco do time de vendas nos 10% que estão prontos para comprar.
 
 ### 02. A Reativação de 'Leads Mortos'
 
@@ -59,7 +55,6 @@ A maioria dos leads não compra agora, mas compra depois. Crie uma automação p
 
 > "Email simples: 'Oi [Nome], você ainda está procurando resolver [Problema] ou posso arquivar seu contato?'"
 
-**Resultado:** Recupera 3-5% da base inativa sem custo de aquisição.
 
 ### 03. Nurturing Baseado em Clique
 
@@ -67,7 +62,6 @@ Se o lead clicou no link sobre 'Integrações', mande emails sobre técnica. Se 
 
 > "Segmentação automática baseada no interesse demonstrado."
 
-**Resultado:** Aumento de 2x no Click-Through-Rate (CTR).
 
 ### 04. O 'Hand-Raiser' Alert
 

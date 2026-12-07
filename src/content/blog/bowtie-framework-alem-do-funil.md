@@ -1,6 +1,6 @@
 ---
 title: "Bowtie Framework: O Modelo Completo de Receita Recorrente que Substitui o Funil"
-description: "O funil de vendas foi inventado em 1898 e ignora até 93% do valor do cliente. Descubra como o Bowtie Framework captura o ciclo completo de receita recorrente com métricas, benchmarks e implementação prática."
+description: "Bowtie Framework: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "RevOps"
 author: "giulliano-alves"
 date: "2026-03-14"
@@ -14,9 +14,9 @@ O Bowtie Framework, criado pela Winning by Design, resolve essa limitação ao c
 
 ## Por que o Funil de Vendas Não Funciona para Receita Recorrente
 
-O funil de vendas foi concebido em 1898 por Elias St. Elmo Lewis e popularizado como modelo AIDA (Attention, Interest, Desire, Action). Foi projetado para vendas transacionais, onde a relação com o cliente termina após a compra.
+Elmo Lewis e popularizado como modelo AIDA (Attention, Interest, Desire, Action). Foi projetado para vendas transacionais, onde a relação com o cliente termina após a compra.
 
-Em modelos de receita recorrente (SaaS, assinaturas, contratos anuais), a dinâmica é completamente diferente. Segundo dados da Totango e da Gainsight, entre 72% e 93% do Lifetime Value (LTV) de um cliente é gerado **após** a primeira venda. Isso significa que otimizar apenas o funil de aquisição é como construir uma casa e esquecer de colocar o telhado.
+Em modelos de receita recorrente (SaaS, assinaturas, contratos anuais), a dinâmica é completamente diferente. Isso significa que otimizar apenas o funil de aquisição é como construir uma casa e esquecer de colocar o telhado.
 
 Os problemas específicos do modelo de funil em receita recorrente incluem:
 
@@ -116,7 +116,7 @@ O que as melhores empresas fazem neste estágio:
 2. **Documento de expectativas**: resumo do que foi vendido, prazos, entregáveis e critérios de sucesso
 3. **Transição estruturada AE → CS**: toda informação do discovery é transferida para que o CS não precise refazer perguntas
 
-O pior erro possível é fechar a venda e deixar o cliente esperando. Segundo pesquisa da Salesforce, 68% dos clientes B2B mudam de fornecedor por se sentirem negligenciados, não por encontrarem produto melhor.
+O pior erro possível é fechar a venda e deixar o cliente esperando.
 
 ---
 
@@ -189,7 +189,7 @@ Os três motores de expansão:
 | 110% a 130% | Excelente | Motor de crescimento orgânico ativo |
 | > 130% | Elite | Snowflake (158%), Datadog (130%) |
 
-Uma empresa com NRR de 120% duplica sua receita recorrente a cada 3.8 anos, sem adquirir um único cliente novo. Quando combinada com aquisição saudável, o crescimento se torna exponencial.
+Quando combinada com aquisição saudável, o crescimento se torna exponencial.
 
 ---
 
@@ -265,7 +265,7 @@ O Bowtie Framework não é apenas um modelo visual. É um sistema operacional pa
 
 A implementação começa com o mapeamento das métricas atuais e a identificação do maior gargalo. A partir daí, cada melhoria gera resultados compostos que, ao longo do tempo, transformam a operação de receita.
 
-Empresas que adotam o Bowtie como framework central de operação reportam, em média, melhoria de 15% a 30% em NRR nos primeiros 12 meses. O segredo não está em uma mudança radical. Está em medir, identificar, otimizar e repetir.
+O segredo não está em uma mudança radical. Está em medir, identificar, otimizar e repetir.
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "A/B Testing B2B: O Guia para Testes que Realmente Movem Métricas"
-description: "90% dos A/B tests falham porque testam a coisa errada. Em B2B, teste o que impacta pipeline: messaging, pricing, CTA e fluxos de conversão."
+description: "Em B2B, teste o que impacta pipeline: messaging, pricing, CTA e fluxos de conversão."
 category: "Growth"
 author: "giulliano-alves"
 date: "2025-12-17"
 ---
 
-90% dos testes não geram resultado porque testam coisas triviais. Em B2B, teste o que impacta revenue.
+Em B2B, teste o que impacta revenue.
 
 ---
 

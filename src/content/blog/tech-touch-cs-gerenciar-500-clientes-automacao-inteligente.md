@@ -1,12 +1,12 @@
 ---
-title: "Tech-Touch CS: Como Gerenciar 500+ Clientes com Automação Inteligente"
-description: "High-touch não escala. Tech-touch gerencia 500+ clientes por CSM com automação, in-app messaging e self-service. Veja o playbook completo."
+title: "Tech-Touch CS: Como Atender Muitos Clientes com Automação Inteligente"
+description: "Tech-Touch CS: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Customer Success"
 author: "giulliano-alves"
 date: "2025-12-21"
 ---
 
-High-touch = 1 CSM para 20 clientes (caro). Tech-touch = 1 CSM para 500+ (escalável). A qualidade da experiência pode ser igual com automação inteligente.
+High-touch = 1 CSM para 20 clientes (caro). A qualidade da experiência pode ser igual com automação inteligente.
 
 ---
 

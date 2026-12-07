@@ -1,12 +1,12 @@
 ---
 title: "Sales Enablement: Como Equipar Seu Time de Vendas para Fechar Mais"
-description: "Sales enablement aumenta win rates em 15-25%. Não é só treinamento - é conteúdo certo, na hora certa, para o vendedor certo. Veja o framework."
+description: "Sales Enablement: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2025-12-14"
 ---
 
-Sales enablement bem feito aumenta win rates em 15-25% (Highspot). É o sistema de dar ao vendedor tudo que precisa para vender.
+É o sistema de dar ao vendedor tudo que precisa para vender.
 
 ---
 

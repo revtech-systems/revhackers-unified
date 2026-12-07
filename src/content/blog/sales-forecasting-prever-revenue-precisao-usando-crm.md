@@ -1,12 +1,12 @@
 ---
 title: "Sales Forecasting: Como Prever Revenue com Precisão Usando Seu CRM"
-description: "Apenas 45% dos forecast de vendas são precisos. Com dados de CRM limpos e metodologia correta, precisão sobe para 80%+. Veja os 4 métodos de forecast."
+description: "Sales Forecasting: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "CRM e ferramentas"
 author: "giulliano-alves"
 date: "2025-12-29"
 ---
 
-Apenas 45% dos forecast de vendas são precisos (CSO Insights). A causa? Dados ruins, pipeline inflado e achismo. Com CRM limpo e método, precisão sobe para 80%+.
+A causa? Dados ruins, pipeline inflado e achismo.
 
 ---
 

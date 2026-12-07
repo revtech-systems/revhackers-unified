@@ -1,12 +1,12 @@
 ---
 title: "Landing Pages que Convertem: Anatomia, Templates e Otimização para B2B"
-description: "A landing page média converte 2.35%. As top 10% convertem 11%+. A diferença? Estrutura, copy e CTA. Veja a anatomia exata de landing pages B2B de alta conversão."
+description: "Estrutura, copy e CTA. Veja a anatomia exata de landing pages B2B de alta conversão."
 category: "Marketing"
 author: "giulliano-alves"
 date: "2026-01-12"
 ---
 
-A landing page média converte 2.35%. As top 10% convertem 11%+. A diferença não é design - é estrutura, copy e CTA.
+A diferença não é design - é estrutura, copy e CTA.
 
 ---
 

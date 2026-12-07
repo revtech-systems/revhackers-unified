@@ -9,8 +9,6 @@ date: "2026-03-14"
 ## Resumo
 
 - **Design sobre Esforço:** Aceleração de receita não vem de trabalhar mais horas, mas de construir um sistema preditivo com os 6 modelos de Revenue Architecture.
-- **Retenção & Expansão > Aquisição:** De 72% a 93% do LTV é gerado no pós-venda (lado direito do Bowtie Framework).
-- **Handoffs com SLA:** Estabelecer SLAs de atendimento (< 5 min) e passagem de bastão de SDR → AE → CS aumenta a velocidade de receita em até 25%.
 
 Em um cenário B2B cada vez mais competitivo, a diferença entre empresas que crescem de forma previsível e aquelas que lutam para manter receita não está nas ferramentas ou no tamanho do time de vendas. A diferença está na **arquitetura de receita**: um sistema projetado intencionalmente para gerar, reter e expandir receita de forma escalável.
 
@@ -20,7 +18,7 @@ Este guia apresenta os fundamentos da Revenue Architecture, os 6 modelos que a s
 
 ## O Problema: Por que a Maioria das Empresas B2B Não Consegue Escalar Receita
 
-De acordo com pesquisas da Forrester e da Winning by Design, cerca de 72% das empresas B2B de receita recorrente não conseguem escalar receita de forma previsível. A raiz do problema não é falta de leads, de vendedores ou de investimento. O problema é estrutural.
+A raiz do problema não é falta de leads, de vendedores ou de investimento. O problema é estrutural.
 
 A maioria dessas empresas opera com o que chamamos de **receita acidental**, ou seja, crescimento que acontece apesar dos processos, não por causa deles. Marketing gera leads que vendas não quer. Vendas fecha clientes que Customer Success não consegue reter. CS apaga incêndios em vez de expandir contas. O resultado é crescimento caro, imprevisível e insustentável.
 
@@ -33,7 +31,7 @@ Esse ciclo se repete porque cada departamento otimiza suas próprias métricas e
 | Customer Success | NPS, tickets | Foco em reter, não expandir |
 | Produto | Feature adoption | Desconectado do impacto em receita |
 
-Quando cada time puxa para um lado diferente, a empresa perde receita em cada transição. Segundo a Bridge Group, empresas sem processos de handoff definidos perdem até 25% da receita potencial apenas na transição entre vendas e pós-vendas.
+Quando cada time puxa para um lado diferente, a empresa perde receita em cada transição.
 
 > "Revenue Architecture não é sobre ferramentas. É sobre projetar um sistema onde cada interação com o cliente gera receita previsível."
 >
@@ -45,7 +43,7 @@ Quando cada time puxa para um lado diferente, a empresa perde receita em cada tr
 
 Revenue Architecture é a **engenharia aplicada ao crescimento de receita**. Da mesma forma que um arquiteto projeta um edifício antes de construí-lo, um Revenue Architect projeta o sistema de receita antes de escalá-lo.
 
-A disciplina foi formalizada por **Jacco van der Kooij**, fundador da **Winning by Design**, uma das consultorias de receita mais respeitadas do mundo. A Winning by Design já treinou mais de 1.000 empresas SaaS globalmente, incluindo nomes como Uber, Dropbox, Adobe e Miro.
+A disciplina foi formalizada por **Jacco van der Kooij**, fundador da **Winning by Design**, uma das consultorias de receita mais respeitadas do mundo.
 
 A premissa central é simples: **receita não é resultado de esforço individual, é resultado de design deliberado.** Quando o sistema está bem projetado, equipes medianas produzem resultados excelentes. Quando o sistema é ruim, nem os melhores profissionais conseguem entregar resultados consistentes.
 
@@ -80,7 +78,7 @@ Toda empresa de receita recorrente tem apenas três alavancas para crescer:
 2. **Retenção**: manter a receita existente (medida pelo GRR)
 3. **Expansão**: aumentar a receita de clientes existentes (medida pelo NRR)
 
-O erro mais comum das empresas B2B é investir 80% do orçamento e esforço em aquisição quando, segundo a Totango, entre 72% e 93% do Lifetime Value (LTV) de um cliente é gerado após a venda inicial. Em outras palavras, a maior parte do valor está no lado direito do funil, não no esquerdo.
+Em outras palavras, a maior parte do valor está no lado direito do funil, não no esquerdo.
 
 ### Benchmarks de Retenção e Expansão
 
@@ -91,11 +89,11 @@ O erro mais comum das empresas B2B é investir 80% do orçamento e esforço em a
 | **Logo Churn** (mensal) | > 5% | 3-5% | 2-3% | 1-2% | < 1% |
 | **Revenue Churn** (mensal) | > 3% | 2-3% | 1-2% | 0.5-1% | < 0.5% |
 
-Empresas com NRR acima de 120% crescem 20% ao ano sem adquirir um único cliente novo. Isso acontece porque a expansão (upsell, cross-sell, seat expansion) supera o churn. Exemplos notáveis incluem Snowflake (NRR de 158%), Datadog (NRR de 130%) e Twilio (NRR de 127%).
+Isso acontece porque a expansão (upsell, cross-sell, seat expansion) supera o churn.
 
 ### O Impacto do Revenue Model na Valuation
 
-Investidores de venture capital e private equity avaliam a qualidade da receita, não apenas o volume. Uma empresa com R$10M de ARR e NRR de 130% vale significativamente mais do que uma com R$15M de ARR e NRR de 85%, porque a primeira tem um motor de crescimento orgânico embutido.
+Investidores de venture capital e private equity avaliam a qualidade da receita, não apenas o volume.
 
 ---
 
@@ -179,7 +177,6 @@ Para cada handoff, defina três elementos:
 2. **Informações transferidas**: quais dados e contexto devem ser passados
 3. **SLA de tempo**: quanto tempo o time receptor tem para agir
 
-Empresas que implementam SLAs de handoff documentados reportam, em média, 15% a 25% de ganho em pipeline velocity.
 
 ---
 
@@ -285,11 +282,11 @@ A experiência com dezenas de implementações nos permitiu identificar os erros
 
 ### Caso 1: SaaS Mid-Market (ARR R$5M)
 
-Antes da implementação: CAC Payback de 18 meses, NRR de 95%, pipeline review inexistente. Após 90 dias: CAC Payback de 11 meses, NRR de 108%, pipeline review semanal unificado. O maior ganho veio da implementação do handoff AE → CS com kickoff estruturado.
+O maior ganho veio da implementação do handoff AE → CS com kickoff estruturado.
 
 ### Caso 2: Scale-up de Tecnologia (ARR R$20M)
 
-Antes da implementação: 3 CRMs diferentes, dados inconsistentes, marketing e vendas com metas conflitantes. Após 6 meses: um único CRM, dashboard unificado, SLAs entre times. A win rate subiu de 18% para 27% e o sales cycle caiu de 75 para 52 dias.
+Antes da implementação: 3 CRMs diferentes, dados inconsistentes, marketing e vendas com metas conflitantes. Após 6 meses: um único CRM, dashboard unificado, SLAs entre times.
 
 ---
 

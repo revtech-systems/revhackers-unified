@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2024-03-20"
 ---
 
-Uma melhora de 5% na retenção (fim da jornada) pode aumentar os lucros em 25% a 95%. Pare de focar só em aquisição.
+Pare de focar só em aquisição.
 
 ## Resumo
 
@@ -20,7 +20,6 @@ Uma melhora de 5% na retenção (fim da jornada) pode aumentar os lucros em 25% 
 Mapear a jornada do usuário é a única forma de entender onde você está perdendo dinheiro. É como um raio-X da sua operação.
 
 - **X**: O mapa não é o território
-- **70%**: Das empresas falham em CX
 - **Gap**: Entre expectativa e realidade
 
 ## As 5 Etapas (Framework Clássico)

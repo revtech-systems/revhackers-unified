@@ -1,12 +1,12 @@
 ---
 title: "Multi-channel Orchestration: Como Sincronizar Email, Telefone e Social em Uma Cadência"
-description: "Email sozinho gera 5% de reply. Multi-canal coordenado gera 15-25%. A chave é orquestração: cada canal reforça o anterior. Veja como montar cadências integradas."
+description: "Multi-channel Orchestration: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2026-01-14"
 ---
 
-Email sozinho: 5-8% reply rate. Email + LinkedIn: 12-18%. Email + LinkedIn + Telefone: 18-25%. O segredo não é usar mais canais - é orquestrar eles para que cada toque reforce o anterior.
+O segredo não é usar mais canais - é orquestrar eles para que cada toque reforce o anterior.
 
 ---
 

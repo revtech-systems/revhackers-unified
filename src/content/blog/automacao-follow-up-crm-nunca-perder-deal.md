@@ -1,14 +1,13 @@
 ---
 title: "Automação de Follow-up: Como Nunca Mais Perder um Deal por Esquecimento"
-description: "48% dos vendedores nunca fazem follow-up. Dos que fazem, 44% desistem após 1 tentativa. A automação resolve. Veja as 7 automações que todo CRM deve ter."
+description: "Automação de Follow-up: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "CRM e ferramentas"
 author: "giulliano-alves"
 date: "2026-03-07"
 ---
 
-O dado mais chocante de vendas B2B: 48% dos vendedores nunca fazem follow-up após o primeiro contato (Hubspot, 2024). Dos 52% que fazem, 44% desistem após uma tentativa (Brevet Group).
 
-Enquanto isso, a pesquisa mais citada da área mostra que 80% das vendas requerem pelo menos 5 follow-ups. O gap entre o que a venda exige e o que o vendedor entrega é enorme.
+O gap entre o que a venda exige e o que o vendedor entrega é enorme.
 
 A automação de follow-up resolve esse gap. Não substitui o vendedor, mas garante que nenhum deal seja esquecido.
 

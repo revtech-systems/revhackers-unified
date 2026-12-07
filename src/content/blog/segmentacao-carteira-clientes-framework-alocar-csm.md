@@ -6,7 +6,6 @@ author: "giulliano-alves"
 date: "2026-02-10"
 ---
 
-Um CSM que trata uma conta de R$500/mês igual a uma de R$50.000/mês está queimando recurso. E uma conta de R$50.000/mês que não recebe atenção churn a um custo absurdo.
 
 Segmentação resolve: cada conta recebe o nível correto de atenção, baseado em valor e risco.
 

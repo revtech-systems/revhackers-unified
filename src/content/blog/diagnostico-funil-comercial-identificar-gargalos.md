@@ -12,7 +12,6 @@ Se você não sabe onde seu dinheiro está emperrando, você está sangrando rec
 
 - **Exit Criteria Rigorosos:** Um deal nunca deve avançar de etapa 'porque o cliente gostou'. Defina critérios binários (Sim/Não) para cada movimento no CRM.
 - **Saneamento de Pipeline:** Pipeline inchado é métrica de vaidade. Se o lead não responde a 3 follow-ups ou perdeu o prazo estipulado, mova para 'Lost' ou 'Nurture'. Mantenha o foco no que é real.
-- **Análise de Gargalo (Bottleneck):** Identifique a 'Etapa da Morte' onde a conversão cai abaixo de 20%. É ali que você deve concentrar 80% do seu esforço de treinamento e engenharia.
 
 ## Onde os Deals Morrem?
 
@@ -42,7 +41,6 @@ Uma arquitetura de funil onde o movimento é consequência de validação técni
 
 Configure 'Validation Rules' no seu CRM para impedir o avanço de etapa sem preenchimento desses campos obrigatórios.
 
-**Result:** Previsibilidade de Revenue acima de 90% para o mês corrente.
 
 ## Stack de Auditoria de Vendas
 
@@ -54,9 +52,7 @@ Configure 'Validation Rules' no seu CRM para impedir o avanço de etapa sem pree
 ## Sinais de Colapso do Funil
 
 - Deals parados na mesma etapa por mais de 30 dias (Zombie Pipeline)
-- Taxa de conversão de Proposta para Fechamento abaixo de 30%
 - Vendedores não sabem explicar POR QUE perderam um deal ('O cliente sumiu')
-- Desconto médio acima de 15% para fechar contratos no fim do mês
 
 ## Protocolo de Desbloqueio Imediato
 

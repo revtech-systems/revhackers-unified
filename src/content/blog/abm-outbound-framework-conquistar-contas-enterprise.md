@@ -1,12 +1,12 @@
 ---
 title: "ABM Outbound: O Framework para Conquistar Contas Enterprise uma a uma"
-description: "ABM Outbound combina a precisão do Account-Based Marketing com a proatividade do outbound. O resultado? Pipeline enterprise com win rate 2x maior que outbound genérico."
+description: "ABM Outbound: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2026-01-23"
 ---
 
-ABM Outbound combina precisão cirúrgica com proatividade. Em vez de prospectar 1.000 empresas e converte 10, você escolhe 50 contas ideais e converte 10. Mesmo resultado, 10x menos esforço.
+ABM Outbound combina precisão cirúrgica com proatividade.
 
 ---
 

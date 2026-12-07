@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2025-06-18"
 ---
 
-Marketing tradicional é pescar com rede: você pega muitos peixes pequenos e muito lixo. **Account-Based Marketing (ABM)** é pescar com arpão. Você escolhe o alvo, estuda o movimento dele e dispara com precisão letal. Se você vende contratos acima de R$ 50k/ano, Inbound genérico é desperdício de munição.
+Marketing tradicional é pescar com rede: você pega muitos peixes pequenos e muito lixo. **Account-Based Marketing (ABM)** é pescar com arpão. Você escolhe o alvo, estuda o movimento dele e dispara com precisão letal.
 
 ## Resumo
 
@@ -16,7 +16,7 @@ Marketing tradicional é pescar com rede: você pega muitos peixes pequenos e mu
 
 ## Os 3 Níveis de Ataque
 
-Muitas empresas falham no ABM porque tentam fazer "personalização artesanal" para 1.000 contas. Isso é insustentável. O segredo é segmentar sua lista em camadas (Tiers) e ajustar o esforço de engenharia para cada uma.
+Isso é insustentável. O segredo é segmentar sua lista em camadas (Tiers) e ajustar o esforço de engenharia para cada uma.
 
 ### Tier 1: Strategic (1:1)
 
@@ -54,7 +54,6 @@ Como penetrar uma conta Enterprise que ignora seus e-mails há 6 meses. O protoc
 
 Mapeie a hierarquia da conta no CRM (Quem é o Champion? Quem é o Detrator? Quem assina o cheque?).
 
-**Result:** Taxa de abertura de porta de 40% em contas F500.
 
 ## Stack de ABM Moderno
 

@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-03-06"
 ---
 
-Sem Lead Scoring, vendedores tratam todos os leads como iguais. O resultado: gastam 67% do tempo com leads que nunca vão comprar (Gartner) e perdem os leads quentes que comprariam se recebessem atenção.
+Sem Lead Scoring, vendedores tratam todos os leads como iguais.
 
 Lead Scoring é o sistema que atribui pontuação a cada lead com base em perfil e comportamento, permitindo que o time de vendas foque nos leads com maior probabilidade de conversão.
 

@@ -21,7 +21,7 @@ Seu plano de compensação é a ferramenta de gestão mais poderosa que você te
 
 ## OTE (On-Target Earnings)
 
-O valor total que um vendedor ganha se bater 100% da meta (Salário Fixo + Variável). É o número que você 'vende' na contratação.
+É o número que você 'vende' na contratação.
 
 **Visão Amadora:** "Vou pagar um fixo baixo e comissão alta para ele 'correr atrás'."
 
@@ -31,11 +31,11 @@ O valor total que um vendedor ganha se bater 100% da meta (Salário Fixo + Vari�
 
 ### O Acelerador de Cash (Múltiplos)
 
-Atinja 100% da meta = ganha comissão X. Atinja 120% = ganha 1.5X. Atinja 150% = ganha 2X. Isso motiva os Top Performers a não parar no dia 25.
+Isso motiva os Top Performers a não parar no dia 25.
 
 ### Comissão no Cash-in (Efeito Caixa)
 
-Pagar comissão na venda é perigoso. Pague 50% na assinatura e 50% após o cliente pagar a primeira fatura. Isso alinha Vendas com a saúde financeira.
+Pagar comissão na venda é perigoso. Isso alinha Vendas com a saúde financeira.
 
 ### Clawback Clause (Proteção Anti-Churn)
 

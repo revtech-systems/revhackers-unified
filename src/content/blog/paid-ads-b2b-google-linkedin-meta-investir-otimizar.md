@@ -1,12 +1,12 @@
 ---
 title: "Paid Ads B2B: Google, LinkedIn e Meta - Onde Investir e Como Otimizar"
-description: "Paid ads em B2B tem CPL de R$50-500 dependendo do canal. LinkedIn é caro mas qualificado. Google captura demanda existente. Meta é barato mas menos qualificado."
+description: "LinkedIn é caro mas qualificado. Google captura demanda existente. Meta é barato mas menos qualificado."
 category: "Marketing"
 author: "giulliano-alves"
 date: "2026-01-10"
 ---
 
-Paid ads em B2B não é sobre custo por lead. É sobre custo por oportunidade qualificada. Um lead de R$500 que fecha R$100k é melhor que 100 leads de R$5.
+Paid ads em B2B não é sobre custo por lead. É sobre custo por oportunidade qualificada.
 
 ---
 

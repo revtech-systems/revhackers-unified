@@ -1,12 +1,12 @@
 ---
 title: "Email Deliverability: O Guia Técnico para Seus Emails Chegarem na Caixa de Entrada"
-description: "21% dos emails legítimos não chegam na inbox. Deliverability não é sobre conteúdo, é sobre infraestrutura técnica. SPF, DKIM, DMARC e domain warming são essenciais."
+description: "Deliverability não é sobre conteúdo, é sobre infraestrutura técnica. SPF, DKIM, DMARC e domain warming são essenciais."
 category: "Automação e IA"
 author: "giulliano-alves"
 date: "2026-01-20"
 ---
 
-21% dos emails legítimos não chegam na inbox (ReturnPath). O problema não é o conteúdo - é a infraestrutura. Sem SPF, DKIM e DMARC configurados corretamente, seus emails vão para spam.
+O problema não é o conteúdo - é a infraestrutura. Sem SPF, DKIM e DMARC configurados corretamente, seus emails vão para spam.
 
 ---
 

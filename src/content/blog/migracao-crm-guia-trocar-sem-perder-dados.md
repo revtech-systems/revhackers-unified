@@ -1,12 +1,12 @@
 ---
 title: "Migração de CRM: O Guia Sem Dor para Trocar de CRM sem Perder Dados"
-description: "70% das migrações de CRM falham por falta de planejamento. Este guia garante migração limpa: mapeamento de campos, limpeza de dados e go-live sem downtime."
+description: "Migração de CRM: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "CRM e ferramentas"
 author: "giulliano-alves"
 date: "2026-01-01"
 ---
 
-70% das migrações de CRM falham ou excedem o prazo (Gartner). A causa? Falta de planejamento. Com o framework certo, migração é previsível.
+A causa? Falta de planejamento. Com o framework certo, migração é previsível.
 
 ---
 

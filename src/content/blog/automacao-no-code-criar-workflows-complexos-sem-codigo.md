@@ -1,12 +1,12 @@
 ---
 title: "Automação No-Code: Como Criar Workflows Complexos sem Escrever Código"
-description: "70% das automações de negócio podem ser criadas sem código. Zapier, Make e builders nativos democratizaram a automação. Veja os 10 workflows essenciais."
+description: "Zapier, Make e builders nativos democratizaram a automação. Veja os 10 workflows essenciais."
 category: "Automação e IA"
 author: "giulliano-alves"
 date: "2025-12-25"
 ---
 
-70% das automações de negócio podem ser criadas sem uma linha de código. Ferramentas no-code democratizaram a automação para times de vendas e marketing.
+Ferramentas no-code democratizaram a automação para times de vendas e marketing.
 
 ---
 

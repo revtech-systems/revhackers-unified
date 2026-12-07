@@ -88,7 +88,7 @@ const MUDA: [string, string][] = [
 
 const DUVIDAS: [string, string][] = [
     ['Já tentei agência e não funcionou. Por que seria diferente?', 'Não vendemos horas de consultoria nem relatório de vaidade. Começamos pelo diagnóstico dos seus dados, instalamos a fundação (CRM, rastreio e automações) antes de escalar e rastreamos cada campanha até o contrato. Tudo dentro do seu ambiente, com visão para o seu time.'],
-    ['Qual é o risco de começar?', 'O primeiro passo é o diagnóstico de 30 minutos, gratuito e sem compromisso. Nele olhamos a sua operação e apontamos onde a receita está vazando, antes de qualquer decisão sua.'],
+    ['Qual é o risco de começar?', 'O primeiro passo é o diagnóstico de 30 minutos, gratuito. Nele olhamos a sua operação e apontamos onde a receita está vazando, antes de qualquer decisão sua.'],
     ['Quanto tempo leva?', 'O ciclo inicial é de 90 dias, em três marcos: diagnóstico, fundação e escala. Ajustamos toda semana e passamos a rotina ao seu time quando ela anda sozinha.'],
     ['Vai funcionar com o meu CRM?', 'Implementamos e integramos HubSpot, Salesforce e Pipedrive, sempre alinhados ao processo real da sua operação.'],
     ['E se eu não quiser depender de IA?', 'Quem conduz é uma pessoa, o fundador. Os agentes executam tarefas de rotina, como qualificação, follow-up e relatórios, e o processo é revisado toda semana.'],

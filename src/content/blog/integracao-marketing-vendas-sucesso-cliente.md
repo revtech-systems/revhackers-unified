@@ -31,8 +31,6 @@ A integração estratégica de Marketing, Vendas e Customer Success através de 
 
 A maioria das empresas opera como uma corrida de revezamento onde os corredores (times) derrubam o bastão (cliente) a cada troca. A integração elimina esses gaps.
 
-- **19%**: Crescimento Mais Rápido
-- **15%**: Maior Lucratividade
 
 ## O Ciclo Unificado (The Revenue Engine)
 

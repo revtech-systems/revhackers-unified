@@ -6,7 +6,7 @@ author: "equipe-revhackers"
 date: "2025-09-05"
 ---
 
-68% dos novos produtos B2B falham não por falta de tecnologia, mas por falta de uma estratégia de GTM clara. O custo da inércia é maior que o custo da mudança.
+O custo da inércia é maior que o custo da mudança.
 
 ## Resumo
 
@@ -63,9 +63,7 @@ O ciclo de teste, aprendizado e escala que nunca para.
 
 Pare de mirar em 'empresas' e comece a mirar em problemas específicos de cargos específicos.
 
-**Exemplo Prático:** "Em vez de 'Empresas de SaaS', mire em 'VPs de Vendas em SaaS Series B com churn > 5%'."
 
-**Impacto Estimado:** Redução de 40% no ciclo de vendas por evitar leads desqualificados.
 
 ### 2. Manifesto: Da Transação à Transformação
 
@@ -73,7 +71,6 @@ Seu produto não é uma ferramenta, é a ponte entre um 'Estado A' (dor) e um 'E
 
 **Exemplo Prático:** "Ninguém compra CRM. Pessoas compram 'previsibilidade para dormir tranquilo sem medo de errar a meta'."
 
-**Impacto Estimado:** +25% na taxa de conversão de demo para fechamento.
 
 ### 3. Demand Gen: O Consultor Silencioso
 
@@ -81,19 +78,15 @@ Crie conteúdo que educa o mercado sobre o custo da inércia. Se eles não virem
 
 **Exemplo Prático:** "Posts que mostram: 'Quanto custa para sua empresa NÃO ter um processo de GTM estruturado'."
 
-**Impacto Estimado:** 70% da jornada de compra concluída antes do primeiro call com vendas.
 
 ### 4. Pricing Estratégico e Valor Percebido
 
 O preço deve ser um reflexo do valor gerado (ROI), não do custo de produção ou concorrência direta.
 
-**Exemplo Prático:** "Mude de 'R$ 500/mês' para 'Uma fração do desperdício de R$ 50k que economizamos para você'."
 
-**Impacto Estimado:** Aumento médio de 15% no ACV (Annual Contract Value).
 
 ## Quando NÃO escalar seu GTM
 
-- Churn alto (>3% ao mês) em contas novas
 - CAC Payback maior que 18 meses sem caixa
 - Falta de clareza sobre quem é o ICP
 - Vendas fechando apenas via 'desconto' e não valor

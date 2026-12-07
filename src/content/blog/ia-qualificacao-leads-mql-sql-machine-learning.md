@@ -1,12 +1,12 @@
 ---
 title: "IA para Qualificação de Leads: Do MQL ao SQL com Machine Learning"
-description: "67% do tempo de vendas é gasto em leads que nunca vão comprar. IA preditiva resolve isso com scoring automático, enrichment e routing inteligente."
+description: "IA preditiva resolve isso com scoring automático, enrichment e routing inteligente."
 category: "Automação e IA"
 author: "giulliano-alves"
 date: "2026-02-26"
 ---
 
-O maior desperdício em vendas B2B: vendedores gastam 67% do tempo com leads que nunca vão comprar (Gartner). O Marketing gera MQLs baseado em regras estáticas, vendas reclama da qualidade, e o ciclo se repete.
+O Marketing gera MQLs baseado em regras estáticas, vendas reclama da qualidade, e o ciclo se repete.
 
 IA para qualificação resolve com dados, não com feeling. Machine Learning analisa padrões de leads que compraram e aplica esses padrões aos novos, separando os que vão converter dos que não vão.
 

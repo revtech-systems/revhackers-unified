@@ -1,14 +1,13 @@
 ---
 title: "IA para Forecast de Vendas: Previsibilidade Real com Dados, Não Feeling"
-description: "Forecast por feeling erra ±35%. IA erra ±12%. A diferença? Dados de pipeline, engagement e padrões históricos que o humano não processa."
+description: "Dados de pipeline, engagement e padrões históricos que o humano não processa."
 category: "Dados"
 author: "giulliano-alves"
 date: "2026-02-22"
 ---
 
-Forecast de vendas é o calcanhar de Aquiles de RevOps. 79% dos executivos dizem que seus forecasts são imprecisos (Gartner). O problema? A maioria usa weighted pipeline (% arbitrário por estágio) ou, pior, "feeling" do rep.
+Forecast de vendas é o calcanhar de Aquiles de RevOps. O problema? A maioria usa weighted pipeline (% arbitrário por estágio) ou, pior, "feeling" do rep.
 
-IA para forecast analisa dezenas de variáveis que humanos ignoram e entrega previsibilidade com erro de ±12%, contra ±35% do método tradicional.
 
 ---
 

@@ -1,14 +1,13 @@
 ---
 title: "Automação de Cobranças: Como Recuperar Receita Perdida com Dunning Inteligente"
-description: "Involuntary churn representa 20-40% de todo churn em SaaS. Automação de cobranças (dunning) recupera até 70% dessa receita que seria perdida."
+description: "Automação de Cobranças: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Dados"
 author: "giulliano-alves"
 date: "2026-02-19"
 ---
 
-Involuntary churn - quando o cliente sai porque o pagamento falhou, não porque quis cancelar - representa 20% a 40% de todo churn em SaaS (ProfitWell). É receita perdida por inércia operacional.
+É receita perdida por inércia operacional.
 
-Dunning inteligente (automação de cobranças) recupera até 70% dessa receita, sem que o time de finança precise fazer nada manualmente.
 
 ---
 
@@ -74,4 +73,4 @@ No [Funnels](https://usefunnels.io), workflows de cobrança podem ser configurad
 
 ## Conclusão
 
-Automação de cobranças é ROI garantido. Cada real investido em dunning inteligente retorna 5 a 10x em receita recuperada. Se você tem churn involuntário e não tem dunning, está queimando dinheiro.
+Automação de cobranças é ROI garantido. Se você tem churn involuntário e não tem dunning, está queimando dinheiro.

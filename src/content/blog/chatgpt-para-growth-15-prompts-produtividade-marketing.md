@@ -10,7 +10,6 @@ O ChatGPT não "sabe" nada. Ele prevê a próxima palavra mais provável. Sem di
 
 ## Resumo
 
-- **Garbage In, Garbage Out**: A qualidade da resposta é 100% proporcional à qualidade do prompt.
 - **IA é Automação Cognitiva**: Use para tarefas repetitivas, pesquisa preliminar e rascunhos. Nunca para o final.
 - **Framework R.T.C.F.**: Role, Task, Context, Format. A fórmula mágica de qualquer prompt.
 - **Humanização**: A IA escreve, o humano edita. O 'toque humano' é o que diferencia o spam da arte.
@@ -19,7 +18,6 @@ O ChatGPT não "sabe" nada. Ele prevê a próxima palavra mais provável. Sem di
 
 Não é sobre substituir o profissional de marketing, é sobre transformá-lo em um exército de um homem só. Prompt Engineering é a habilidade de alto valor da década.
 
-- **10x** Velocidade de Criação
 - **Zero** Bloqueio Criativo
 - **Scale** Personalização em Massa
 
@@ -51,7 +49,6 @@ O ChatGPT é genérico porque você não dá personalidade a ele. Comece sempre 
 
 > "Errado: 'Escreva um email'. Certo: 'Atue como um Copywriter Senior especializado em B2B SaaS...'"
 
-**Resultado:** Outputs 10x mais alinhados com o tom da marca.
 
 ### 02. Chain of Thought (Cadeia de Pensamento)
 

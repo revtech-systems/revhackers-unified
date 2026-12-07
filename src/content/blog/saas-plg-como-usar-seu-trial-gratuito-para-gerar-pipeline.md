@@ -42,7 +42,6 @@ Benchmark: O Canva permite criar um post em 3 cliques sem sequer fazer login.
 
 Use o uso do produto como o maior sinal de intenção. Vendas só aborda quem já atingiu o 'Aha Moment'.
 
-Benchmark: Vendedor liga para quem usou a feature premium 3x nas últimas 24h.
 
 ## Scripts de Conversão (Vendas Produt-Led)
 

@@ -29,7 +29,7 @@ Antes de avaliar qualquer ferramenta, documente o processo que ela deve suportar
 
 ### Stack Mínimo: Startups e PMEs (R$0 a R$2k/mês)
 
-Para empresas com menos de 20 pessoas e ARR abaixo de R$3M. O foco é simplicidade e custo-benefício.
+O foco é simplicidade e custo-benefício.
 
 | Categoria | Ferramenta Recomendada | Custo Estimado | Alternativa |
 |---|---|---|---|
@@ -43,7 +43,7 @@ Princípio do Stack Mínimo: cada ferramenta deve resolver um problema real e do
 
 ### Stack Médio: Scale-ups (R$2k a R$15k/mês)
 
-Para empresas com 20 a 100 pessoas e ARR de R$3M a R$20M. O foco é especialização e integração.
+O foco é especialização e integração.
 
 | Categoria | Ferramenta Recomendada | Custo Estimado | O que Resolve |
 |---|---|---|---|
@@ -57,7 +57,7 @@ Para empresas com 20 a 100 pessoas e ARR de R$3M a R$20M. O foco é especializa�
 
 ### Stack Enterprise (R$15k+/mês)
 
-Para empresas com mais de 100 pessoas e ARR acima de R$20M. O foco é escala, integração profunda e analytics avançado.
+O foco é escala, integração profunda e analytics avançado.
 
 | Categoria | Ferramenta Recomendada | O que Resolve |
 |---|---|---|

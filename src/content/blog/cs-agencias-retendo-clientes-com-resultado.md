@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-02-08"
 ---
 
-A agência média tem churn de 30%+ ao ano. O motivo? Retenção por contrato, não por valor. Quando o contrato de 12 meses vence, o cliente avalia se ficou satisfeito. Na maioria das vezes, a resposta é 'não sei'.
+O motivo? Retenção por contrato, não por valor. Quando o contrato de 12 meses vence, o cliente avalia se ficou satisfeito. Na maioria das vezes, a resposta é 'não sei'.
 
 CS para agências resolve: prova valor continuamente, documenta resultados e transforma a renovação em decisão óbvia.
 

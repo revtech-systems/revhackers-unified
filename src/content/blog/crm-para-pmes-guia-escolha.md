@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-03-13"
 ---
 
-Pequenas e médias empresas (PMEs) têm uma relação complicada com CRM. De um lado, sabem que precisam organizar vendas. Do outro, os CRMs mais conhecidos do mercado são complexos, caros e projetados para empresas com times de 50+ vendedores.
+Pequenas e médias empresas (PMEs) têm uma relação complicada com CRM. De um lado, sabem que precisam organizar vendas.
 
 O resultado é previsível: a PME compra um CRM caro, não consegue implementar, e volta para a planilha em 3 meses. Ou pior, continua pagando pelo CRM mas ninguém usa.
 

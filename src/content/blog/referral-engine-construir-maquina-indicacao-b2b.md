@@ -1,12 +1,12 @@
 ---
 title: "Referral Engine: Como Construir uma Máquina de Indicação B2B"
-description: "Referral é o canal com maior win rate (78%) e menor CAC. Mas funciona só se for sistematizado. Veja como construir um referral engine B2B."
+description: "Referral Engine: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Growth"
 author: "giulliano-alves"
 date: "2025-12-18"
 ---
 
-Referrals têm 78% win rate vs 30% para leads normais (Texas Tech). Mas apenas 11% dos vendedores pedem indicação. É revenue na mesa.
+É revenue na mesa.
 
 ---
 

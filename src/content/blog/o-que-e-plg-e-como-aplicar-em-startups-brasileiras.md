@@ -15,7 +15,6 @@ Isso significa: Deixe o usuário testar o produto (PLG), mas coloque um vendedor
 - **Show, don't Tell**: Ninguém quer ler sobre seu software. Eles querem clicar nele. Sua Home Page deve ter um botão 'Testar Agora' ou 'Ver Demo Interativa', não 'Fale com Consultor'.
 - **O Produto é o Vendedor**: Se o seu produto é difícil de usar, contratatar mais vendedores não resolve. Você precisa de designers de UX, não de SDRs.
 - **Aha Moment**: Se o usuário não entender o valor do seu produto nos primeiros 5 minutos, ele nunca mais volta. Otimize o 'Time to Value' obsessivamente.
-- **PQL > MQL**: Pare de qualificar por Cargo/Empresa (MQL). Qualifique por Uso (PQL). Quem usa seu produto todo dia é 10x mais propenso a comprar.
 
 ## Product-Led Growth (PLG)
 
@@ -59,7 +58,6 @@ Seu usuário leva 2 dias para configurar a ferramenta? Ele vai dar churn. O valo
 
 **Benchmark:** "O Canva permite baixar um design pronto em 3 cliques, sem cadastro de cartão."
 
-**Resultado:** Ativação sobe de 15% para 40%.
 
 ### 2. Barreiras de Fricção Zero
 

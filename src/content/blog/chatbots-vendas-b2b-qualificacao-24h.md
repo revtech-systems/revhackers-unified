@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-02-27"
 ---
 
-42% dos leads B2B chegam fora do horário comercial (Drift, 2024). Sem um chatbot, esses leads preenchem um formulário e esperam 24 a 48 horas por uma resposta. Nesse tempo, 78% já pesquisaram concorrentes.
+Sem um chatbot, esses leads preenchem um formulário e esperam 24 a 48 horas por uma resposta.
 
 O chatbot de vendas resolve isso: qualifica o lead em tempo real, agenda reuniões e captura dados relevantes para o CRM, 24 horas por dia.
 

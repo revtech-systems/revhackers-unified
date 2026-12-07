@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-02-12"
 ---
 
-Customer Success sem métrica é viés. O CSM acha que está indo bem porque "os clientes gostam de mim". Mas quando olha os números, descobre que 30% da base está em risco silencioso.
+Customer Success sem métrica é viés. O CSM acha que está indo bem porque "os clientes gostam de mim".
 
 Estas 12 métricas são a diferença entre CS reativo (apaga incêndio) e CS profissional (prevê e previne).
 

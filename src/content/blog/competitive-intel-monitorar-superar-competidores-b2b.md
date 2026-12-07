@@ -1,12 +1,12 @@
 ---
 title: "Competitive Intel: Como Monitorar e Superar Competidores em B2B"
-description: "89% dos B2B buyers avaliam competidores. Se você não sabe o que eles oferecem, seu vendedor não sabe responder. Veja como montar competitive intel."
+description: "Competitive Intel: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Estratégia"
 author: "giulliano-alves"
 date: "2025-12-05"
 ---
 
-89% dos B2B buyers avaliam pelo menos 3 opções antes de decidir. Quem não conhece o competidor perde para quem conhece.
+Quem não conhece o competidor perde para quem conhece.
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Data Enrichment com IA: Como Enriquecer Leads Automaticamente com Dados"
-description: "40% dos dados de CRM estão incompletos ou errados. Data enrichment com IA preenche automaticamente cargo, empresa, receita e tech stack dos seus leads."
+description: "Data enrichment com IA preenche automaticamente cargo, empresa, receita e tech stack dos seus leads."
 category: "Automação e IA"
 author: "giulliano-alves"
 date: "2025-12-24"
 ---
 
-40% dos dados de CRM estão incompletos (Salesforce). Data enrichment preenche automaticamente as lacunas: cargo, empresa, receita, tech stack.
+Data enrichment preenche automaticamente as lacunas: cargo, empresa, receita, tech stack.
 
 ---
 

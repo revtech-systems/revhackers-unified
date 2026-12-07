@@ -1,12 +1,12 @@
 ---
 title: "Case Study Playbook: Como Criar Cases que Vendem - Framework e Templates"
-description: "Case studies são o conteúdo com maior impacto em vendas B2B. 73% dos buyers leem cases antes de decidir. Veja o framework para criar cases que convertem."
+description: "Case Study Playbook: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Marketing"
 author: "giulliano-alves"
 date: "2025-12-07"
 ---
 
-73% dos B2B buyers leem case studies antes de decidir (DemandGen). Cases são social proof em formato narrativo.
+Cases são social proof em formato narrativo.
 
 ---
 

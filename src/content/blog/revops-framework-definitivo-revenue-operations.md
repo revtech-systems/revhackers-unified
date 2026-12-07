@@ -45,7 +45,6 @@ Chega de 'Frankenstein Tech'. Ferramentas devem conversar entre si. A automaçã
 
 - Você tem contagens de leads diferentes no Marketing Automation e no CRM.
 - Não é possível dizer o ROI exato de uma campanha de marketing específica.
-- Vendedores gastam mais de 20% do tempo fazendo tarefas administrativas.
 - O Churn é alto e ninguém sabe exatamente o motivo raiz (apenas 'preço').
 
 ## Recursos de Implementação

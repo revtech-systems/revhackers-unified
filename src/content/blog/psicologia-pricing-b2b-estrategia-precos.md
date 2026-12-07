@@ -6,13 +6,11 @@ author: "giulliano-alves"
 date: "2025-08-10"
 ---
 
-Uma melhora de 1% na aquisição aumenta o lucro em 3%. Uma melhora de 1% no preço aumenta o lucro em 11%. Pricing é a alavanca mais potente e ignorada do crescimento.
+Pricing é a alavanca mais potente e ignorada do crescimento.
 
 ## Resumo
 
 - **Preço é Posicionamento:** Um preço baixo comunica 'commodities'. Um preço alto comunica 'especialista'. Quem você quer ser?
-- **A Regra do 10x:** Seu produto deve entregar (e demonstrar) pelo menos 10x mais valor do que o preço cobrado.
-- **Raise Your Prices:** Se ninguém reclama do seu preço, ele está baixo demais. 20% de resistência é saudável.
 - **Simplicidade Vende:** Se o cliente precisa de uma planilha para entender sua tabela de preços, você perdeu.
 
 ## Psicologia de Pricing B2B
@@ -23,9 +21,7 @@ Muitos fundadores definem preço olhando para o concorrente ou chutando um custo
 
 Cobrar uma fração do valor econômico que você gera para o cliente, em vez de cobrar pelo custo dos seus inputs (horas dev, servidores).
 
-**Visão Amadora:** "Custa R$ 100 pra fazer, vou cobrar R$ 150."
 
-**Visão Profissional:** "Gera R$ 1.000.000 de economia para o cliente, vou cobrar R$ 100.000."
 
 ## Estratégias para Aumentar LTV
 
@@ -39,11 +35,10 @@ O plano do meio (Standard) só parece barato porque existe um plano caro (Enterp
 
 ### Nudge to Annual (Fluxo de Caixa)
 
-Ofereça 20% de desconto no anual. O churn de planos anuais é drasticamente menor e você financia seu crescimento com o caixa antecipado.
+O churn de planos anuais é drasticamente menor e você financia seu crescimento com o caixa antecipado.
 
 ## Seu Pricing está Quebrado?
 
-- Você fecha 100% das propostas que envia (Sinal que está muito barato).
 - Clientes Enterprise pagam o mesmo que Startups (Você está deixando dinheiro na mesa).
 - Sua métrica de cobrança (ex: usuários) desestimula o uso do produto.
 - Você não aumentou o preço nos últimos 12 meses (inflação e melhorias ignoradas).

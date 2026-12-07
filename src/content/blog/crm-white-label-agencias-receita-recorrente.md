@@ -93,4 +93,4 @@ O [Funnels](https://usefunnels.io) oferece planos para agências com white-label
 
 CRM White-Label é a forma mais rápida para agências criarem receita recorrente. O modelo é simples: compre a licença, coloque sua marca, revenda para seus clientes com margem.
 
-Com 30 clientes pagando R$200/mês, a agência gera ~R$6.000/mês de receita recorrente. Isso é literalmente dinheiro que entra todo mês sem precisar vender um novo projeto.
+Isso é literalmente dinheiro que entra todo mês sem precisar vender um novo projeto.

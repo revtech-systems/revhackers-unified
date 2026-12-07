@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2025-12-26"
 ---
 
-IA conversacional é o SDR que nunca dorme, nunca está de mau humor e nunca esquece o follow-up. Empresas que usam chatbot AI geram 35% mais leads qualificados.
+IA conversacional é o SDR que nunca dorme, nunca está de mau humor e nunca esquece o follow-up.
 
 ---
 

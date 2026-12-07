@@ -6,12 +6,11 @@ author: "giulliano-alves"
 date: "2025-01-10"
 ---
 
-Muitas empresas quebram com LTV:CAC de 5x ou 10x. Por quê? **Payback Period**. Se você gasta R$ 1.000 para trazer um cliente que paga R$ 50/mês, você leva 20 meses para recuperar o dinheiro. Se você crescer rápido demais nesse modelo, vai quebrar o caixa antes do lucro chegar. Cash is King.
+Por quê? **Payback Period**. Se você crescer rápido demais nesse modelo, vai quebrar o caixa antes do lucro chegar. Cash is King.
 
 ## Resumo
 
 - **Payback > LTV:CAC**: Para empresas bootstrap ou early-stage, recupere o CAC em menos de 12 meses (Ideal: < 6 meses). Sobrevivência vem antes de eficiência.
-- **O CAC nunca para de subir**: Canais saturam. O Google Ads de hoje é 3x mais caro que há 5 anos. Se sua única estratégia é comprar tráfego, você tem data de validade.
 - **Retenção é o novo CAC**: Aumentar o LTV é mais barato que diminuir o CAC. Reduzir o Churn pela metade dobra seu LTV automaticamente.
 - **Não misture os CACs**: Não use leads de indicação (custo zero) para mascarar o prejuízo do LinkedIn Ads. Meça canais separadamente.
 
@@ -27,7 +26,7 @@ A relação entre quanto valor um cliente gera (Lifetime Value) e quanto custou 
 
 ### Ignorar o Churn
 
-Calcular LTV infinito. Se seu churn é 5%, seu cliente dura no máximo 20 meses.
+Calcular LTV infinito.
 
 Fórmula correta: (ARPU / Churn Rate)
 

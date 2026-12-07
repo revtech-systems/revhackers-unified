@@ -1,12 +1,12 @@
 ---
-title: "SEO para SaaS: O Playbook que Gera 10.000+ Visitas Orgânicas por Mês"
+title: "SEO para SaaS: O Playbook para Gerar Visitas Orgânicas Qualificadas"
 description: "SEO para SaaS segue regras diferentes. Keywords transacionais, programmatic SEO e conteúdo de comparação geram tráfego que converte, não apenas visitas."
 category: "Growth"
 author: "giulliano-alves"
 date: "2026-02-03"
 ---
 
-SEO para SaaS não é sobre rankear para keywords genéricas. É sobre capturar tráfego com intenção de compra. Uma visita de "melhor CRM para agências" vale 100x mais que uma visita de "o que é CRM".
+SEO para SaaS não é sobre rankear para keywords genéricas. É sobre capturar tráfego com intenção de compra.
 
 ---
 

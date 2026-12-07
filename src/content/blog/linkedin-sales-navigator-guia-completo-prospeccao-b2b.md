@@ -29,7 +29,7 @@ Amadores fazem buscas ativas todos os dias. Profissionais configuram 'Saved Sear
 
 A busca gratuita do LinkedIn é limitada comercialmente (limite de visualizações, sem filtros avançados). O Sales Navigator desbloqueia o **Grafo Econômico** completo.
 
-Se você vende B2B e seu ticket é > R$ 5k, uma única venda paga a licença anual. O ROI é matemático.
+O ROI é matemático.
 
 ## 3 Táticas para achar "Ouro"
 
@@ -37,9 +37,7 @@ Se você vende B2B e seu ticket é > R$ 5k, uma única venda paga a licença anu
 
 Amadores filtram por cargo. Profissionais filtram por gatilhos de compra.
 
-**Exemplo Prático:** "Filtro: (CMO) + Empresa cresceu >20% em headcount + Postou nos últimos 30 dias + Segue a página da sua empresa."
 
-**Impacto:** Lista saiu de 5.000 (fria) para 43 nomes (quente).
 
 ### 2. Boolean Search: A Linguagem Secreta
 
@@ -55,7 +53,6 @@ Não conecte imediatamente. Salve como lead e monitore. O Sales Navigator te avi
 
 **Exemplo Prático:** "O lead postou sobre 'Desafios de Recrutamento'. Esse é o seu gancho para conectar (em vez de um pitch genérico)."
 
-**Impacto:** Taxa de aceite de conexão sobe para 60%.
 
 ## Erros que queimam seu perfil (LinkedIn Jail)
 

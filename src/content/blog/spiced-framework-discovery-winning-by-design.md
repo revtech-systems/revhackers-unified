@@ -14,7 +14,6 @@ O SPICED foi criado pela Winning by Design como um framework de discovery centra
 
 ## Por que o Discovery é a Etapa que Mais Impacta a Win Rate
 
-Segundo pesquisa da Gong com mais de 2 milhões de calls de vendas, existe uma correlação direta entre a qualidade do discovery e a taxa de conversão:
 
 | Profundidade do Discovery | Win Rate Média |
 |---|---|
@@ -143,7 +142,7 @@ A última dimensão mapeia como a decisão de compra é feita. Muitos deals são
 | Coach | Quem ajuda a navegar | Política interna, timing |
 | Blocker | Quem pode vetar | Riscos, status quo |
 
-A regra de ouro: se você conversa apenas com uma pessoa, o risco de o deal morrer é de 75% ou mais. Multi-threading (envolver múltiplos stakeholders) é essencial.
+Multi-threading (envolver múltiplos stakeholders) é essencial.
 
 ---
 
@@ -158,7 +157,6 @@ A regra de ouro: se você conversa apenas com uma pessoa, o risco de o deal morr
 | **Tempo de Discovery** | 10 a 15 minutos | 45 a 60 minutos | 25 a 40 minutos |
 | **Saída** | Qualificado (sim/não) | Champion, métricas, processo mapeado | Dor quantificada, urgência e decisão mapeadas |
 
-A recomendação para a maioria das empresas B2B brasileiras: use **SPICED como framework principal** e complemente com elementos do MEDDIC para deals enterprise (acima de R$100k).
 
 ---
 

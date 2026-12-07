@@ -1,12 +1,12 @@
 ---
 title: "CRM + WhatsApp: A Automação que Vende 24h por Dia"
-description: "No Brasil, 80% das vendas B2B passam pelo WhatsApp. Mas sem integração com CRM, cada conversa é uma ilha perdida. Veja como unificar e automatizar."
+description: "CRM + WhatsApp: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "CRM e ferramentas"
 author: "giulliano-alves"
 date: "2026-03-10"
 ---
 
-No Brasil, o WhatsApp não é apenas um canal de comunicação. É o canal de vendas. Mais de 80% das interações comerciais B2B passam pelo WhatsApp, desde o primeiro contato até o fechamento.
+No Brasil, o WhatsApp não é apenas um canal de comunicação. É o canal de vendas.
 
 Mas existe um problema grave: a maioria das empresas usa WhatsApp de forma desconectada do CRM. As conversas ficam no celular do vendedor, sem registro, sem automação e sem visibilidade.
 

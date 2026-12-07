@@ -1,12 +1,12 @@
 ---
 title: "IA Generativa para Conteúdo B2B: Como Escalar sem Perder Profundidade"
-description: "IA generativa pode multiplicar sua produção de conteúdo por 5x. Mas sem estratégia, produz conteúdo genérico. Veja o framework para escalar com profundidade."
+description: "IA Generativa para Conteúdo B2B: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Automação e IA"
 author: "giulliano-alves"
 date: "2026-02-20"
 ---
 
-IA generativa pode multiplicar a produção de conteúdo B2B por 5x. O problema: 90% do conteúdo gerado é genérico, raso e soa artificial. O leitor B2B percebe em 3 segundos que foi escrito por IA e fecha a aba.
+O leitor B2B percebe em 3 segundos que foi escrito por IA e fecha a aba.
 
 A questão não é "IA ou humano". É "como usar IA para amplificar a expertise humana".
 

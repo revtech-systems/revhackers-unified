@@ -1,6 +1,6 @@
 ---
 title: "Cold Outreach 2026: O Guia Definitivo para Prospecção que Gera Reuniões"
-description: "Cold outreach em 2026 exige personalização real, multi-canal e timing perfeito. Este guia mostra como gerar 15+ reuniões qualificadas por mês com prospecção fria."
+description: "Cold outreach em 2026 exige personalização real, multi-canal e timing perfeito."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2026-01-25"

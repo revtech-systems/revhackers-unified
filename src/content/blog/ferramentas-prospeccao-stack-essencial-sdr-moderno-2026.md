@@ -1,12 +1,12 @@
 ---
 title: "Ferramentas de Prospecção: O Stack Essencial do SDR Moderno em 2026"
-description: "O SDR moderno usa 5-8 ferramentas por dia. Saber quais usar e como integrar é o que separa 5 reuniões/mês de 20+. Veja o stack essencial de prospecção."
+description: "Ferramentas de Prospecção: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2026-01-16"
 ---
 
-O SDR que usa as ferramentas certas gera 3x mais reuniões que quem prospecta manualmente. O stack ideal tem 5-8 ferramentas integradas.
+O stack ideal tem 5-8 ferramentas integradas.
 
 ---
 

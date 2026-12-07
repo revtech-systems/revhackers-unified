@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2025-12-19"
 ---
 
-Expandir um cliente existente custa 5-10x menos que adquirir novo. CS bem feito gera mais revenue que new business.
+CS bem feito gera mais revenue que new business.
 
 ---
 

@@ -1,12 +1,12 @@
 ---
 title: "Revenue Operations: Como Unificar Sales, Marketing e CS em Uma Máquina de Revenue"
-description: "RevOps não é mais opcional. Empresas com RevOps crescem 19% mais rápido. Veja como unificar dados, processos e métricas de toda a operação de receita."
+description: "RevOps não é mais opcional. Veja como unificar dados, processos e métricas de toda a operação de receita."
 category: "Estratégia"
 author: "giulliano-alves"
 date: "2025-12-31"
 ---
 
-Empresas com Revenue Operations crescem 19% mais rápido e são 15% mais lucrativas (Forrester). RevOps elimina silos entre Sales, Marketing e CS.
+RevOps elimina silos entre Sales, Marketing e CS.
 
 ---
 

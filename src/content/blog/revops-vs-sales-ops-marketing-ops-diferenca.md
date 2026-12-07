@@ -170,6 +170,6 @@ O líder de RevOps deve reportar ao CRO, COO ou CEO. Se RevOps reporta ao VP de 
 
 ## Conclusão
 
-A diferença entre Sales Ops e RevOps não é semântica. É estrutural. Sales Ops otimiza vendas. RevOps otimiza receita. Em um mundo onde 72% a 93% do LTV é gerado no pós-venda, otimizar apenas vendas é insuficiente.
+A diferença entre Sales Ops e RevOps não é semântica. É estrutural. Sales Ops otimiza vendas. RevOps otimiza receita.
 
 Se sua empresa está crescendo e os silos entre marketing, vendas e CS estão gerando ineficiência, a transição para RevOps não é opcional. É uma questão de quando, não de se.

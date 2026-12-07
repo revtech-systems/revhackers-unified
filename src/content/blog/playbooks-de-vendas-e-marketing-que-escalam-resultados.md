@@ -33,9 +33,6 @@ O mercado B2B mudou. Em 2025, a confiança é baixa e a exigência é alta. Seus
 
 Se cada vendedor responde de um jeito, se o preço varia dependendo do humor do dia, ou se o handoff do Marketing para Vendas é um buraco negro, você não tem uma empresa; você tem um aglomerado de freelancers trabalhando no mesmo escritório.
 
-- **-40%:** Tempo de Ramp-up de Novos Contratados
-- **+28%:** Aumento na Conversão do Funil
-- **100%:** Propriedade Intelectual da Empresa (Não do Vendedor)
 
 ## Anatomia de um Playbook Vencedor
 
@@ -69,7 +66,6 @@ Para contas Enterprise, esperar leads inbound é suicídio. Você precisa ir at�
 
 ### 2. Playbook de Handoff (A Passagem de Bastão)
 
-Onde 40% das oportunidades morrem: na transição entre Marketing (MQL) e Vendas (SQL).
 
 **Exemplo Prático:** SDR agenda, preenche 'Dores', 'Stack Atual' e 'Decisor' no CRM. Executivo só aceita se campos estiverem preenchidos.
 
@@ -77,7 +73,7 @@ Onde 40% das oportunidades morrem: na transição entre Marketing (MQL) e Vendas
 
 ### 3. Playbook de Nurture (O 'Não' Temporário)
 
-90% dos leads não estão prontos para comprar hoje. Se você os descarta, está jogando dinheiro fora.
+Se você os descarta, está jogando dinheiro fora.
 
 **Exemplo Prático:** Lead disse 'sem budget' -> Automação coloca em trilha de conteúdo educativa por 6 meses -> Reavaliação automática.
 
@@ -140,6 +136,5 @@ NOME DO PROCESSO: [Ex: Qualificação de Inbound SDR]
 ## Seu Playbook está Falhando?
 
 - Você ouve frequentemente: 'Isso depende de com quem você fala' (Inconsistência)
-- A previsão de vendas erra por mais de 20% todo mês (Imprevisibilidade)
 - Novos vendedores demoram mais de 3 meses para bater a primeira meta (Ramp-up lento)
 - Marketing e Vendas se culpam mutuamente pela falta de leads ou falta de fechamento (SLA quebrado)

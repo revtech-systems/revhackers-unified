@@ -1,12 +1,12 @@
 ---
-title: "Webinars que Convertem: O Framework para Gerar 50+ Leads Qualificados por Evento"
-description: "A maioria dos webinars B2B gera likes, não pipeline. Este framework garante 50+ leads qualificados por evento, com follow-up automatizado e handoff para vendas."
+title: "Webinars que Convertem: O Framework para Gerar Leads Qualificados por Evento"
+description: "Webinars que Convertem: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Growth"
 author: "giulliano-alves"
 date: "2026-02-02"
 ---
 
-Webinars B2B têm potencial enorme: 73% dos marketers B2B consideram webinars como melhor formato para gerar leads qualificados (InsideSales). Mas a maioria gera likes e "ótimo conteúdo!" nos comments, não pipeline.
+Mas a maioria gera likes e "ótimo conteúdo!" nos comments, não pipeline.
 
 ---
 

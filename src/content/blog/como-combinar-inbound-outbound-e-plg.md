@@ -13,7 +13,6 @@ As empresas de crescimento mais rápido do mundo (HubSpot, Slack, Zoom) não esc
 ## Resumo
 
 - **Segurança na Diversificação:** Depender de um único canal é suicídio. Algoritmos mudam, custos sobem.
-- **Sinergia 1+1=3:** O Inbound aquece para o Outbound. O PLG qualifica para o Vendedor. Tudo se conecta.
 - **Jornadas Híbridas:** O cliente moderno não segue linhas retas. Ele lê blog, testa app e fala com vendedor. Aceite isso.
 - **Eficiência de Capital:** Combinar estratégias reduz o CAC médio (Blended CAC) e acelera o payback period.
 
@@ -21,8 +20,6 @@ As empresas de crescimento mais rápido do mundo (HubSpot, Slack, Zoom) não esc
 
 Parar de brigar sobre "qual canal é melhor" e começar a desenhar como eles trabalham juntos. Trinity Growth é sobre orquestração, não seleção.
 
-- **-30%:** CAC Médio (Híbrido)
-- **2.5x:** LTV de Clientes Multicanal
 - **∞:** Resiliência Operacional
 
 ## Os Três Motores do Crescimento
@@ -53,7 +50,6 @@ Use conteúdo educativo para atrair tráfego e oferecer o Trial Gratuito como 'L
 
 > "O usuário lê artigo sobre 'Como fazer X', e o CTA é 'Use nossa ferramenta grátis para fazer X agora'."
 
-**Resultado:** Redução do CAC de Inbound em 40%.
 
 ### 02. Outbound to Inbound (Content Seeding)
 
@@ -69,7 +65,6 @@ Identifique 'Power Users' no plano gratuito e mande Vendas atacar (PQLs).
 
 > "Usuário gratuito convidou 5 colegas do mesmo domínio corporativo -> Alerta para SDR ligar imediatamente."
 
-**Resultado:** Conversão de Free-to-Paid sobe de 2% para 15%.
 
 ## Scripts de Cruzamento
 

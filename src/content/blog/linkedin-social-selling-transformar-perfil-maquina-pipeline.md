@@ -1,12 +1,12 @@
 ---
 title: "LinkedIn Social Selling: Como Transformar Seu Perfil em Máquina de Pipeline"
-description: "78% dos social sellers vendem mais que seus pares. LinkedIn é a plataforma #1 para vendas B2B. Veja como transformar seu perfil em máquina de pipeline."
+description: "LinkedIn Social Selling: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2026-01-24"
 ---
 
-78% dos social sellers vendem mais que seus pares que não usam social selling (LinkedIn). Em B2B, LinkedIn é a plataforma #1 para construir autoridade e gerar pipeline.
+Em B2B, LinkedIn é a plataforma #1 para construir autoridade e gerar pipeline.
 
 ---
 

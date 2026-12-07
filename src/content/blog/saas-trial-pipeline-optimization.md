@@ -8,11 +8,10 @@ date: "2025-11-20"
 
 A maioria das empresas SaaS celebra o "Signup" como vitória. Errado. Signup é apenas o começo do custo de aquisição (CAC). Só existe vitória quando o usuário paga (Paid) ou usa de verdade (Active). Seus trials estão apodrecendo no pipeline porque você trata todos igual, oferecendo a mesma experiência genérica para o estudante curioso e para o CTO com orçamento aprovado.
 
-**A Realidade Brutal:** 40-60% dos usuários que se cadastram no seu software trial gratuito usarão o produto uma única vez e nunca mais voltarão. A culpa não é deles. É do seu Onboarding que falhou em entregar o "Aha Moment" nos primeiros 5 minutos.
+A culpa não é deles. É do seu Onboarding que falhou em entregar o "Aha Moment" nos primeiros 5 minutos.
 
 ## Resumo
 
-- **PQL é o novo MQL**: Pare de ligar para quem baixou ebook. Ligue para quem logou 3x esta semana e importou dados. Isso é um Product Qualified Lead.
 - **Time-to-Value Radical**: Se o usuário não ver valor em 5 minutos, ele deu churn. Elimine setups complexos do Day 1. Use 'Dummy Data'.
 - **Venda Híbrida (Product-Led Sales)**: Use automação para contas pequenas (Self-Serve) e intervenção humana cirúrgica para contas grandes (Enterprise). Não misture os playbooks.
 - **Aversão à Perda > Ganho Futuro**: É psicologicamente mais eficaz converter alguém ameaçando congelar o acesso ao trabalho já feito, do que prometendo 'benefícios premium' abstratos.
@@ -99,6 +98,4 @@ Abs,
 
 ## Sinais que seu Trial está quebrado
 
-- Activation Rate < 20%: Se de 100 signups, menos de 20 atingem o 'Aha Moment', seu onboarding é uma barreira, não uma ponte.
 - Zero emails durante o trial: O usuário esquece que você existe. Você precisa ser a consciência dele.
-- Pedir cartão no cadastro sem marca forte: Isso mata 90% da conversão no Brasil. Só faça se você for a Netflix ou tiver um produto commodity.

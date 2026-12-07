@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-01-19"
 ---
 
-Cold calling tem taxa de conversão de 2-3%. Parece baixo? Um SDR que faz 40 calls/dia gera 4-6 reuniões/semana. Nenhum outro canal ativo tem esse output em velocidade.
+Parece baixo? Um SDR que faz 40 calls/dia gera 4-6 reuniões/semana. Nenhum outro canal ativo tem esse output em velocidade.
 
 ---
 

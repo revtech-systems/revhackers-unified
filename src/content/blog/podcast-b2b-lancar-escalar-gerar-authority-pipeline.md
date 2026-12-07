@@ -1,12 +1,12 @@
 ---
 title: "Podcast B2B: Como Lançar e Escalar um Podcast que Gera Authority e Pipeline"
-description: "Podcast B2B é o canal com maior ROI por hora investida em 2026. 1 gravação gera 10+ peças de conteúdo. Veja o playbook de lançamento e growth."
+description: "Podcast B2B: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Marketing"
 author: "giulliano-alves"
 date: "2026-01-08"
 ---
 
-Podcast B2B é o melhor investimento de conteúdo em 2026. 1 hora de gravação gera: episódio completo, 5-10 clips para social, 1 blog post, 1 newsletter e 10+ quotes compartilháveis.
+Podcast B2B é o melhor investimento de conteúdo em 2026.
 
 ---
 

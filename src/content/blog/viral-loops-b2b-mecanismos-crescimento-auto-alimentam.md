@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-01-26"
 ---
 
-Viralidade em B2B existe. Não é TikTok-viral. É "meu colega me mostrou essa ferramenta e agora todo o departamento usa"-viral. O K-factor pode ser menor que em B2C, mas o LTV de cada novo user é 10x maior.
+Viralidade em B2B existe. Não é TikTok-viral. É "meu colega me mostrou essa ferramenta e agora todo o departamento usa"-viral.
 
 ---
 

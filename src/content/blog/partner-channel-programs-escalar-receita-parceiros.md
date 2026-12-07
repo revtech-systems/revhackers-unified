@@ -1,12 +1,12 @@
 ---
 title: "Partner & Channel Programs: Como Escalar Receita com Parceiros que Vendem por Você"
-description: "Empresas com channel programs maduros geram 30-50% da receita via parceiros. Veja como estruturar um programa de parceiros que escala revenue sem aumentar o time de vendas."
+description: "Partner & Channel Programs: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Growth"
 author: "giulliano-alves"
 date: "2026-01-31"
 ---
 
-Empresas B2B maduras geram 30% a 50% da receita via parceiros (Forrester). Channel programs são o multiplicador de receita que não exige contratar mais AEs.
+Channel programs são o multiplicador de receita que não exige contratar mais AEs.
 
 ---
 

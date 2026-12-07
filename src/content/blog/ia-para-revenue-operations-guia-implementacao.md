@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-03-05"
 ---
 
-A Inteligência Artificial não é mais um conceito futurista para operações de receita. Em 2024, mais de 60% das empresas B2B com ARR acima de US$10M já utilizam alguma forma de IA em seus processos de vendas, marketing ou customer success (fonte: Gartner).
+A Inteligência Artificial não é mais um conceito futurista para operações de receita.
 
 A boa notícia: você não precisa de um time de data science para começar. A maioria das aplicações de IA em RevOps é acessível através de ferramentas comerciais. O desafio não é a tecnologia. É saber onde aplicar para gerar ROI real.
 

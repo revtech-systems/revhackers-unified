@@ -1,12 +1,12 @@
 ---
 title: "CRM Mobile: Como Vender Mais com CRM no Celular - Field Sales e Reuniões"
-description: "65% dos vendedores que usam CRM mobile atingem quota. Só 22% dos que não usam conseguem. CRM no celular é a diferença entre vender e perder deals."
+description: "CRM Mobile: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "CRM e ferramentas"
 author: "giulliano-alves"
 date: "2025-12-30"
 ---
 
-65% dos vendedores que usam CRM mobile atingem quota vs 22% dos que não usam (Nucleus Research). O celular é onde o vendedor vive - o CRM precisa estar lá.
+O celular é onde o vendedor vive - o CRM precisa estar lá.
 
 ---
 

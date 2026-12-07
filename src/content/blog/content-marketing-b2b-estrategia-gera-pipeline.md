@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-02-04"
 ---
 
-91% das empresas B2B fazem content marketing. Apenas 30% consideram eficaz (CMI). O problema não é o conteúdo. É a estratégia. Conteúdo sem estratégia é blog. Conteúdo com estratégia é motor de pipeline.
+O problema não é o conteúdo. É a estratégia. Conteúdo sem estratégia é blog. Conteúdo com estratégia é motor de pipeline.
 
 ---
 

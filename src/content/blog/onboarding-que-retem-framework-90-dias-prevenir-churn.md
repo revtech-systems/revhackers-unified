@@ -1,12 +1,12 @@
 ---
 title: "Onboarding que Retém: O Framework dos Primeiros 90 Dias que Previne Churn"
-description: "70% do churn tem raiz nos primeiros 90 dias. Este framework de onboarding baseado em milestones garante ativação, engajamento e retenção desde o dia zero."
+description: "Onboarding que Retém: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Customer Success"
 author: "giulliano-alves"
 date: "2026-02-17"
 ---
 
-"O melhor momento para prevenir churn é no onboarding." Essa frase é repetida em todo evento de CS, mas poucos times realmente constroem um onboarding que retém. O resultado: 70% dos churns têm raiz nos primeiros 90 dias (Gainsight).
+"O melhor momento para prevenir churn é no onboarding." Essa frase é repetida em todo evento de CS, mas poucos times realmente constroem um onboarding que retém.
 
 Este framework de 90 dias, baseado em milestones, não é sobre mandar emails de boas-vindas. É sobre garantir que o cliente veja valor real antes de questionar o investimento.
 

@@ -1,12 +1,12 @@
 ---
 title: "Marketing Attribution: Como Saber Qual Canal Realmente Gera Revenue"
-description: "76% dos marketers não sabem qual canal gera mais revenue. Attribution resolve isso. First-touch, last-touch, multi-touch - qual modelo usar e como implementar."
+description: "Attribution resolve isso. First-touch, last-touch, multi-touch - qual modelo usar e como implementar."
 category: "Marketing"
 author: "giulliano-alves"
 date: "2026-01-07"
 ---
 
-76% dos marketers B2B não sabem qual canal gera mais revenue (Bizible). Sem attribution, você está investindo às cegas. A solução é implementar modelos de atribuição.
+Sem attribution, você está investindo às cegas. A solução é implementar modelos de atribuição.
 
 ---
 

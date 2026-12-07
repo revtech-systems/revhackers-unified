@@ -17,7 +17,7 @@ Um funil de vendas "furado" é a causa #1 de estagnação em empresas B2B. Aumen
 
 ## O Sintoma vs A Doença
 
-Muitas empresas acham que precisam de "mais leads". Mas quando olhamos o funil, vemos que 70% dos leads atuais são desperdiçados. O diagnóstico 360° serve para identificar a "doença" real.
+Muitas empresas acham que precisam de "mais leads". O diagnóstico 360° serve para identificar a "doença" real.
 
 ## Os 4 Pilares do Diagnóstico
 

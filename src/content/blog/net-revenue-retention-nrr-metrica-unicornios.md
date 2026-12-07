@@ -1,6 +1,6 @@
 ---
 title: "Net Revenue Retention (NRR): A Métrica que Separa Unicórnios de Startups Medianas"
-description: "NRR é a métrica mais importante de SaaS. Entenda como calcular, benchmarks por segmento e como chegar a mais de 120% com playbooks de expansão."
+description: "Net Revenue Retention (NRR): o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "RevOps"
 author: "giulliano-alves"
 date: "2026-03-12"
@@ -20,7 +20,7 @@ A fórmula é:
 
 NRR = (Receita Início do Período + Expansion − Churn − Downgrade) / Receita Início do Período × 100
 
-Se o NRR é 120%, significa que sua base de clientes existentes gera 20% mais receita do que gerava 12 meses atrás, mesmo sem contar novos clientes adquiridos. Na prática, isso significa que a empresa cresce organicamente, impulsionada pela expansão de contas.
+Na prática, isso significa que a empresa cresce organicamente, impulsionada pela expansão de contas.
 
 ---
 
@@ -31,7 +31,7 @@ Se o NRR é 120%, significa que sua base de clientes existentes gera 20% mais re
 | **GRR** (Gross Revenue Retention) | (Receita Início − Churn − Downgrade) / Receita Início | Retenção pura, sem expansão | Máximo 100% |
 | **NRR** (Net Revenue Retention) | (Receita Início − Churn − Downgrade + Expansion) / Receita Início | Retenção + expansão | Sem limite |
 
-GRR mostra a saúde do produto e do fit com o mercado. Se o GRR é baixo (abaixo de 85%), o produto ou a proposta de valor tem problemas fundamentais que nenhuma estratégia de expansão vai resolver.
+GRR mostra a saúde do produto e do fit com o mercado.
 
 NRR mostra a saúde do negócio como um todo. Um NRR alto indica que a empresa não apenas retém, mas cresce a partir da sua base instalada.
 
@@ -51,7 +51,7 @@ NRR mostra a saúde do negócio como um todo. Um NRR alto indica que a empresa n
 
 ### NRR e Crescimento Composto
 
-O NRR tem um efeito composto poderoso. Uma empresa com NRR de 120% duplica sua receita recorrente a cada 3.8 anos, sem adquirir um único cliente novo. Quando combinado com aquisição saudável, o crescimento se torna exponencial.
+O NRR tem um efeito composto poderoso. Quando combinado com aquisição saudável, o crescimento se torna exponencial.
 
 | NRR | Tempo para Duplicar Receita (sem aquisição) |
 |---|---|
@@ -91,7 +91,7 @@ O churn é o inimigo número um do NRR. Antes de investir em expansão, garanta 
 
 ### 2. Aumentar Expansão (Upsell + Cross-sell + Seat Expansion)
 
-A expansão é o motor que leva o NRR acima de 100%. Para isso, é necessário criar oportunidades naturais de crescimento dentro dos clientes existentes.
+Para isso, é necessário criar oportunidades naturais de crescimento dentro dos clientes existentes.
 
 | Motor de Expansão | Como Funciona | Trigger |
 |---|---|---|

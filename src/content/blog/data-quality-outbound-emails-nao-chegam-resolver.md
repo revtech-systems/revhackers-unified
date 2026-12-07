@@ -1,12 +1,12 @@
 ---
 title: "Data Quality em Outbound: Por que Seus Emails Não Chegam e Como Resolver"
-description: "30% das listas de prospecção têm dados ruins. Emails bouncing, telefones errados. Veja como garantir data quality antes de disparar."
+description: "Emails bouncing, telefones errados. Veja como garantir data quality antes de disparar."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2025-12-13"
 ---
 
-30% das listas de prospecção têm dados desatualizados (ZoomInfo). Data quality ruim = bounce alto = reputação destruída.
+Data quality ruim = bounce alto = reputação destruída.
 
 ---
 

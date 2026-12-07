@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-02-24"
 ---
 
-Customer Success reativo é como apagar incêndio: você só descobre que o cliente está em risco quando ele pede cancelamento. Nesse ponto, a taxa de salvamento é inferior a 20%.
+Customer Success reativo é como apagar incêndio: você só descobre que o cliente está em risco quando ele pede cancelamento.
 
 IA muda o jogo: prevê churn 60 a 90 dias antes, automatiza o Health Score e permite que o time de CS foque nos clientes que realmente precisam de atenção.
 

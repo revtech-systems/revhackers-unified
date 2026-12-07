@@ -88,4 +88,4 @@ Valor: (horas economizadas × custo/hora do funcionário)
 
 ## Conclusão
 
-O ROI do CRM não é apenas a diferença entre receita e custo da licença. É o somatório de receita adicional, tempo economizado, custo evitado, produtividade aumentada e inteligência de dados. Quando calculado corretamente, o ROI do CRM é geralmente superior a 10x o investimento.
+O ROI do CRM não é apenas a diferença entre receita e custo da licença. É o somatório de receita adicional, tempo economizado, custo evitado, produtividade aumentada e inteligência de dados.

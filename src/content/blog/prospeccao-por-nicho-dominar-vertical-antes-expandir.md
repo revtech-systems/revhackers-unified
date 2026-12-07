@@ -1,12 +1,12 @@
 ---
 title: "Prospecção por Nicho: Como Dominar um Vertical Antes de Expandir"
-description: "Prospectar geral é competir com todos. Prospectar por nicho é competir com poucos. O niche-down gera autoridade, referrals e win rates 3x maiores."
+description: "Prospectar geral é competir com todos. Prospectar por nicho é competir com poucos."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2026-01-21"
 ---
 
-Prospectar geral é competir com Salesforce, HubSpot e todos os generalistas. Prospectar por nicho é ser "o CRM das agências" ou "o CRM das clínicas". A diferença em win rate é de 3x.
+Prospectar geral é competir com Salesforce, HubSpot e todos os generalistas. Prospectar por nicho é ser "o CRM das agências" ou "o CRM das clínicas".
 
 ---
 

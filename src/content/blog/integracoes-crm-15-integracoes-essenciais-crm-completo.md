@@ -34,7 +34,6 @@ Um CRM sem integrações é uma agenda glorificada. As integrações certas tran
 
 ## Implementação
 
-O [Funnels](https://usefunnels.io) tem 90% dessas integrações nativas, eliminando a necessidade de conectores externos.
 
 ---
 

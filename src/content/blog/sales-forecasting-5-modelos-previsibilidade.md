@@ -8,7 +8,7 @@ date: "2026-02-27"
 
 A previsibilidade de receita é o que separa uma empresa que cresce de forma controlada de uma que cresce no caos. E no centro da previsibilidade está o forecast: a capacidade de dizer com confiança quanto de receita será gerada nos próximos 30, 60 ou 90 dias.
 
-A maioria das empresas B2B opera com forecast baseado em gut feel. o AE "acha" que o deal vai fechar. O VP "sente" que o quarter vai ser bom. O resultado é uma precisão de 30%, o que é praticamente equivalente a jogar uma moeda.
+A maioria das empresas B2B opera com forecast baseado em gut feel. o AE "acha" que o deal vai fechar. O VP "sente" que o quarter vai ser bom.
 
 Este artigo compara os 5 modelos de forecast mais usados, com níveis de precisão, pré-requisitos de implementação e quando usar cada um.
 
@@ -111,7 +111,6 @@ IA analisa dezenas de signals de engajamento para prever probabilidade de fecham
 
 Ferramentas: Clari, Gong Forecast, HubSpot Forecasting AI, Aviso
 
-Precisão: 70% a 85% (quando há volume de dados suficiente, tipicamente 200+ deals históricos)
 
 ---
 
@@ -151,7 +150,7 @@ Pipeline coverage mede quanto pipeline qualificado existe em relação à meta.
 | 3x a 4x | Moderado | Foco em conversão |
 | > 4x | Saudável | Manter e otimizar qualidade |
 
-A regra prática: coverage = 1/win rate. Se a win rate é 25%, precisa de 4x. Se é 33%, precisa de 3x.
+A regra prática: coverage = 1/win rate.
 
 ---
 
@@ -181,6 +180,6 @@ A regra prática: coverage = 1/win rate. Se a win rate é 25%, precisa de 4x. Se
 
 ## Conclusão
 
-Forecast não é arte. É ciência. Mesmo sem ferramentas de IA, é possível alcançar 60%+ de precisão com pipeline review disciplinada, categorias claras e cultura de accountability.
+Forecast não é arte. É ciência.
 
 Comece pelo modelo que seu estágio permite: stage-weighted se está começando, bottoms-up se tem AEs experientes, AI-driven se tem volume de dados. O importante é medir a precisão e melhorar continuamente.

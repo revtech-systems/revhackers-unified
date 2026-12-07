@@ -13,7 +13,6 @@ A maioria dos CEOs e heads de growth tenta acelerar com tráfego ou contratar ma
 ## Resumo
 
 - **Funil Gravata Borboleta**: O modelo visual que une Aquisição (Esquerda) e Expansão (Direita). O objetivo não é só fechar, é expandir.
-- **NRR é Rei**: A Net Revenue Retention é a única métrica que importa para valuation hoje. Reter custa 5x menos que adquirir.
 - **Silenciem os 'Leads'**: Pare de medir sucesso por volume de MQLs. Meça por Pipeline Gerado e Receita Recorrente.
 - **O Buraco no Meio**: A maior falha das empresas B2B é o handoff entre Vendas e CS. É ali que o churn (cancelamento) é plantado.
 
@@ -61,9 +60,8 @@ Quanto tempo leva para recuperar o custo de venda. Startups eficientes recuperam
 
 ### Net Revenue Retention (NRR)
 
-**> 110%**
 
-A métrica de ouro. Se você parasse de vender hoje, sua receita cresceria ou diminuiria? Acima de 100% significa crescimento automático.
+A métrica de ouro. Se você parasse de vender hoje, sua receita cresceria ou diminuiria?
 
 ## Sinais de que seu Funil está Quebrado
 

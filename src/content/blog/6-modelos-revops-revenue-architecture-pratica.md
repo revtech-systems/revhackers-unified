@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-03-11"
 ---
 
-Revenue Architecture é o framework que organiza a operação de receita de uma empresa B2B em seis modelos interconectados. Criado pela Winning by Design, esse framework é utilizado por mais de 1.000 empresas SaaS globalmente para construir sistemas de receita previsíveis e escaláveis.
+Revenue Architecture é o framework que organiza a operação de receita de uma empresa B2B em seis modelos interconectados.
 
 Cada modelo responde a uma pergunta fundamental sobre o negócio. Quando um modelo está mal definido ou ausente, o impacto se propaga para todos os outros. Este artigo detalha cada modelo, suas métricas principais e como implementá-los na prática.
 
@@ -35,7 +35,7 @@ O Revenue Model define como a empresa gera, retém e expande receita. Em empresa
 | **Retenção** | Manter receita existente (GRR) | Saúde do produto e CS |
 | **Expansão** | Aumentar receita de clientes existentes (NRR) | Eficiência do crescimento |
 
-O erro mais comum é alocar 80% do investimento em aquisição quando a Totango estima que 72% a 93% do LTV é gerado após a primeira venda. Empresas maduras equilibram os três pilares.
+Empresas maduras equilibram os três pilares.
 
 ### Diagnóstico Rápido do Revenue Model
 
@@ -45,7 +45,6 @@ Responda essas perguntas:
 2. Qual é o GRR e o NRR atual?
 3. Quanto custa adquirir vs expandir um real de receita?
 
-Se mais de 80% da receita nova vem de aquisição e o NRR é inferior a 100%, o Revenue Model está desequilibrado.
 
 ---
 

@@ -28,7 +28,7 @@ O resultado é uma métrica em reais por dia que indica quanto de receita nova o
 | Sales Cycle | 60 dias | 45 dias (-25%) |
 | **Pipeline Velocity** | **R$4,583/dia** | **R$12,133/dia** |
 
-Neste exemplo, otimizações moderadas em cada alavanca resultam em um aumento de 165% no Pipeline Velocity. Cada variável contribui para o resultado final de forma multiplicativa.
+Cada variável contribui para o resultado final de forma multiplicativa.
 
 ---
 
@@ -121,7 +121,6 @@ Pipeline Coverage mede quanto pipeline qualificado existe em relação à meta d
 | 3x a 4x | Zona saudável |
 | > 4x | Possível ineficiência de conversão |
 
-A regra geral é 3x: o pipeline deve ser 3 vezes a meta. Se a win rate é 25%, é necessário 4x. Se a win rate é 33%, 3x é suficiente.
 
 ---
 
@@ -143,7 +142,7 @@ Pipeline Velocity não é apenas uma métrica de monitoramento. É uma ferrament
 
 ### No Hiring
 
-Se o Pipeline Velocity atual é R$10k/dia e a empresa precisa de R$15k/dia para bater a meta, o gap é de R$5k/dia. Essa é a receita que precisa ser coberta por novos SDRs, novas campanhas ou otimização de processo.
+Essa é a receita que precisa ser coberta por novos SDRs, novas campanhas ou otimização de processo.
 
 ---
 

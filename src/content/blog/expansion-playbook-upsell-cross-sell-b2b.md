@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-03-01"
 ---
 
-Expandir receita de clientes existentes é a forma mais eficiente de crescer em receita recorrente. Segundo a ProfitWell, o CAC para expandir um cliente existente é 5 a 7 vezes menor que o CAC para adquirir um novo. Além disso, clientes que expandem têm taxa de churn 40% menor que clientes que não expandem.
+Expandir receita de clientes existentes é a forma mais eficiente de crescer em receita recorrente. Segundo a ProfitWell, o CAC para expandir um cliente existente é 5 a 7 vezes menor que o CAC para adquirir um novo.
 
 Apesar disso, a maioria das empresas B2B não tem um processo estruturado de expansão. Expansion acontece de forma oportunista, depende de iniciativa individual e não é medida com o mesmo rigor que aquisição.
 
@@ -22,7 +22,6 @@ Este playbook muda isso. Aqui você encontra os 3 motores de expansão, os trigg
 | **Cross-sell** | Produto ou módulo complementar | CRM + módulo de marketing | Médio a alto |
 | **Seat Expansion** | Mais usuários ou licenças | 10 seats → 50 seats | Médio |
 
-Empresas com NRR acima de 120% geralmente operam os três motores simultaneamente. Empresas com NRR entre 100% e 110% tipicamente operam apenas um.
 
 ---
 

@@ -25,7 +25,6 @@ O ato de mostrar funcionalidades irrelevantes para o cliente apenas porque 'seri
 
 **Visão Amadora:** "Vou mostrar tudo o que o sistema faz para impressionar pelo volume."
 
-**Visão Profissional:** "Vou mostrar apenas os 20% do sistema que entregam 80% do valor para este cliente específico."
 
 ## O Arco Narrativo da Demo (4 Atos)
 

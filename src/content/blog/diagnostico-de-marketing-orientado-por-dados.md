@@ -14,7 +14,6 @@ Ter um dashboard lindo no PowerBI não resolve nada se ninguém sabe o que fazer
 
 - **Garbage In, Garbage Out:** Se seus dados de entrada (input) estão sujos (UTMs erradas, CRM desatualizado), seus relatórios são ficção. Limpe a fonte antes de construir o dashboard.
 - **Uma Métrica que Importa (OMTM):** Em cada fase da empresa, existe apenas UMA métrica que importa. Early stage? Retenção. Scale up? CAC/LTV. Foque tudo nela.
-- **Contexto > Número:** Dizer 'Tivemos 100 leads' não diz nada. 'Tivemos 100 leads, 30% a mais que mês passado, com a mesma verba' é uma história.
 - **Atribuição é Mito:** Não existe modelo de atribuição perfeito (Last click, First click, Linear). Escolha um, entenda suas falhas, e siga com ele. Consistência vence perfeição.
 
 ## Data-Driven Marketing

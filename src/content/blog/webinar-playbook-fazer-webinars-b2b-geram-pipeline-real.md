@@ -1,12 +1,11 @@
 ---
 title: "Webinar Playbook: Como Fazer Webinars B2B que Geram Pipeline Real"
-description: "Webinars geram 20-40% de pipeline quando feitos certo. O segredo: conteúdo educacional + follow-up agressivo. Veja o playbook completo."
+description: "Webinar Playbook: o que é, como funciona e como aplicar na sua operação de receita B2B."
 category: "Marketing"
 author: "giulliano-alves"
 date: "2025-12-08"
 ---
 
-Webinars bem feitos geram 20-40% de pipeline. A maioria das empresas erra no follow-up: 73% dos registrados nunca recebem contato pós-evento.
 
 ---
 

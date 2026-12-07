@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-01-30"
 ---
 
-Ter free trial não é PLG. PLG é construir o produto como o principal canal de aquisição, ativação e expansão. Empresas PLG crescem 2x mais rápido e têm NRR 30% maior que empresas sales-led (OpenView).
+Ter free trial não é PLG. PLG é construir o produto como o principal canal de aquisição, ativação e expansão.
 
 ---
 
