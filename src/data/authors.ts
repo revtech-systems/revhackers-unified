@@ -18,6 +18,6 @@ export const authors: Record<string, Author> = {
   },
   'equipe-revhackers': {
     id: 'equipe-revhackers',
-    name: 'Equipe RevHackers',
+    name: 'RevHackers',
   },
 };

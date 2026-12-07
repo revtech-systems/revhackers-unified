@@ -69,32 +69,38 @@ const BlogPostPage = () => {
         ]}
         keywords={[meta.category, 'Revenue Operations', 'RevOps', 'Growth B2B', 'RevHackers']}
       />
-      <div className="mx-auto max-w-[72rem] bg-white px-5 pb-20 pt-28 sm:px-8 sm:pt-32">
-        <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_13rem] xl:gap-16">
+      <header className="relative overflow-hidden bg-black pb-12 pt-28 sm:pb-16 sm:pt-36">
+        <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_20%_0%,rgba(0,204,106,0.16),transparent_70%)]" />
+        <div className="relative mx-auto max-w-[72rem] px-5 sm:px-8">
+          <nav aria-label="Trilha" className="font-mono text-xs uppercase tracking-wider text-zinc-400">
+            <Link to="/blog" className="hover:text-white">
+              Blog
+            </Link>
+            {' / '}
+            <Link to={'/blog?categoria=' + encodeURIComponent(meta.category)} className="text-[#00CC6A] hover:text-white">
+              {meta.category}
+            </Link>
+          </nav>
+          <h1 className="mt-5 max-w-[52rem] text-[2rem] font-bold leading-[1.1] tracking-tight text-white sm:text-5xl">{meta.title}</h1>
+          <p className="mt-5 max-w-[44rem] text-lg text-zinc-300 sm:text-xl">{meta.description}</p>
+          <div className="mt-7 flex items-center gap-3">
+            {author?.avatar && <img src={author.avatar} alt="" width={44} height={44} className="h-11 w-11 rounded-full object-cover" />}
+            <p className="text-sm leading-snug text-zinc-400">
+              <span className="font-semibold text-white">{author?.name}</span>
+              {author?.role ? `, ${author.role}` : ''}
+              <br />
+              {formatDateLong(meta.date)}
+              {meta.updated ? ` · Atualizado em ${formatDateLong(meta.updated)}` : ''} · {meta.readingMinutes} min de leitura
+            </p>
+          </div>
+        </div>
+      </header>
+      <div className="mx-auto max-w-[72rem] bg-white px-5 pb-20 pt-10 sm:px-8 sm:pt-12">
+        <div className="xl:grid xl:grid-cols-[minmax(0,1fr)_15rem] xl:gap-16">
           <article className="min-w-0">
-            <header className="max-w-[41rem]">
-              <nav aria-label="Trilha" className="font-mono text-xs uppercase text-zinc-500">
-                <Link to="/blog" className="hover:text-zinc-950">
-                  Blog
-                </Link>
-                {' / '}
-                <Link to={'/blog?categoria=' + encodeURIComponent(meta.category)} className="hover:text-zinc-950">
-                  {meta.category}
-                </Link>
-              </nav>
-              <h1 className="mt-4 text-[2rem] font-black leading-tight text-zinc-950 sm:text-[2.5rem] lg:text-5xl">{meta.title}</h1>
-              <p className="mt-4 text-xl text-zinc-600">{meta.description}</p>
-              <p className="mt-4 text-sm text-zinc-500">
-                Por {author?.name}
-                {author?.role ? `, ${author.role}` : ''} · {formatDateLong(meta.date)}
-                {meta.updated ? ` · Atualizado em ${formatDateLong(meta.updated)}` : ''} · {meta.readingMinutes} min de leitura
-              </p>
-              <div className="mt-6 border-b border-zinc-200" />
-            </header>
-
             {meta.cover && (
-              <figure className="my-8">
-                <img src={meta.cover} alt={meta.coverAlt} className="h-auto w-full border border-zinc-200" />
+              <figure className="mb-8 max-w-[44rem]">
+                <img src={meta.cover} alt={meta.coverAlt} className="h-auto w-full rounded-2xl border border-zinc-200" />
                 <figcaption className="mt-2 text-sm text-zinc-500">{meta.coverCredit}</figcaption>
               </figure>
             )}
@@ -156,7 +162,7 @@ const BlogPostPage = () => {
 
             {related.length > 0 && (
               <section className="mt-16">
-                <h2 className="text-xl font-bold text-zinc-950">Leia também</h2>
+                <h2 className="text-2xl font-bold text-zinc-950">Leia também</h2>
                 <div className="mt-5 grid gap-4 md:grid-cols-2">
                 {related.map((post) => (
                   <PostListItem key={post.slug} post={post} />
