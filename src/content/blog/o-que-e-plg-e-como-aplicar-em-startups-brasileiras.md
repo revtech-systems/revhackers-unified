@@ -66,6 +66,8 @@ Quando o produto exige implantação, customização ou integração pesada ante
 
 Para continuar: veja [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups), [como definir o seu ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar) e [como montar um health score](/blog/customer-health-score-prever-churn). Se preferir um material para aplicar, baixe o [Guia Completo: CRM Estratégico que Realmente Converte](/materiais/crm-estrategico) ou veja todos os [materiais gratuitos](/materiais).
 
+A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
+
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes

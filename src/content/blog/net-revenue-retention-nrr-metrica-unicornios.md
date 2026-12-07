@@ -74,6 +74,8 @@ Os benchmarks variam por setor e por estágio. Uma empresa em crescimento muito 
 
 Para continuar: veja [como montar um health score](/blog/customer-health-score-prever-churn), [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups) e [os 6 modelos da Revenue Architecture](/blog/6-modelos-revops-revenue-architecture-pratica). Se preferir um material para aplicar, baixe o [Playbook de Handoff Vendas e Customer Success](/materiais/playbook-handoff-vendas-cs) ou veja todos os [materiais gratuitos](/materiais).
 
+A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
+
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes

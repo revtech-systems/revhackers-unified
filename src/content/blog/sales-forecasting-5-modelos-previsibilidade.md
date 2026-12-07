@@ -62,6 +62,8 @@ A tabela segue a comparação da [HubSpot](https://blog.hubspot.com/sales/foreca
 
 Para continuar: veja [o framework SPICED de discovery](/blog/spiced-framework-discovery-winning-by-design), [a diferença entre RevOps, Sales Ops e Marketing Ops](/blog/revops-vs-sales-ops-marketing-ops-diferenca) e [o SaaS Magic Number](/blog/magic-number-saas-eficiencia-vendas). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/plano-acao-90-dias) ou veja todos os [materiais gratuitos](/materiais).
 
+No canal [RevHackers TV](https://www.youtube.com/@RevHackersTV), veja também: [Funil de Vendas Poderoso: Construa um Caminho do Zero ao Sucesso para sua Equipe Comercial](https://www.youtube.com/watch?v=QmGVxAv3BYg).
+
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes

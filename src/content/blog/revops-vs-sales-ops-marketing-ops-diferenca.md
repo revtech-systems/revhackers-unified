@@ -72,6 +72,8 @@ A HubSpot sugere custo de aquisição de clientes, tempo médio de venda, retorn
 
 Para continuar: veja [os 6 modelos da Revenue Architecture](/blog/6-modelos-revops-revenue-architecture-pratica), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [métodos de previsão de vendas](/blog/sales-forecasting-5-modelos-previsibilidade). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/plano-acao-90-dias) ou veja todos os [materiais gratuitos](/materiais).
 
+A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
+
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes

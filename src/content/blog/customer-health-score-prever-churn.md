@@ -68,6 +68,8 @@ A Gainsight recomenda ajustar o score por segmento, estágio do ciclo de vida ou
 
 Para continuar: veja [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios), [o que é PLG](/blog/o-que-e-plg-e-como-aplicar-em-startups-brasileiras) e [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups). Se preferir um material para aplicar, baixe o [Playbook de Handoff Vendas e Customer Success](/materiais/playbook-handoff-vendas-cs) ou veja todos os [materiais gratuitos](/materiais).
 
+No canal [RevHackers TV](https://www.youtube.com/@RevHackersTV), veja também: [Aprenda Como Reter os Clientes da sua Agência de Marketing](https://www.youtube.com/watch?v=hkOv0l6bwgE) e [O Guia Definitivo para Escalar o Processo de Onboarding de Clientes](https://www.youtube.com/watch?v=dTGCxlPbAIA).
+
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes

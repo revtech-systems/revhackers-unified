@@ -70,6 +70,8 @@ O LTV:CAC compara o valor total que o cliente gera ao longo da vida com o que cu
 
 Para continuar: veja [o SaaS Magic Number](/blog/magic-number-saas-eficiencia-vendas), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [como definir o seu ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar). Se preferir um material para aplicar, baixe o [Guia Prático de Estratégia Go-To-Market](/materiais/guia-gtm) ou veja todos os [materiais gratuitos](/materiais).
 
+A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
+
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes

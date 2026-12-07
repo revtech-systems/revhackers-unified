@@ -59,6 +59,8 @@ Na prática, o gestor consegue perguntar a mesma coisa para todo vendedor ("qual
 
 Para continuar: veja [como definir o seu ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar), [a diferença entre RevOps, Sales Ops e Marketing Ops](/blog/revops-vs-sales-ops-marketing-ops-diferenca) e [métodos de previsão de vendas](/blog/sales-forecasting-5-modelos-previsibilidade). Se preferir um material para aplicar, baixe o [Framework de Vendas por Timing](/materiais/timing-sales-playbook) ou veja todos os [materiais gratuitos](/materiais).
 
+A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
+
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes

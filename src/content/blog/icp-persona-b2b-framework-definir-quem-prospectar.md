@@ -74,6 +74,8 @@ Não. O ICP descreve a empresa ideal. A persona descreve a pessoa dentro dela, c
 
 Para continuar: veja [o framework SPICED de discovery](/blog/spiced-framework-discovery-winning-by-design), [o SaaS Magic Number](/blog/magic-number-saas-eficiencia-vendas) e [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups). Se preferir um material para aplicar, baixe o [Guia Prático de Estratégia Go-To-Market](/materiais/guia-gtm) ou veja todos os [materiais gratuitos](/materiais).
 
+No canal [RevHackers TV](https://www.youtube.com/@RevHackersTV), veja também: [Estratégias de ABM com Outreach Clean: Como Gerar Demanda B2B no LinkedIn](https://www.youtube.com/watch?v=A0PboRMzZ9M) e [ABM Framework 6x: Como SDRs Consultivos Estão Dominando a Geração de Demanda B2B](https://www.youtube.com/watch?v=aeBxj1VkQPs).
+
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes
