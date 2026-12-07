@@ -7,11 +7,11 @@ date: "2026-03-11"
 updated: "2026-12-07"
 ---
 
-> **Em resumo**
->
-> - CAC payback é o número de meses que um cliente leva para gerar lucro suficiente para cobrir o custo de tê-lo conquistado.
-> - Conta: CAC dividido pelo lucro mensal por cliente.
-> - Para SaaS, a Stripe cita 12 meses ou menos como faixa tipicamente saudável.
+**Em resumo**
+
+- CAC payback é o número de meses que um cliente leva para gerar lucro suficiente para cobrir o custo de tê-lo conquistado.
+- Conta: CAC dividido pelo lucro mensal por cliente.
+- Para SaaS, a Stripe cita 12 meses ou menos como faixa tipicamente saudável.
 
 Se você investe em marketing e vendas e não sabe quando esse dinheiro volta, esta métrica é para você. Ela serve a quem:
 
@@ -37,7 +37,7 @@ A Stripe descreve o cálculo em três passos:
 2. Lucro mensal por cliente = R$ 1.000 menos R$ 400 = R$ 600.
 3. CAC payback = R$ 3.000 / R$ 600 = 5 meses.
 
-> **Dica:** use o período certo. Os custos de aquisição e os clientes novos precisam ser do mesmo intervalo. Em ciclos de venda longos, considere o custo de alguns meses antes do fechamento.
+**Dica:** use o período certo. Os custos de aquisição e os clientes novos precisam ser do mesmo intervalo. Em ciclos de venda longos, considere o custo de alguns meses antes do fechamento.
 
 ## Qual é um bom CAC payback?
 
@@ -65,6 +65,12 @@ A Stripe lista várias frentes. As que mais mexem no número:
 ## Qual a diferença entre CAC payback e LTV:CAC?
 
 O LTV:CAC compara o valor total que o cliente gera ao longo da vida com o que custou. O CAC payback responde a outra pergunta: em quanto tempo o dinheiro volta. Use os dois juntos. Um negócio pode ter bom LTV:CAC e, ainda assim, apertar o caixa por ter payback longo.
+
+## O que ler e fazer a seguir?
+
+Para continuar: veja [o SaaS Magic Number](/blog/magic-number-saas-eficiencia-vendas), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [como definir o seu ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar). Se preferir um material para aplicar, baixe o [Guia Prático de Estratégia Go-To-Market](/materiais/guia-gtm) ou veja todos os [materiais gratuitos](/materiais).
+
+Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes
 

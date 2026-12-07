@@ -7,11 +7,11 @@ date: "2026-03-11"
 updated: "2026-12-07"
 ---
 
-> **Em resumo**
->
-> - NRR mostra quanto da receita recorrente dos clientes que você já tinha no início do período sobrou no fim, contando expansões, downgrades e cancelamentos.
-> - Acima de 100%, a base atual cresce sozinha, sem nenhum cliente novo.
-> - NRR alto pode esconder perda de clientes. Por isso, olhe também o GRR.
+**Em resumo**
+
+- NRR mostra quanto da receita recorrente dos clientes que você já tinha no início do período sobrou no fim, contando expansões, downgrades e cancelamentos.
+- Acima de 100%, a base atual cresce sozinha, sem nenhum cliente novo.
+- NRR alto pode esconder perda de clientes. Por isso, olhe também o GRR.
 
 Esta leitura é para você se:
 
@@ -29,7 +29,7 @@ Receita de clientes novos fica de fora. O NRR olha apenas para quem já era clie
 
 A fórmula, como descrita pela Stripe:
 
-> **Definição:** NRR = (receita recorrente inicial, menos MRR perdido com cancelamentos, menos MRR perdido com downgrades, mais receita de upgrades) dividida pela receita recorrente inicial, vezes 100.
+**Definição:** NRR = (receita recorrente inicial, menos MRR perdido com cancelamentos, menos MRR perdido com downgrades, mais receita de upgrades) dividida pela receita recorrente inicial, vezes 100.
 
 **Exemplo ilustrativo** (números hipotéticos, para mostrar a conta): uma empresa começa janeiro com R$ 100 mil de receita recorrente de clientes existentes. No mês, perde R$ 5 mil com cancelamentos, R$ 2 mil com downgrades e ganha R$ 8 mil com upgrades.
 
@@ -51,7 +51,7 @@ GRR (Gross Revenue Retention) usa a mesma base, mas ignora a expansão. Ele most
 
 A Stripe chama o GRR de indicador mais honesto de sustentabilidade de longo prazo, justamente porque ele não pode passar de 100%.
 
-> **Atenção:** o NRR pode mascarar um problema de retenção. Se a expansão de poucos clientes grandes for forte, você pode ter NRR alto e ainda estar perdendo clientes. Acompanhe os dois números lado a lado.
+**Atenção:** o NRR pode mascarar um problema de retenção. Se a expansão de poucos clientes grandes for forte, você pode ter NRR alto e ainda estar perdendo clientes. Acompanhe os dois números lado a lado.
 
 ## O que é um bom NRR?
 
@@ -69,6 +69,12 @@ Os benchmarks variam por setor e por estágio. Uma empresa em crescimento muito 
 2. **Crie caminhos de upgrade claros.** Planos, módulos ou limites de uso que façam sentido para quem cresce.
 3. **Acompanhe sinais de saúde da conta.** Uso, engajamento e suporte avisam o risco antes do pedido de cancelamento.
 4. **Dê dono para a expansão.** Alguém precisa ser responsável por ela, seja CS, vendas ou os dois.
+
+## O que ler e fazer a seguir?
+
+Para continuar: veja [como montar um health score](/blog/customer-health-score-prever-churn), [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups) e [os 6 modelos da Revenue Architecture](/blog/6-modelos-revops-revenue-architecture-pratica). Se preferir um material para aplicar, baixe o [Playbook de Handoff Vendas e Customer Success](/materiais/playbook-handoff-vendas-cs) ou veja todos os [materiais gratuitos](/materiais).
+
+Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes
 

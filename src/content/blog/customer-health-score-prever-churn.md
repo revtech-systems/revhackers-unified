@@ -1,173 +1,89 @@
 ---
-title: "Customer Health Score: Como Prever Churn Antes que Aconteça"
-description: "O churn não acontece no cancelamento. Acontece meses antes, quando o cliente para de ver valor. Aprenda a construir um Health Score que prevê e previne churn."
+title: "Customer Health Score: como montar um e usar para agir antes do churn"
+description: "Health score junta uso, suporte, sentimento e engajamento em um número que mostra risco de cancelamento e chance de expansão. Veja como escolher métricas, pesos e montar o seu."
 category: "Customer Success"
 author: "giulliano-alves"
 date: "2026-03-07"
+updated: "2026-12-07"
 ---
 
-O cancelamento de um cliente nunca é uma surpresa para quem está prestando atenção. O churn começa meses antes do email de cancelamento: quando o login frequency cai, quando o champion interno troca de emprego, quando o ticket de suporte fica sem resposta por semanas.
+**Em resumo**
 
-O Customer Health Score é a ferramenta que permite identificar esses sinais antecipadamente e agir antes que seja tarde. Este artigo detalha como construir, calibrar e operacionalizar um Health Score eficaz.
+- Customer health score é uma métrica preditiva que consolida uso, suporte, NPS e engajamento em uma nota por cliente, em semáforo ou de 0 a 100.
+- A Gainsight recomenda de 4 a 6 métricas, com pesos definidos e ajuste por segmento.
+- O objetivo não é a nota. É saber quais contas precisam de ação agora.
 
----
+Este guia é para você se:
 
-## Por que Churn é Sintoma, Não Doença
+- cuida de uma carteira de clientes e só descobre o problema quando chega o pedido de cancelamento;
+- quer decidir em quais contas o time de CS deve gastar tempo esta semana;
+- precisa de um critério comum entre vendas, produto e CS.
 
-O cancelamento formal é o último ato de um relacionamento que se deteriorou ao longo de semanas ou meses. A doença real pode ser qualquer uma destas:
+## O que é customer health score?
 
-| Causa Raiz | Sinais Precoces | Tempo Até Churn |
-|---|---|---|
-| Nunca encontrou valor (bad fit ou onboarding falho) | Baixa ativação, poucos logins | 30 a 90 dias |
-| Champion saiu da empresa | Engajamento cai, QBRs cancelados | 60 a 120 dias |
-| Problema não resolvido pelo suporte | Tickets reabertos, escalações | 90 a 180 dias |
-| Concorrente ofereceu alternativa | Pedidos de comparação, benchmark | 30 a 90 dias |
-| Corte de orçamento | Pedido de downgrade, delay em renovação | 60 a 120 dias |
+Segundo a Gainsight, é uma métrica preditiva que ajuda o time de Customer Success a avaliar a chance de renovação, crescimento ou churn. Ele reúne várias entradas, como uso do produto, histórico de suporte, NPS e engajamento, em uma única nota, geralmente em vermelho, amarelo e verde ou em escala de 0 a 100.
 
-Um Health Score bem construído captura esses sinais antes que o cliente tome a decisão de cancelar.
+## Para que serve?
 
----
+A Gainsight aponta cinco usos:
 
-## Os 4 Componentes do Health Score
+- **Reter e reduzir churn:** mostra quando o cliente está insatisfeito ou com dificuldade, a tempo de agir.
+- **Achar oportunidades de expansão:** cliente que usa muito e vê resultado pode estar pronto para novas funções ou novos times.
+- **Planejar e prever:** ajuda a antecipar renovações e receita.
+- **Focar o time:** mostra quais contas precisam de atenção agora.
+- **Alinhar áreas:** vendas, produto e CS olham a mesma história do cliente.
 
-O Health Score ideal combina quatro dimensões com pesos diferentes, calibrados para refletir a importância relativa de cada uma na previsão de retenção.
+## Como montar um health score?
 
-### Componente 1: Uso do Produto (40% do peso)
+A Gainsight sugere começar respondendo algumas perguntas:
 
-O uso do produto é o indicador mais forte de saúde porque reflete valor percebido. Se o cliente usa frequentemente e com profundidade, é muito provável que esteja obtendo valor.
+1. Com que frequência a nota atualiza: diária, semanal ou mensal?
+2. Quais métricas entram?
+3. Todas têm o mesmo peso ou algumas pesam mais?
+4. As métricas vêm de dados ou de opinião?
 
-| Indicador | Como Medir | Benchmark Saudável |
-|---|---|---|
-| Login frequency | Unique active users / semana | > 3x/semana |
-| Feature adoption | % de features core usadas | > 60% |
-| Depth of use | Ações por sessão | > 5 ações/sessão |
-| Breadth of use | Departamentos ou times ativos | > 2 times |
-| DAU/MAU ratio | Usuários diários / mensais | > 20% |
+Depois, o caminho é:
 
-### Componente 2: Engajamento Humano (30% do peso)
+1. **Escolha de 4 a 6 métricas** de engajamento, valor e risco. As comuns são uso do produto, atividade de suporte, sentimento e crescimento da conta.
+2. **Dê pesos.** A própria Gainsight dá um exemplo: uso 40%, suporte 25%, sentimento 20% e engajamento executivo 15%. É um exemplo, não uma regra. O peso certo é o que explica renovação e cancelamento na sua base.
+3. **Defina a escala.** Semáforo é mais simples para começar. Notas ponderadas dão mais precisão e permitem automação.
+4. **Automatize a atualização.** Dados puxados automaticamente evitam trabalho manual e deixam a visão atual.
 
-O engajamento humano mede a qualidade do relacionamento entre a empresa e o cliente. Clientes que participam de QBRs, respondem emails e dão feedback estão engajados. Clientes que somem são um sinal de alerta.
+**Exemplo:** para um SaaS B2B, as quatro métricas podem ser: logins ativos por usuário, chamados abertos nos últimos 30 dias, resposta ao NPS e se o contato executivo participou da última reunião. Cada uma recebe um peso, e a soma vira a nota da conta.
 
-| Indicador | Como Medir | Benchmark Saudável |
-|---|---|---|
-| Resposta a emails do CS | Tempo médio de resposta | < 24h |
-| Participação em QBRs | % de QBRs que o sponsor participa | > 75% |
-| NPS ou CSAT | Score mais recente | NPS > 40, CSAT > 4.0 |
-| Engajamento com conteúdo | Webinars, eventos, comunidade | Pelo menos 1 interação/mês |
-| Referral ou advocacy | Indicou outro cliente | Indicativo de saúde excelente |
+## Como adaptar por segmento?
 
-### Componente 3: Saúde Financeira (20% do peso)
+A Gainsight recomenda ajustar o score por segmento, estágio do ciclo de vida ou modelo de negócio, porque "saudável" muda de cliente para cliente. Uma conta pequena com uso leve pode ser saudável. Uma conta grande com o mesmo uso, não.
 
-A saúde financeira do relacionamento indica se existe atrito comercial. Pagamentos atrasados, disputas de cobrança e pedidos de desconto são sinais de insatisfação latente.
+## Como usar o score no dia a dia?
 
-| Indicador | Como Medir | Benchmark Saudável |
-|---|---|---|
-| Pagamento em dia | % de invoices pagas no prazo | > 95% |
-| Disputas de cobrança | Número de disputas abertas | 0 |
-| Pedidos de desconto na renovação | Frequência | 0 a 1 |
-| Contrato (anual vs mensal) | Tipo de contrato | Anual |
+1. **Liste as contas vermelhas e amarelas** toda semana e atribua um dono para cada uma.
+2. **Defina uma ação padrão** para cada faixa: contato, treinamento, revisão com executivo.
+3. **Olhe as verdes com potencial de expansão** e planeje a oferta.
+4. **Revise o modelo.** Compare as notas com quem de fato renovou e quem cancelou, e ajuste métricas e pesos.
 
-### Componente 4: Suporte (10% do peso)
+**Atenção:** um score que ninguém usa para decidir é só mais um número no painel. Se a nota não muda o que o time faz na semana, revise as métricas.
 
-O volume e a qualidade das interações de suporte revelam se o produto está gerando fricção ou frustração.
+## O que ler e fazer a seguir?
 
-| Indicador | Como Medir | Benchmark Saudável |
-|---|---|---|
-| Volume de tickets/mês | Número absoluto | < 2 tickets/mês |
-| Tempo de resolução | Média de horas | < 24h |
-| CSAT de suporte | Score de satisfação | > 4.0/5.0 |
-| Tickets reabertos | % reabertos | < 10% |
-| Escalações | Número de escalações | 0 |
+Para continuar: veja [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios), [o que é PLG](/blog/o-que-e-plg-e-como-aplicar-em-startups-brasileiras) e [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups). Se preferir um material para aplicar, baixe o [Playbook de Handoff Vendas e Customer Success](/materiais/playbook-handoff-vendas-cs) ou veja todos os [materiais gratuitos](/materiais).
 
----
+Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
-## Escala do Health Score e Zonas de Ação
+## Perguntas frequentes
 
-O Health Score final é a soma ponderada dos 4 componentes, normalizada para uma escala de 0 a 100.
+### Health score prevê churn com certeza?
 
-| Zona | Score | Classificação | Ação Principal | Responsável | SLA |
-|---|---|---|---|---|---|
-| Verde | 80 a 100 | Saudável | Identificar oportunidade de expansão | Account Manager | Revisão mensal |
-| Amarelo | 60 a 79 | Atenção | Agendar call de value review | CSM | Ação em < 48h |
-| Vermelho | < 60 | Risco | Escalação + plano de recuperação | CS Manager + CSM | Ação em < 24h |
+Não. Ele indica risco com base em sinais. A qualidade depende das métricas e dos pesos, por isso vale comparar a nota com os resultados reais de renovação.
 
----
+### Quantas métricas usar?
 
-## Playbook por Zona
+A Gainsight indica de 4 a 6 para começar.
 
-### Zona Verde (80 a 100): Expansão
+### Preciso de uma plataforma de CS?
 
-Clientes na zona verde são candidatos naturais para expansão. O foco deve ser identificar e capturar oportunidades de upsell, cross-sell e seat expansion.
+Não para começar. Uma planilha ou o CRM com campos de uso, suporte e sentimento já permite o primeiro modelo. Automação ajuda quando a carteira cresce.
 
-1. Agendar QBR de valor com foco em ROI documentado
-2. Apresentar novas features ou módulos relevantes
-3. Solicitar referral ou depoimento
-4. Envolver Account Manager para discutir expansão
+## Fontes
 
-### Zona Amarela (60 a 79): Prevenção
-
-Clientes na zona amarela precisam de atenção proativa antes de escorregarem para o vermelho.
-
-1. CSM agenda call de value review em até 48 horas
-2. Identificar qual componente do Health Score está baixo
-3. Criar plano de ação com 3 a 5 iniciativas específicas
-4. Implementar check-in semanal até o score voltar ao verde
-
-### Zona Vermelha (< 60): Recuperação
-
-Clientes no vermelho estão em risco iminente de churn. A resposta deve ser imediata e envolver liderança.
-
-1. CS Manager é notificado em < 1h
-2. Call de emergência com sponsor do cliente em < 24h
-3. Plano de recuperação em 30 dias com milestones semanais
-4. Envolver produto/engineering se o problema for técnico
-5. Escalação para VP de CS se necessário
-
----
-
-## Como Calibrar os Pesos
-
-
-O processo de calibração:
-
-1. **Colete dados de churn**: liste todos os clientes que cancelaram nos últimos 12 meses
-2. **Analise os indicadores pré-churn**: quais indicadores estavam baixos nos 90 dias antes do cancelamento?
-3. **Ajuste os pesos**: se 70% dos churning customers tinham uso baixo, aumente o peso de produto
-4. **Valide a cada trimestre**: recalibre os pesos com novos dados a cada 3 meses
-
----
-
-## Implementação Técnica
-
-| Stack | Ferramenta | Como Usar |
-|---|---|---|
-| **CS Platform** | Gainsight, Totango, ChurnZero | Cálculo automático do Health Score |
-| **CRM** | HubSpot, Salesforce | Dados de engajamento e financeiro |
-| **Product Analytics** | Mixpanel, Amplitude, Pendo | Dados de uso do produto |
-| **Suporte** | Zendesk, Intercom | Dados de tickets e CSAT |
-| **Dashboard** | Metabase, Looker | Visualização unificada |
-
-Se não tiver uma plataforma de CS, comece com uma planilha. O Health Score mais simples do mundo é:
-
-1. O cliente logou esta semana? (Sim/Não)
-2. O champion respondeu o último email? (Sim/Não)
-3. Pagou em dia no último mês? (Sim/Não)
-
-Se todas as respostas são "Sim", o cliente provavelmente está saudável. Se alguma é "Não", investigue.
-
----
-
-## Erros Comuns na Implementação
-
-1. **Health Score baseado apenas em NPS**: NPS é uma foto pontual. Health Score deve ser contínuo.
-2. **Pesos arbitrários que nunca são recalibrados**: os pesos devem refletir a realidade dos seus dados de churn.
-3. **Criar o score mas não agir**: o score só tem valor se existem playbooks claros para cada zona.
-4. **Não incluir dados de produto**: muitas empresas usam apenas engagement humano. Dados de uso do produto são o melhor preditor de churn.
-
----
-
-## Conclusão
-
-O Customer Health Score é a ferramenta mais poderosa da operação de Customer Success. Quando bem construído e operacionalizado, permite identificar riscos de churn com 60 a 90 dias de antecedência e agir antes que o cliente tome a decisão de cancelar.
-
-Comece simples: 4 componentes, 3 zonas, 3 playbooks. Refine com dados reais ao longo do tempo.
+- Gainsight, [Customer Health Score Explained: Metrics, Models & Tools](https://www.gainsight.com/blog/customer-health-scores/)

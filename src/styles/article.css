@@ -5,7 +5,6 @@
   font-size: 1.0625rem;
   line-height: 1.75;
   color: #27272a;
-  counter-reset: h2;
 }
 @media (min-width: 640px) {
   .post-body { font-size: 1.1875rem; line-height: 1.8; }
@@ -13,7 +12,6 @@
 .post-body > * + * { margin-top: 1.35em; }
 
 .post-body h2 {
-  counter-increment: h2;
   position: relative;
   margin: 3.5rem 0 1rem;
   padding-top: 1.25rem;
@@ -24,16 +22,6 @@
   letter-spacing: -0.01em;
   color: #09090b;
   scroll-margin-top: 6rem;
-}
-.post-body h2::before {
-  content: counter(h2, decimal-leading-zero);
-  display: block;
-  margin-bottom: 0.5rem;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  color: #00a857;
 }
 .post-body h3 {
   margin: 2.25rem 0 0.5rem;
@@ -91,45 +79,12 @@
   line-height: 1;
 }
 
-/* Citação comum */
+/* Citação simples */
 .post-body blockquote {
-  border-left: 3px solid #09090b;
+  border-left: 2px solid #d4d4d8;
   padding-left: 1.25rem;
-  font-size: 1.1em;
-  font-style: italic;
   color: #3f3f46;
 }
-
-/* Caixas de destaque */
-.post-body blockquote.callout {
-  border: 0;
-  border-radius: 1.5rem;
-  padding: 1.5rem 1.5rem 1.5rem 1.75rem;
-  font-size: 1rem;
-  font-style: normal;
-  line-height: 1.7;
-  color: #27272a;
-  background: #f4f4f5;
-  border-left: 6px solid #a1a1aa;
-}
-.post-body blockquote.callout > * + * { margin-top: 0.75em; }
-.post-body blockquote.callout > p:first-child > strong:first-child {
-  display: block;
-  margin-bottom: 0.25rem;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-}
-.post-body blockquote.callout-summary { background: #09090b; color: #e4e4e7; border-left-color: #00CC6A; }
-.post-body blockquote.callout-summary strong { color: #00CC6A; }
-.post-body blockquote.callout-summary li::before { background: #00CC6A; }
-.post-body blockquote.callout-summary a { color: #fff; }
-.post-body blockquote.callout-tip { background: #e6fbf0; border-left-color: #00CC6A; }
-.post-body blockquote.callout-warn { background: #fff7e6; border-left-color: #f59e0b; }
-.post-body blockquote.callout-example { background: #f4f4f5; border-left-color: #09090b; }
-.post-body blockquote.callout-def { background: #fff; border: 1px solid #e4e4e7; border-left: 6px solid #00CC6A; }
 
 /* Tabelas */
 .post-body .post-table { overflow-x: auto; border: 1px solid #e4e4e7; border-radius: 1rem; }
@@ -137,8 +92,8 @@
 .post-body th {
   font-weight: 700;
   text-align: left;
-  background: #09090b;
-  color: #fff;
+  background: #f4f4f5;
+  color: #09090b;
   white-space: nowrap;
 }
 .post-body td { border-top: 1px solid #e4e4e7; vertical-align: top; }
@@ -196,14 +151,7 @@
 .post-faq details > .post-body { padding: 0 1.5rem 1.25rem; font-size: 1rem; line-height: 1.7; }
 
 /* Fontes */
-.post-sources { max-width: 44rem; margin-top: 3rem; padding: 1.5rem; border-radius: 1.5rem; background: #f4f4f5; }
-.post-sources h2 {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #52525b;
-}
+.post-sources { max-width: 44rem; margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid #e4e4e7; }
+.post-sources h2 { font-size: 1.25rem; font-weight: 700; color: #09090b; }
 .post-sources .post-body { margin-top: 0.75rem; font-size: 0.9375rem; line-height: 1.6; }
 .post-sources .post-body ul > li::before { background: #a1a1aa; }

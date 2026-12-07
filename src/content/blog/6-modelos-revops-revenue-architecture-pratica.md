@@ -7,11 +7,11 @@ date: "2026-03-11"
 updated: "2026-12-07"
 ---
 
-> **Em resumo**
->
-> - Revenue Architecture é um sistema da Winning by Design que organiza uma empresa de receita recorrente em seis modelos ligados entre si.
-> - Cada modelo responde a uma pergunta: como monetizamos, o que medimos, a conta fecha, como os times operam, como crescemos e como vamos ao mercado.
-> - O valor está em usar os seis juntos: marketing, vendas e CS passam a falar a mesma língua e o gargalo fica visível.
+**Em resumo**
+
+- Revenue Architecture é um sistema da Winning by Design que organiza uma empresa de receita recorrente em seis modelos ligados entre si.
+- Cada modelo responde a uma pergunta: como monetizamos, o que medimos, a conta fecha, como os times operam, como crescemos e como vamos ao mercado.
+- O valor está em usar os seis juntos: marketing, vendas e CS passam a falar a mesma língua e o gargalo fica visível.
 
 Se o marketing comemora leads, vendas reclama da qualidade deles e o CS só descobre o cliente quando ele quer cancelar, o problema raramente é um time. É a falta de um sistema único por trás dos três.
 
@@ -27,7 +27,7 @@ Revenue Architecture é o sistema de operação de receita criado pela Winning b
 
 A ideia de fundo é que a receita recorrente mudou a conta do crescimento, mas a maioria das empresas manteve a estrutura antiga: marketing mede leads, vendas mede pipeline, CS mede renovações. Cada área melhora isolada, e o desempenho total fica parado.
 
-> **Definição:** na Revenue Architecture, o sistema não é a soma das partes. É o produto das interações entre os seis modelos.
+**Definição:** na Revenue Architecture, o sistema não é a soma das partes. É o produto das interações entre os seis modelos.
 
 ## Quais são os 6 modelos e que pergunta cada um responde?
 
@@ -48,7 +48,7 @@ O funil termina na assinatura do contrato. Em receita recorrente, é depois da a
 
 Na prática, isso muda a pergunta que o time faz. Em vez de "quantos leads geramos?", passa a ser "quanto da receita nova sobrevive e cresce depois do primeiro ano?".
 
-> **Dica:** para cada etapa do seu ciclo, anote três coisas: quantos entram, quantos avançam e quanto tempo levam. Volume alto com conversão baixa aponta para qualificação. Conversão boa com tempo longo aponta para velocidade.
+**Dica:** para cada etapa do seu ciclo, anote três coisas: quantos entram, quantos avançam e quanto tempo levam. Volume alto com conversão baixa aponta para qualificação. Conversão boa com tempo longo aponta para velocidade.
 
 ## Como usar os 6 modelos para achar o gargalo?
 
@@ -63,7 +63,13 @@ Não é preciso implantar tudo de uma vez. Use os modelos como um checklist de d
 
 O primeiro "não sei" ou "mais ou menos" costuma ser o melhor ponto de partida.
 
-> **Atenção:** Revenue Architecture é uma metodologia de um fornecedor específico. Vale entender o conceito, mas adapte à realidade e ao tamanho da sua operação em vez de copiar o modelo inteiro.
+**Atenção:** Revenue Architecture é uma metodologia de um fornecedor específico. Vale entender o conceito, mas adapte à realidade e ao tamanho da sua operação em vez de copiar o modelo inteiro.
+
+## O que ler e fazer a seguir?
+
+Para continuar: veja [a diferença entre RevOps, Sales Ops e Marketing Ops](/blog/revops-vs-sales-ops-marketing-ops-diferenca), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/plano-acao-90-dias) ou veja todos os [materiais gratuitos](/materiais).
+
+Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes
 

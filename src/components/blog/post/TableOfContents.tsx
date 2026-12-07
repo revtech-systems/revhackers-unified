@@ -31,7 +31,7 @@ const TableOfContents = ({ headings, variant }: TableOfContentsProps) => {
   if (variant === 'inline') {
     return (
       <details className="my-6 border-y border-zinc-200 py-3 xl:hidden">
-        <summary className="cursor-pointer font-mono text-xs uppercase text-zinc-500">Neste artigo</summary>
+        <summary className="cursor-pointer text-sm font-semibold text-zinc-950">Neste artigo</summary>
         <ul className="mt-3 space-y-2">
           {headings.map((h) => (
             <li key={h.id}>
@@ -47,7 +47,7 @@ const TableOfContents = ({ headings, variant }: TableOfContentsProps) => {
 
   return (
     <nav aria-label="Neste artigo" className="sticky top-32 hidden w-52 xl:block">
-      <p className="font-mono text-xs uppercase text-zinc-500">Neste artigo</p>
+      <p className="text-sm font-semibold text-zinc-950">Neste artigo</p>
       <ul className="mt-3 space-y-2">
         {headings.map((h) => (
           <li key={h.id}>

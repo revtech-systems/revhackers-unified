@@ -72,7 +72,7 @@ const BlogPostPage = () => {
       <header className="relative overflow-hidden bg-black pb-12 pt-28 sm:pb-16 sm:pt-36">
         <div aria-hidden className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_80%_at_20%_0%,rgba(0,204,106,0.16),transparent_70%)]" />
         <div className="relative mx-auto max-w-[72rem] px-5 sm:px-8">
-          <nav aria-label="Trilha" className="font-mono text-xs uppercase tracking-wider text-zinc-400">
+          <nav aria-label="Trilha" className="text-sm text-zinc-400">
             <Link to="/blog" className="hover:text-white">
               Blog
             </Link>

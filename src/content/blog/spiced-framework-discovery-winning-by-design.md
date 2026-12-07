@@ -7,11 +7,11 @@ date: "2026-03-11"
 updated: "2026-12-07"
 ---
 
-> **Em resumo**
->
-> - SPICED é o framework da Winning by Design para alinhar vendas, marketing, CS e RevOps em torno do que move a decisão do cliente.
-> - O nome vem de Situation, Pain, Impact, Critical Event e Decision.
-> - Ele troca a qualificação superficial por uma conversa sobre contexto, dor, consequência, prazo e processo de compra.
+**Em resumo**
+
+- SPICED é o framework da Winning by Design para alinhar vendas, marketing, CS e RevOps em torno do que move a decisão do cliente.
+- O nome vem de Situation, Pain, Impact, Critical Event e Decision.
+- Ele troca a qualificação superficial por uma conversa sobre contexto, dor, consequência, prazo e processo de compra.
 
 Este guia é para você se:
 
@@ -45,15 +45,21 @@ As definições seguem a página oficial do [SPICED](https://winningbydesign.com
 4. **Procure o Critical Event.** Sem prazo ou força externa, a decisão tende a ser adiada.
 5. **Mapeie a Decision.** Quem decide, com quais critérios e em que ordem.
 
-> **Dica:** não trate as cinco letras como um roteiro de perguntas em sequência. A Winning by Design oferece até um recorte só com as três primeiras (SPI) para a fase de discovery. Use as letras como um mapa do que você ainda não sabe.
+**Dica:** não trate as cinco letras como um roteiro de perguntas em sequência. A Winning by Design oferece até um recorte só com as três primeiras (SPI) para a fase de discovery. Use as letras como um mapa do que você ainda não sabe.
 
-> **Atenção:** se você não consegue preencher Impact, Critical Event e Decision, a oportunidade ainda não está qualificada, por mais simpática que a reunião tenha sido.
+**Atenção:** se você não consegue preencher Impact, Critical Event e Decision, a oportunidade ainda não está qualificada, por mais simpática que a reunião tenha sido.
 
 ## O que o SPICED muda para o time?
 
 A Winning by Design lista, entre os benefícios: linguagem compartilhada entre as áreas, contexto claro do cliente, mais disciplina na avaliação de oportunidades, execução consistente de discovery e handoffs, coaching mais fácil e melhor visibilidade da saúde do pipeline.
 
 Na prática, o gestor consegue perguntar a mesma coisa para todo vendedor ("qual é o Critical Event dessa oportunidade?") e comparar respostas.
+
+## O que ler e fazer a seguir?
+
+Para continuar: veja [como definir o seu ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar), [a diferença entre RevOps, Sales Ops e Marketing Ops](/blog/revops-vs-sales-ops-marketing-ops-diferenca) e [métodos de previsão de vendas](/blog/sales-forecasting-5-modelos-previsibilidade). Se preferir um material para aplicar, baixe o [Framework de Vendas por Timing](/materiais/timing-sales-playbook) ou veja todos os [materiais gratuitos](/materiais).
+
+Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
 ## Perguntas frequentes
 
