@@ -37,11 +37,11 @@ interface Edge {
 
 const EDGES: Edge[] = [
     { a: 'g', b: 'em' },
-    { a: 'em', b: 'ab', label: 'aguarda 2 dias' },
+    { a: 'em', b: 'ab', label: '2 dias' },
     { a: 'ab', b: 'wa', label: 'sim' },
     { a: 'ab', b: 'li', label: 'não' },
-    { a: 'wa', b: 're', label: 'aguarda 1 dia' },
-    { a: 'li', b: 're', label: 'aguarda 1 dia' },
+    { a: 'wa', b: 're', label: '1 dia' },
+    { a: 'li', b: 're', label: '1 dia' },
     { a: 're', b: 'ag', label: 'sim' },
     { a: 're', b: 'ta', label: 'não' },
 ];
