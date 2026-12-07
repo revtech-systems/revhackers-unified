@@ -22,6 +22,35 @@ const FRENTES = [
     { slug: 'founder-led-growth', t: 'Founder-led growth', d: 'A autoridade do fundador e o site da empresa como canais de aquisição B2B.', steps: ['Diagnóstico de perfil', 'Linha editorial', 'Produção e distribuição', 'Conversão'] },
 ];
 
+
+const G = '#00CC6A';
+const line = 'rgba(255,255,255,0.28)';
+/** Ilustração de topo de cada frente: SVG simples, estático. */
+const FrenteArt = ({ k }: { k: number }) => (
+    <svg viewBox="0 0 240 120" className="h-full w-full" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
+        {k === 0 && (<g fill="none" strokeWidth="1">
+            <rect x="34" y="24" width="104" height="26" rx="13" fill="rgba(255,255,255,0.05)" stroke={line} />
+            <rect x="102" y="62" width="104" height="26" rx="13" fill="rgba(0,204,106,0.3)" stroke={G} />
+            <circle cx="52" cy="37" r="3" fill="#fff" /><circle cx="64" cy="37" r="3" fill="#fff" opacity=".6" /><circle cx="76" cy="37" r="3" fill="#fff" opacity=".3" />
+            <path d="M120 75 H188" stroke="#fff" strokeOpacity=".7" /><path d="M120 75 H160" stroke="#fff" />
+            <circle cx="34" cy="98" r="5" fill={G} stroke="none" />
+        </g>)}
+        {k === 1 && (<g strokeWidth="1">
+            <rect x="40" y="76" width="160" height="22" rx="6" fill="rgba(255,255,255,0.04)" stroke={line} />
+            <rect x="60" y="48" width="120" height="22" rx="6" fill="rgba(255,255,255,0.06)" stroke={line} />
+            <rect x="80" y="20" width="80" height="22" rx="6" fill="rgba(0,204,106,0.35)" stroke={G} />
+        </g>)}
+        {k === 2 && (<g>
+            {[0, 1, 2, 3, 4].map((n) => (<rect key={n} x={44 + n * 36} y={96 - (n + 1) * 15} width="20" height={(n + 1) * 15} rx="4" fill={n === 4 ? G : 'rgba(255,255,255,0.14)'} />))}
+            <path d="M44 84 L80 72 L116 62 L152 44 L188 24" fill="none" stroke="rgba(255,255,255,0.35)" strokeWidth="1" strokeDasharray="3 4" />
+        </g>)}
+        {k === 3 && (<g fill="none" stroke={line} strokeWidth="1">
+            <circle cx="120" cy="60" r="16" fill="rgba(0,204,106,0.3)" stroke={G} />
+            {[[50, 28], [190, 28], [50, 94], [190, 94]].map(([x, y], i) => (<g key={i}><path d={`M120 60 L${x} ${y}`} /><circle cx={x} cy={y} r="7" fill="rgba(255,255,255,0.06)" /></g>))}
+        </g>)}
+    </svg>
+);
+
 const ServicosFn = () => (
     <div className="min-h-screen bg-white">
         <SEO
@@ -43,28 +72,25 @@ const ServicosFn = () => (
                         <Eyebrow>O que fazemos</Eyebrow>
                         <Heading level="section" as="h2" className="mt-4 text-inherit">Cada frente com passos claros.</Heading>
                     </Reveal>
-                    <div className="mt-12 space-y-5 md:mt-16 md:space-y-6">
+                    <div className="mt-12 grid gap-5 md:mt-16 md:grid-cols-2 md:gap-6">
                         {FRENTES.map((f, n) => (
-                            <Reveal key={f.slug}>
-                                <div className="relative overflow-hidden rounded-3xl border border-black/10 bg-white p-6 md:p-10">
-                                    <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(40% 60% at 100% 0%, rgba(0,204,106,0.07), transparent 70%)' }} />
-                                    <div className="relative grid gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-14">
-                                        <div>
-                                            <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#00CC6A] text-sm font-semibold text-black">{n + 1}</span>
-                                            <h3 className="mt-5 text-[26px] font-bold leading-tight tracking-tight text-black md:text-3xl">{f.t}</h3>
-                                            <p className="mt-3 text-lg leading-relaxed text-ink-600">{f.d}</p>
-                                            <Link to={`/servicos/${f.slug}`} className="mt-6 inline-flex items-center gap-2 text-base font-semibold text-black underline-offset-4 hover:underline">
-                                                Ver detalhes <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
-                                            </Link>
-                                        </div>
-                                        <ol className="relative grid gap-3 sm:grid-cols-2">
-                                            {f.steps.map((st, k) => (
-                                                <li key={st} className="flex items-center gap-4 rounded-xl border border-black/10 bg-[#f7f7f5] p-4 md:p-5">
-                                                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-black text-xs font-semibold text-[#00CC6A]">{k + 1}</span>
-                                                    <span className="text-base font-semibold leading-snug text-black">{st}</span>
-                                                </li>
+                            <Reveal key={f.slug} className="h-full">
+                                <div className="flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-black p-3 text-white">
+                                    <div className="relative h-[150px] overflow-hidden rounded-xl border border-white/10 md:h-[170px]" style={{ background: 'linear-gradient(180deg, rgba(0,204,106,0.28) 0%, rgba(0,204,106,0.06) 45%, #0b0b0b 100%)' }}>
+                                        <FrenteArt k={n} />
+                                    </div>
+                                    <div className="flex flex-1 flex-col px-4 pb-5 pt-5 md:px-5">
+                                        <p className="text-sm font-semibold text-[#00CC6A]">Frente {n + 1}</p>
+                                        <h3 className="mt-1 text-2xl font-bold leading-tight tracking-tight text-white">{f.t}</h3>
+                                        <p className="mt-2 text-base leading-relaxed text-ink-300">{f.d}</p>
+                                        <ul className="mt-4 flex flex-wrap gap-2">
+                                            {f.steps.map((st) => (
+                                                <li key={st} className="rounded-full border border-white/15 px-3 py-1 text-xs text-ink-200">{st}</li>
                                             ))}
-                                        </ol>
+                                        </ul>
+                                        <Link to={`/servicos/${f.slug}`} className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-white underline-offset-4 hover:underline">
+                                            Ver detalhes <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
+                                        </Link>
                                     </div>
                                 </div>
                             </Reveal>
