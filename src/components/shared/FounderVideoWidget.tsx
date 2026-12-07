@@ -67,7 +67,7 @@ const FounderVideoWidget = () => {
     if (saved?.email && displayName) {
       return [
         { sender: 'ai', text: `Olá, ${displayName}! Que bom te ver de volta à RevHackers.`, timestamp: 'Agora' },
-        { sender: 'ai', text: 'Como nosso time pode ajudar a acelerar a receita da sua empresa hoje?', timestamp: 'Agora' }
+        { sender: 'ai', text: 'Como posso ajudar a acelerar a receita da sua empresa hoje?', timestamp: 'Agora' }
       ];
     }
     if (saved?.email) {
@@ -97,7 +97,7 @@ const FounderVideoWidget = () => {
       const titleStr = pageTitle ? ` "${pageTitle}"` : '';
       return [
         { sender: 'ai', text: `Olá! Vi que você acessou o material${titleStr}.`, timestamp: 'Agora' },
-        { sender: 'ai', text: `Precisa de ajuda para baixar ou quer suporte do nosso time para implementar?`, timestamp: 'Agora' }
+        { sender: 'ai', text: `Precisa de ajuda para baixar ou quer ajuda para implementar?`, timestamp: 'Agora' }
       ];
     }
     if (pathname.includes('/materiais')) {
