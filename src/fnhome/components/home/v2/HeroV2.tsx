@@ -48,7 +48,7 @@ export const HeroV2: React.FC = () => {
                     </div>
                 </div>
 
-                <div className="mt-14 md:mt-20">
+                <div className="mt-12 md:mt-16">
                     <CadenceFlow />
                 </div>
             </Container>
