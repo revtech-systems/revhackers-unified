@@ -9,7 +9,7 @@ import { Button } from '../../ui/Button';
 import { Reveal } from '../../ui/Reveal';
 import { cn } from '../../../lib/cn';
 import type { Pillar } from './PillarsV2.data';
-import { StoryFlow } from './StoryFlow';
+import { StepsEditorial } from './StepsEditorial';
 
 /**
  * Molde único de pilar: texto de um lado, simulação de produto com cartão
@@ -47,7 +47,7 @@ export const PillarTemplate: React.FC<{ pillar: Pillar }> = ({ pillar }) => {
                     </Reveal>
 
                     <Reveal delay={120} className={cn('relative lg:col-span-7', imageLeft ? 'lg:order-1' : 'lg:order-2')}>
-                        <StoryFlow id={pillar.id} label={pillar.mockAlt} />
+                        <StepsEditorial id={pillar.id} label={pillar.mockAlt} />
                     </Reveal>
                 </div>
             </Container>
