@@ -23,8 +23,8 @@ export const HeroV2: React.FC = () => {
                         
                     </Heading>
                     <p className="mt-6 max-w-[700px] text-lg leading-relaxed text-ink-300 md:text-xl">
-                        Construímos a engenharia de GTM e ABM dentro do seu CRM para colocar
-                        seus executivos na mesa das maiores contas do seu setor.
+                        Implementamos a máquina de vendas: automações e outreach hiper personalizado
+                        com IA, dentro do seu CRM, para colocar seus executivos na mesa das maiores contas do seu setor.
                     </p>
                     <div className="mt-8 flex flex-col gap-3 sm:flex-row">
                         <Button variant="primary" onClick={() => navigate('/booking')}>

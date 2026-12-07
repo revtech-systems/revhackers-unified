@@ -77,6 +77,7 @@ const rawCases: Record<string, CaseStudy> = {
  * Remove métricas, lista de resultados, depoimentos e qualquer frase com percentual, múltiplo ou valor em R$.
  * Para voltar a exibir um número, ele precisa de fonte e liberação (campos period/source).
  */
+export const rawCasesData = rawCases;
 const NUM = /\d+([.,]\d+)?\s?(%|x\b|M\b|mil\b)|R\$|\bROI\b|\bROAS\b/i;
 const clean = (t?: string) => {
   if (!t) return t;

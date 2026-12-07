@@ -6,7 +6,7 @@ import { Container } from '../../ui/Container';
 import { Heading } from '../../ui/Heading';
 
 /** Hero preto de página interna: título, subtítulo e CTA. */
-export const PageHero: React.FC<{ title: React.ReactNode; sub?: string; cta?: string | null; compact?: boolean }> = ({ title, sub, cta = 'Agendar diagnóstico de 30 minutos', compact = false }) => (
+export const PageHero: React.FC<{ title: React.ReactNode; sub?: React.ReactNode; cta?: string | null; compact?: boolean }> = ({ title, sub, cta = 'Agendar diagnóstico de 30 minutos', compact = false }) => (
     <Section tone="dark" className={compact ? 'pt-32 pb-12 md:pt-40 md:pb-16 overflow-hidden' : 'pt-32 pb-16 md:pt-40 md:pb-20 overflow-hidden'} style={{ background: '#000' }}>
         <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 70% at 50% 0%, rgba(0,204,106,0.14), rgba(0,0,0,0) 70%)' }} />
         <Container className="relative">

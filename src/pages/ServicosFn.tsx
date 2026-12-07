@@ -1,3 +1,4 @@
+import { RhWordmark } from '@/fnhome/components/ui/RhWordmark';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import SEO from '@/components/shared/SEO';
@@ -60,7 +61,7 @@ const ServicosFn = () => (
         <main>
             <PageHero
                 title={<>Quatro frentes, uma operação de <span className="text-[#00CC6A]">ABM</span> rodando junto.</>}
-                sub="Estratégia, execução e rotina semanal conduzidas pela RevHackers, dentro do seu CRM e com a sua aprovação."
+                sub={<>Implementamos a máquina de vendas: automações e outreach hiper personalizado com IA, conduzidos pela <RhWordmark dark />, dentro do seu CRM e com a sua aprovação.</>}
             />
             <LogoStrip />
 

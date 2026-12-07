@@ -8,7 +8,7 @@ import { Eyebrow } from '../../ui/Eyebrow';
 import { Heading } from '../../ui/Heading';
 import { Reveal } from '../../ui/Reveal';
 import { FEATURE_GRID } from './FeatureGridV2.data';
-import { casesData } from '../../../../data/cases';
+import { casesData, rawCasesData } from '../../../../data/cases';
 
 const Placeholder: React.FC<{ label: string; need: string; className?: string }> = ({ label, need, className = '' }) => (
     <div className={`flex flex-col items-center justify-center rounded-lg border border-dashed border-ink-300 px-6 py-10 text-center ${className}`}>
@@ -121,37 +121,57 @@ export const CasesRow: React.FC = () => (
     </Section>
 );
 
-/** Selos e avaliações: espaço marcado até haver prova real. */
-const QUOTES = ['fmu-virtual', 'anhembi-morumbi', 'bldn'];
-/** Foto do autor do depoimento: a do Cruzeiro do Sul veio de um bucket externo; cópia local, mesma imagem. */
+/** Depoimentos dos clientes, texto literal como já publicado no site atual (revhackers.com.br). Os de Daniel Lestinge vêm do site usefunnels.io. */
+type Depo = { quote: string; author: string; role: string; image?: string };
+const ORDER = ['fmu-virtual', 'anhembi-morumbi', 'cruzeiro-sul', 'bldn', 'heineken', 'lindoya', 'emagrecentro', 'toefl', 'agence-mr', 'placlux', 'idee'];
 const PHOTOS: Record<string, string> = { 'cruzeiro-sul': '/uploads/oftw/author-cruzeiro-sul.jpg' };
+const LESTINGE: Depo = {
+    quote: 'Cancelei HubSpot (R$ 1.200/mês), Mailchimp (R$ 400/mês) e RD Station (R$ 800/mês). Economizo R$ 2.400/mês com resultado melhor.',
+    author: 'Daniel Lestinge',
+    role: 'CEO, BlueForecast',
+    image: '/uploads/daniel-lestinge.png',
+};
+const buildDepos = (): Depo[] => {
+    const raw = rawCasesData as unknown as Record<string, { quote?: string; author?: string; role?: string; authorImage?: string }>;
+    const list: Depo[] = [];
+    ORDER.forEach((k) => {
+        const c = raw[k];
+        if (c && c.quote && c.author) list.push({ quote: c.quote, author: c.author, role: c.role || '', image: PHOTOS[k] || c.authorImage });
+    });
+    list.push(LESTINGE);
+    return list;
+};
 
-/** Depoimentos já publicados no site atual (revhackers.com.br, seção de resultados e cases). */
-export const ReviewsPlaceholder: React.FC = () => (
-    <Section tone="light" className="pt-0">
-        <Container>
-            <Reveal>
-                <h2 className="mx-auto flex max-w-[760px] flex-wrap items-center justify-center gap-x-3 gap-y-2 text-center font-sans text-[32px] font-semibold leading-tight tracking-tight text-ink-900 md:text-[44px]">
-                    <span className="sr-only">O que dizem sobre a RevHackers.</span>
-                    <span aria-hidden="true">O que dizem sobre a</span>
-                    <img src="/brand/revhackers-wordmark-white.png" alt="" aria-hidden="true" className="h-[0.9em] w-auto brightness-0" />
-                </h2>
-            </Reveal>
-            <div className="mt-10 grid gap-6 md:grid-cols-3">
-                {QUOTES.map((k) => {
-                    const c = (casesData as Record<string, { quote?: string; author?: string; role?: string; authorImage?: string }>)[k];
-                    if (!c || !c.quote) return null;
-                    return (
-                        <figure key={k} className="flex flex-col justify-between rounded-3xl border border-ink-200 p-7">
-                            <blockquote className="text-base leading-relaxed text-ink-800">“{c.quote}”</blockquote>
+export const ReviewsPlaceholder: React.FC = () => {
+    const depos = React.useMemo(buildDepos, []);
+    const track = React.useRef<HTMLDivElement>(null);
+    const go = (d: number) => track.current?.scrollBy({ left: d * 380, behavior: 'smooth' });
+    return (
+        <Section tone="light" className="pt-0">
+            <Container>
+                <Reveal>
+                    <h2 className="mx-auto flex max-w-[760px] flex-wrap items-center justify-center gap-x-3 gap-y-2 text-center font-sans text-[32px] font-semibold leading-tight tracking-tight text-ink-900 md:text-[44px]">
+                        <span className="sr-only">O que dizem sobre a RevHackers.</span>
+                        <span aria-hidden="true">O que dizem sobre a</span>
+                        <img src="/brand/revhackers-wordmark-white.png" alt="" aria-hidden="true" className="h-[0.9em] w-auto brightness-0" />
+                    </h2>
+                </Reveal>
+                <div ref={track} className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                    {depos.map((d) => (
+                        <figure key={d.author} className="flex w-[300px] shrink-0 snap-start flex-col justify-between rounded-3xl border border-ink-200 p-7 md:w-[356px]">
+                            <blockquote className="text-base leading-relaxed text-ink-800">“{d.quote}”</blockquote>
                             <figcaption className="mt-6 flex items-center gap-4 border-t border-ink-200 pt-4 text-sm">
-                                {c.authorImage ? <img src={PHOTOS[k] || c.authorImage} alt={`Foto de ${c.author}`} loading="lazy" className="h-12 w-12 shrink-0 rounded-full object-cover object-top" /> : null}
-                                <span><span className="font-semibold text-ink-900">{c.author}</span><br /><span className="text-ink-500">{c.role}</span></span>
+                                {d.image ? <img src={d.image} alt={`Foto de ${d.author}`} loading="lazy" className="h-12 w-12 shrink-0 rounded-full object-cover object-top" /> : null}
+                                <span><span className="font-semibold text-ink-900">{d.author}</span><br /><span className="text-ink-500">{d.role}</span></span>
                             </figcaption>
                         </figure>
-                    );
-                })}
-            </div>
-        </Container>
-    </Section>
-);
+                    ))}
+                </div>
+                <div className="mt-6 flex justify-center gap-3">
+                    <button type="button" aria-label="Anterior" onClick={() => go(-1)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900"><ArrowRight className="h-4 w-4 rotate-180" strokeWidth={1.75} /></button>
+                    <button type="button" aria-label="Próximo" onClick={() => go(1)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900"><ArrowRight className="h-4 w-4" strokeWidth={1.75} /></button>
+                </div>
+            </Container>
+        </Section>
+    );
+};
