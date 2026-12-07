@@ -1,29 +1,32 @@
 import { useEffect, useState } from 'react';
 import PageLayout from '@/components/layout/PageLayout';
-import { CheckCircle, Clock, FileText, Zap } from 'lucide-react';
+import { Check, Plus } from 'lucide-react';
 import SEO from '@/components/shared/SEO';
-import ModernTechnicalBackground from '@/components/shared/ModernTechnicalBackground';
 import { GhlBookingEmbed } from '@/components/shared/GhlBookingEmbed';
 import { GHL_CALENDARS } from '@/config/ghl';
 
 
 const nextSteps = [
-  {
-    icon: Clock,
-    title: 'Confirmação em < 2h',
-    desc: 'Você recebe um email de confirmação com as instruções de preparação.',
-  },
-  {
-    icon: FileText,
-    title: 'Diagnóstico Prévio',
-    desc: 'Nossa equipe analisa sua operação antes da reunião para chegar com perguntas cirúrgicas.',
-  },
-  {
-    icon: Zap,
-    title: 'Plano de Ação no mesmo dia',
-    desc: 'Na reunião, você sai com o mapa dos principais vazamentos da sua operação e os próximos passos.',
-  },
+  { t: 'Você agenda', d: 'Escolhe o horário no calendário e recebe o e-mail de confirmação.' },
+  { t: 'Sessão de 30 minutos', d: 'Online, pelo Google Meet, conduzida pelo fundador.' },
+  { t: 'Você sai com o plano', d: 'O mapa das principais perdas da operação e o plano de 90 dias.' },
 ];
+
+const levaDaSessao = [
+  'As 3 maiores perdas entre lead, reunião e venda',
+  'O que consertar primeiro, em ordem de impacto',
+  'Plano de 90 dias com meta de receita',
+];
+
+const duvidas: [string, string][] = [
+  ['Tem custo?', 'Não. O diagnóstico de 30 minutos é gratuito e sem compromisso.'],
+  ['Preciso contratar a RevHackers depois?', 'Não. Sem pitch: você sai com um plano, contrate a gente ou não.'],
+  ['Quem conduz a sessão?', 'O Giulliano Alves, fundador da RevHackers, com agentes de IA na operação.'],
+  ['E se eu precisar cancelar?', 'O e-mail de confirmação traz o link para cancelar o agendamento.'],
+  ['Para quem é?', 'Para empresas B2B de ticket alto que já vendem, com fundador ou C-level na sessão.'],
+];
+
+const GRAD = 'radial-gradient(55% 50% at 80% 100%, rgba(0,204,106,0.16) 0%, transparent 70%), radial-gradient(40% 40% at 0% 0%, rgba(0,204,106,0.08) 0%, transparent 70%)';
 
 const BookingPage = () => {
   const [leadContext, setLeadContext] = useState<{ company?: string; name?: string; material?: string }>({});
@@ -53,125 +56,104 @@ const BookingPage = () => {
         description="Agende um diagnóstico de 30 minutos com o fundador da RevHackers para mapear vazamentos na sua operação B2B."
         canonical="https://revhackers.com.br/booking"
       />
-      {/* Hero Section (BLACK HERO STANDARD) */}
-      <section className="relative overflow-hidden pt-20 pb-6 md:pt-16 md:pb-8 bg-black border-b border-zinc-900">
-        <ModernTechnicalBackground />
-        <div className="relative z-10 max-w-4xl mx-auto px-6 text-center space-y-3">
+      <section className="relative overflow-hidden bg-black pb-12 pt-28 text-white md:pb-16 md:pt-32">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 70% at 50% 0%, rgba(0,204,106,0.14), rgba(0,0,0,0) 70%)' }} />
+        <div className="relative mx-auto max-w-[900px] px-5 text-center md:px-6">
           {leadContext.company ? (
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#00CC6A]/10 border border-[#00CC6A]/30 text-[#00CC6A] text-xs font-bold uppercase tracking-wider mb-2">
-              <span className="w-2 h-2 rounded-full bg-[#00CC6A] animate-pulse" />
-              Sessão VIP de Arquitetura de Receita
-            </div>
+            <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#00CC6A]/30 px-3.5 py-1.5 text-sm font-semibold text-[#00CC6A]">
+              <span className="h-2 w-2 rounded-full bg-[#00CC6A]" />
+              Diagnóstico preparado para você
+            </span>
           ) : null}
-          <h1 className="font-sans text-[1.75rem] sm:text-[2.25rem] md:text-[2.5rem] font-extrabold text-white leading-[1.1] tracking-tight text-center max-w-3xl mx-auto">
+          <h1 className="text-[34px] font-extrabold leading-[1.12] tracking-[-0.02em] md:text-[50px]">
             {leadContext.company ? (
               <>Diagnóstico RevHackers para a <span className="text-[#00CC6A]">{leadContext.company}</span></>
             ) : (
-              <>Em 30 minutos, você descobre onde sua operação comercial <span className="text-[#00CC6A]">perde vendas</span> e o que corrigir primeiro</>
+              <>Em 30 minutos, você descobre onde sua operação comercial <span className="text-[#00CC6A]">perde vendas</span> e o que corrigir primeiro.</>
             )}
           </h1>
-          <p className="text-zinc-400 text-base md:text-lg font-normal leading-relaxed max-w-2xl mx-auto text-center">
+          <p className="mx-auto mt-6 max-w-[680px] text-lg leading-relaxed text-ink-300 md:text-xl">
             {leadContext.name ? (
               <>{leadContext.name}, agende 30 minutos comigo para mostrarmos como aplicar este framework de receita na <strong>{leadContext.company}</strong> nos próximos 90 dias.</>
             ) : (
-              <>Diagnóstico do seu funil e CRM, com base em +R$ 50 mi em pipeline auditado. Sem pitch: você sai com um plano, contrate a gente ou não.</>
+              <>Diagnóstico do seu funil e CRM, gratuito e sem pitch. Você sai com um plano, contrate a gente ou não.</>
             )}
           </p>
         </div>
       </section>
 
-      {/* Main Section, Fundo 100% Branco Puro e Minimalista */}
-      <section className="pt-10 pb-16 sm:pt-12 sm:pb-20 bg-white text-zinc-900 border-b border-zinc-200/80">
-        <div className="w-full max-w-5xl mx-auto px-6">
-
-          {/* Layout 2 colunas: info ultra-clean + calendário */}
-          <div className="grid grid-cols-1 lg:grid-cols-5 gap-8 lg:gap-12 items-start">
-
-            {/* Coluna esquerda: apresentação do fundador + contexto */}
-            <div className="lg:col-span-2 order-2 lg:order-1 flex flex-col space-y-8 lg:sticky lg:top-6">
-
-              {/* Quem conduz a sessão */}
-              <div className="flex items-center gap-4">
-                <img
-                  src="https://files.leadconnectorhq.com/file/6af5e31ec007ee82acfc9318/giulliano-800.jpg"
-                  alt="Giulliano Alves"
-                  className="w-16 h-16 rounded-full object-cover border border-zinc-200"
-                />
+      <section className="bg-white py-14 md:py-20">
+        <div className="mx-auto max-w-[1216px] px-5 md:px-6">
+          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[5fr_7fr] lg:gap-12">
+            <div className="order-2 flex flex-col gap-4 lg:order-1 lg:sticky lg:top-24">
+              <div className="flex items-center gap-4 rounded-3xl border border-black/10 bg-white p-5">
+                <img src="/uploads/giulliano-founder-square.png" alt="Giulliano Alves" className="h-16 w-16 rounded-full border-2 border-[#00CC6A] object-cover object-top" />
                 <div>
-                  <p className="text-base font-extrabold text-zinc-950">Giulliano Alves</p>
-                  <p className="text-sm text-zinc-500">Founder RevHackers</p>
-                  <p className="text-xs text-zinc-400 mt-1">30 minutos · online (Google Meet)</p>
+                  <p className="text-[19px] font-semibold leading-snug text-black">Giulliano Alves</p>
+                  <p className="text-sm text-ink-600">Fundador da RevHackers</p>
+                  <p className="mt-1 text-sm text-ink-500">30 minutos, online (Google Meet)</p>
                 </div>
               </div>
 
-              {/* Para quem é */}
-              <div className="space-y-3">
-                <span className="text-sm font-extrabold uppercase tracking-wider text-zinc-950 block mb-2">
-                  PRÉ-REQUISITOS:
-                </span>
-                <ul className="space-y-3 text-sm">
-                  <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
-                    <span className="w-2 h-2 rounded-full bg-zinc-950 shrink-0" />
-                    B2B ticket alto, já vendendo
-                  </li>
-                  <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
-                    <span className="w-2 h-2 rounded-full bg-zinc-950 shrink-0" />
-                    Fundador ou C-level na sessão
-                  </li>
+              <div className="relative overflow-hidden rounded-3xl bg-black p-7 text-white">
+                <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: GRAD }} />
+                <p className="relative text-sm font-semibold text-[#00CC6A]">O que você leva da sessão</p>
+                <ul className="relative mt-4 space-y-3">
+                  {levaDaSessao.map((x) => (
+                    <li key={x} className="flex items-start gap-3 text-base leading-relaxed"><Check className="mt-1 h-4 w-4 shrink-0 text-[#00CC6A]" strokeWidth={2} />{x}</li>
+                  ))}
                 </ul>
               </div>
 
-
-              {/* Prova + o que você leva da sessão */}
-              <div className="space-y-5">
-                <div className="border border-zinc-200/80 rounded-lg p-3.5">
-                  <p className="text-lg font-extrabold text-zinc-950">-40%</p>
-                  <p className="text-xs text-zinc-500 mt-0.5">de CAC médio nas operações que arquitetamos</p>
-                </div>
-                <div className="space-y-3">
-                  <span className="text-sm font-extrabold uppercase tracking-wider text-zinc-950 block mb-2">
-                    O QUE VOCÊ LEVA DA SESSÃO:
-                  </span>
-                  <ul className="space-y-3 text-sm">
-                    <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
-                      <span className="w-2 h-2 rounded-full bg-[#00CC6A] shrink-0" />
-                      As 3 maiores perdas entre lead, reunião e venda
-                    </li>
-                    <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
-                      <span className="w-2 h-2 rounded-full bg-[#00CC6A] shrink-0" />
-                      O que consertar primeiro, em ordem de impacto
-                    </li>
-                    <li className="flex items-center gap-2.5 text-zinc-950 font-extrabold">
-                      <span className="w-2 h-2 rounded-full bg-[#00CC6A] shrink-0" />
-                      Plano de 90 dias com meta de receita
-                    </li>
-                  </ul>
-                </div>
+              <div className="rounded-3xl border border-black/10 bg-white p-6">
+                <p className="text-sm font-semibold text-[#00853F]">Para quem é</p>
+                <ul className="mt-3 flex flex-wrap gap-2">
+                  <li className="rounded-full border border-black/15 px-3 py-1 text-sm text-black">B2B de ticket alto, já vendendo</li>
+                  <li className="rounded-full border border-black/15 px-3 py-1 text-sm text-black">Fundador ou C-level na sessão</li>
+                </ul>
               </div>
             </div>
 
-            {/* Coluna direita: calendário */}
-            <div className="lg:col-span-3 order-1 lg:order-2 bg-white overflow-hidden min-h-[920px] border border-zinc-200/80 rounded-xl shadow-xs">
+            <div className="order-1 min-h-[920px] overflow-hidden rounded-3xl border border-black/10 bg-white lg:order-2">
               <GhlBookingEmbed calendarId={GHL_CALENDARS.diagnostico} title="Diagnóstico RevHackers" minHeight={920} />
             </div>
           </div>
+        </div>
+      </section>
 
-          {/* O que acontece depois */}
-          <div className="mt-16 sm:mt-20">
-            <h2 className="text-sm font-extrabold uppercase tracking-wider text-zinc-950 text-center mb-8">
-              O QUE ACONTECE DEPOIS DO AGENDAMENTO
-            </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              {nextSteps.map((step) => (
-                <div key={step.title} className="border border-zinc-200/80 rounded-xl p-6 space-y-3">
-                  <step.icon className="w-6 h-6 text-[#00CC6A]" strokeWidth={2} />
-                  <p className="text-base font-extrabold text-zinc-950">{step.title}</p>
-                  <p className="text-sm text-zinc-500 leading-relaxed">{step.desc}</p>
-                </div>
-              ))}
-            </div>
+      <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: GRAD }} />
+        <div className="relative mx-auto max-w-[1216px] px-5 md:px-6">
+          <div className="mx-auto max-w-[760px] text-center">
+            <span className="block text-sm font-semibold text-[#00CC6A]">Depois do agendamento</span>
+            <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] md:text-[48px]">O que acontece em seguida.</h2>
           </div>
+          <ol className="mt-12 grid gap-4 md:mt-16 md:grid-cols-3">
+            {nextSteps.map((st, i) => (
+              <li key={st.t} className="rounded-3xl border border-white/10 bg-[#111] p-7">
+                <span className="flex h-[29px] w-[29px] items-center justify-center rounded-full border border-[#00CC6A] text-xs font-semibold text-[#00CC6A]">{i + 1}</span>
+                <h3 className="mt-5 text-[19px] font-semibold leading-snug tracking-[-0.01em]">{st.t}</h3>
+                <p className="mt-2 text-base leading-relaxed text-ink-300">{st.d}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
 
+      <section className="bg-white py-16 md:py-24">
+        <div className="mx-auto max-w-[800px] px-5 md:px-6">
+          <div className="mx-auto max-w-[760px] text-center">
+            <span className="block text-sm font-semibold text-[#00853F]">Antes de agendar</span>
+            <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] text-black md:text-[48px]">Perguntas comuns.</h2>
+          </div>
+          <div className="mt-12 flex flex-col gap-3">
+            {duvidas.map(([q, r]) => (
+              <details key={q} className="group rounded-2xl border border-black/10 bg-white px-6 py-5 open:border-black">
+                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 text-[17px] font-semibold text-black">{q}<Plus className="h-5 w-5 shrink-0 text-[#00853F] transition-transform group-open:rotate-45" strokeWidth={1.75} /></summary>
+                <p className="mt-3 text-base leading-relaxed text-ink-600">{r}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </section>
     </PageLayout>
