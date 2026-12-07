@@ -26,7 +26,7 @@ export const FinalCtaV2 = () => {
                     <div className="grid items-center gap-12 lg:grid-cols-2">
                         <div>
                             <Eyebrow className="mb-4">Próximo passo</Eyebrow>
-                            <Heading level="section" className="mb-5 text-inherit">
+                            <Heading level="section" className="mb-5 text-inherit !text-left">
                                 Sua máquina de prospecção com IA, gerando reuniões com as contas certas.
                             </Heading>
                             <p className="mb-8 max-w-[520px] text-base leading-relaxed text-ink-300 md:text-lg">

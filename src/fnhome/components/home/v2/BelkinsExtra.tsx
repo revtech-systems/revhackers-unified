@@ -25,7 +25,7 @@ export const StackStrip: React.FC = () => (
                     <span className="text-lg font-semibold text-ink-900">Claude</span>
                 </span>
                 <img src="/brand/funnels-logo-black.png" alt="Funnels" className="h-7 w-auto" />
-                <img src="/brand/google-for-startups.svg" alt="Google for Startups" className="h-8 w-auto" />
+                <img src="/brand/google-for-startups.svg" alt="Google for Startups" className="h-7 w-auto" />
             </div>
         </Container>
     </section>
