@@ -7,8 +7,8 @@ import { GHL_CALENDARS } from '@/config/ghl';
 
 
 const nextSteps = [
-  { t: 'Você agenda', d: 'Escolhe o horário no calendário e recebe o e-mail de confirmação.' },
-  { t: 'Sessão de 30 minutos', d: 'Online, pelo Google Meet, conduzida pelo fundador.' },
+  { t: 'Você agenda', d: 'Escolhe o horário no calendário.' },
+  { t: 'Sessão de 30 minutos', d: 'Online, conduzida pelo fundador.' },
   { t: 'Você sai com o plano', d: 'O mapa das principais perdas da operação e o plano de 90 dias.' },
 ];
 
@@ -19,11 +19,10 @@ const levaDaSessao = [
 ];
 
 const duvidas: [string, string][] = [
-  ['Tem custo?', 'Não. O diagnóstico de 30 minutos é gratuito e sem compromisso.'],
-  ['Preciso contratar a RevHackers depois?', 'Não. Sem pitch: você sai com um plano, contrate a gente ou não.'],
   ['Quem conduz a sessão?', 'O Giulliano Alves, fundador da RevHackers, com agentes de IA na operação.'],
-  ['E se eu precisar cancelar?', 'O e-mail de confirmação traz o link para cancelar o agendamento.'],
   ['Para quem é?', 'Para empresas B2B de ticket alto que já vendem, com fundador ou C-level na sessão.'],
+  ['Funciona com o meu CRM?', 'Implementamos e integramos as principais plataformas do mercado, como HubSpot, Salesforce e Pipedrive.'],
+  ['Quanto dura o trabalho depois do diagnóstico?', 'O ciclo inicial é de 90 dias, dividido em três marcos: diagnóstico, fundação e escala.'],
 ];
 
 const GRAD = 'radial-gradient(55% 50% at 80% 100%, rgba(0,204,106,0.16) 0%, transparent 70%), radial-gradient(40% 40% at 0% 0%, rgba(0,204,106,0.08) 0%, transparent 70%)';
@@ -76,7 +75,7 @@ const BookingPage = () => {
             {leadContext.name ? (
               <>{leadContext.name}, agende 30 minutos comigo para mostrarmos como aplicar este framework de receita na <strong>{leadContext.company}</strong> nos próximos 90 dias.</>
             ) : (
-              <>Diagnóstico do seu funil e CRM, gratuito e sem pitch. Você sai com um plano, contrate a gente ou não.</>
+              <>Uma conversa de 30 minutos com o fundador para mapear onde o seu funil comercial perde vendas.</>
             )}
           </p>
         </div>
@@ -91,7 +90,7 @@ const BookingPage = () => {
                 <div>
                   <p className="text-[19px] font-semibold leading-snug text-black">Giulliano Alves</p>
                   <p className="text-sm text-ink-600">Fundador da RevHackers</p>
-                  <p className="mt-1 text-sm text-ink-500">30 minutos, online (Google Meet)</p>
+                  <p className="mt-1 text-sm text-ink-500">30 minutos, online</p>
                 </div>
               </div>
 

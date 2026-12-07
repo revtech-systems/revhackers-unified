@@ -2,10 +2,6 @@ import SEO from '@/components/shared/SEO';
 import { Header } from '@/fnhome/components/layout/Header';
 import { Footer } from '@/fnhome/components/layout/Footer';
 import { HeroV2 } from '@/fnhome/components/home/v2/HeroV2';
-import { ProofV2 } from '@/fnhome/components/home/v2/ProofV2';
-import { PillarsV2 } from '@/fnhome/components/home/v2/PillarsV2';
-import { FeatureGridV2 } from '@/fnhome/components/home/v2/FeatureGridV2';
-import { TeamsV2 } from '@/fnhome/components/home/v2/TeamsV2';
 import { WeekV2 } from '@/fnhome/components/home/v2/WeekV2';
 import { IntegrationsFlowV2 } from '@/fnhome/components/home/v2/IntegrationsFlowV2';
 import { BeforeAfterV2 } from '@/fnhome/components/home/v2/BeforeAfterV2';
@@ -20,7 +16,6 @@ import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
  * Mesma ordem de seções da home Funnels; sem números, selos ou depoimentos sem prova.
  */
 const IndexFn = () => {
-  const bk = typeof window !== 'undefined' && (new URLSearchParams(window.location.search).get('hero') || 'b') === 'b';
   return (
     <div className="min-h-screen bg-white">
       <SEO
@@ -38,29 +33,21 @@ const IndexFn = () => {
       <Header />
       <main>
         <HeroV2 />
-        {bk ? (<>
-          <LogoStrip />
-          <JourneyBlock />
-          <ChallengesGrid />
-          <DifferenceCards />
-          <WeekV2 />
-          <CasesCarousel />
-          <ReviewsPlaceholder />
-          <ContentRow />
-        </>) : (<>
-        <ProofV2 />
-        <PillarsV2 />
-        <FeatureGridV2 />
-        <TeamsV2 />
+        <LogoStrip />
+        <JourneyBlock />
+        <ChallengesGrid />
+        <DifferenceCards />
         <WeekV2 />
-        </>)}
+        <CasesCarousel />
+        <ReviewsPlaceholder />
+        <ContentRow />
         <IntegrationsFlowV2 />
         <BeforeAfterV2 />
         <FaqV2 />
         <FinalCtaV2 />
-      {bk && <StackStrip />}
+      <StackStrip />
       </main>
-      <Footer dark={bk} />
+      <Footer dark />
     </div>
   );
 };

@@ -159,7 +159,7 @@ const CasesDetalhe = () => {
                   Resultados Alcançados
                 </h2>
 
-                {caseData.metrics && caseData.metrics.length > 0 && (
+                {false && caseData.metrics && caseData.metrics.length > 0 && (
                   <div className="grid grid-cols-2 gap-4">
                     {caseData.metrics.map((m: any, idx: number) => (
                       <div key={idx} className="bg-white border border-zinc-200/80 p-6 rounded-2xl shadow-xs">
@@ -170,7 +170,7 @@ const CasesDetalhe = () => {
                   </div>
                 )}
 
-                {caseData.results && Array.isArray(caseData.results) && caseData.results.length > 0 && (
+                {false && caseData.results && Array.isArray(caseData.results) && caseData.results.length > 0 && (
                   <ul className="space-y-3 pt-2">
                     {caseData.results.map((result: string, idx: number) => (
                       <li key={idx} className="flex items-start gap-3 text-zinc-700 bg-white p-4 rounded-xl border border-zinc-200/80">

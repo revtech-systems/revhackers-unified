@@ -25,7 +25,7 @@ const servicosData = {
     ],
     howItWorks: [
       { step: "01", title: "Auditoria de Contas", description: "Identificamos onde você está queimando dinheiro hoje." },
-      { step: "02", title: "Setup de Rastreamento", description: "Configuramos o tracking server-side para dados 100% confiáveis." },
+      { step: "02", title: "Setup de Rastreamento", description: "Configuramos o tracking server-side para dados confiáveis." },
       { step: "03", title: "Lançamento de Campanhas", description: "Estruturamos campanhas segregadas por nível de consciência do lead." },
       { step: "04", title: "Otimização Diária", description: "Ajustes de lances, negativação e testes A/B constantes." }
     ],
@@ -64,13 +64,13 @@ const servicosData = {
   "automacao-inteligente": {
     number: "03",
     title: "Automação Inteligente + IA",
-    subtitle: "Implementamos Agentes de IA treinados como SDRs de elite. Eles qualificam e conduzem o lead por todo o funil até o momento de compra, eliminando curiosos e permitindo que seu time foque apenas em quem quer comprar.",
+    subtitle: "Implementamos agentes de IA que qualificam e conduzem o lead pelo funil até o momento de compra, para o seu time focar em quem quer comprar.",
     icon: Zap,
     heroCta: "/diagnostico",
     color: "from-white/5 to-white/10",
     accent: "text-revgreen",
     whatWeDo: [
-      { title: "Agentes SDR via IA", description: "Desenvolvemos 'funcionários digitais' treinados com metodologias de vendas (Spin Selling, BANT) para atender e qualificar 24/7." },
+      { title: "Agentes SDR via IA", description: "Desenvolvemos 'funcionários digitais' treinados com metodologias de vendas (Spin Selling, BANT) para atender e qualificar leads." },
       { title: "Filtro de Curiosos", description: "O agente identifica quem é apenas 'curioso' e quem é comprador. Seu time humano só fala com quem tem real intenção de compra." },
       { title: "Jornada Automatizada", description: "Conduzimos o lead do primeiro clique até o agendamento da reunião ou checkout, resolvendo dúvidas e quebrando objeções no caminho." },
       { title: "Eficiência Energética", description: "Pare de gastar energia com leads frios. Automatize o topo de funil e foque seus closers no fechamento." }
@@ -90,7 +90,7 @@ const servicosData = {
   "founder-led-growth": {
     number: "04",
     title: "Founder-Led Growth",
-    subtitle: "CPF compra de CPF. Transforme a marca pessoal do Fundador no maior canal de aquisição da empresa.",
+    subtitle: "Transforme a marca pessoal do fundador em um canal de aquisição da empresa.",
     icon: Users,
     heroCta: "/diagnostico",
     color: "from-white/5 to-white/10",
@@ -116,7 +116,7 @@ const servicosData = {
   "web-conversion": {
     number: "05",
     title: "Web & Conversion",
-    subtitle: "Transforme seu site em uma máquina de vendas. Design premium, velocidade extrema e arquitetura focada em conversão B2B.",
+    subtitle: "Transforme seu site em uma máquina de vendas. Design, velocidade e arquitetura focada em conversão B2B.",
     icon: LayoutTemplate,
     heroCta: "/diagnostico",
     color: "from-white/5 to-white/10",
@@ -141,23 +141,23 @@ const servicosData = {
   },
   "ai-operations": {
     number: "06",
-    title: "AI Operations",
-    subtitle: "Escale sua operação sem escalar o headcount. Agentes de IA que assumem tarefas cognitivas complexas.",
+    title: "Operações com IA",
+    subtitle: "Agentes de IA que assumem tarefas cognitivas complexas.",
     icon: Cpu,
     heroCta: "/diagnostico",
     color: "from-white/5 to-white/10",
     accent: "text-revgreen",
     whatWeDo: [
-      { title: "Support Agents", description: "Atendimento N1 que resolve 80% dos chamados sem humano." },
-      { title: "Pre-Sales AI", description: "Qualificação de leads inbound e agendamento automático de reuniões." },
-      { title: "Content AI", description: "Geração de briefings, posts e artigos baseados na voz da sua marca." },
-      { title: "Internal Ops", description: "Automação de onboarding, contratos e relatórios financeiros." }
+      { title: "Agentes de suporte", description: "Atendimento de primeiro nível feito por agentes de IA, com supervisão humana." },
+      { title: "IA de pré-vendas", description: "Qualificação de leads inbound e agendamento automático de reuniões." },
+      { title: "IA de conteúdo", description: "Geração de briefings, posts e artigos baseados na voz da sua marca." },
+      { title: "Operações internas", description: "Automação de onboarding, contratos e relatórios financeiros." }
     ],
     howItWorks: [
       { step: "01", title: "Mapeamento", description: "Onde seu time gasta mais tempo com tarefas repetitivas?" },
-      { step: "02", title: "Custom Training", description: "Treinamos o modelo com seus dados proprietários (RAG)." },
+      { step: "02", title: "Treinamento sob medida", description: "Treinamos o modelo com seus dados proprietários (RAG)." },
       { step: "03", title: "Integração", description: "Conectamos o agente ao seu Slack, CRM e Email." },
-      { step: "04", title: "Supervisão", description: "Human-in-the-loop para garantir qualidade e evolução contínua." }
+      { step: "04", title: "Supervisão", description: "Supervisão humana para garantir qualidade e evolução contínua." }
     ],
     results: [
       { value: "-70%", label: "CAC Operacional" },

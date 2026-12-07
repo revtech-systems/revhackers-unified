@@ -12,10 +12,10 @@ const G = '#00CC6A';
 
 /** Etapas reais da RH. Números do funil: nenhum até haver dado real (campo "a preencher"). */
 const STAGES = [
-    { k: 'Contas-alvo e cadência', f: 'Contas', n: 'Pipeline limpo e acionável em 14 dias', d: 'Definimos com você a lista de contas e escrevemos a abordagem em e-mail, LinkedIn e WhatsApp. Cada mensagem é preparada por agentes de IA e aprovada por você.' },
-    { k: 'Ativação e resposta', f: 'Respostas', n: '3x mais respostas qualificadas em 30 dias', d: 'A IA assume o atendimento inicial por WhatsApp e e-mail, tira dúvidas e identifica quem tem intenção real de compra.' },
+    { k: 'Contas-alvo e cadência', f: 'Contas', d: 'Definimos com você a lista de contas e escrevemos a abordagem em e-mail, LinkedIn e WhatsApp. Cada mensagem é preparada por agentes de IA e aprovada por você.' },
+    { k: 'Ativação e resposta', f: 'Respostas', d: 'A IA assume o atendimento inicial por WhatsApp e e-mail, tira dúvidas e identifica quem tem intenção real de compra.' },
     { k: 'Reunião', f: 'Reuniões com decisores', d: 'Leads quentes são agendados direto na agenda do seu time. Curiosos continuam sendo nutridos automaticamente.' },
-    { k: 'Fechamento', f: 'Negócios', n: 'R$ 50 mi+ em pipeline gerado, CAC médio 40% menor', d: 'Sua parte: participar das reuniões, negociar e fechar. A RevHackers segue ajustando a operação toda semana.', you: true },
+    { k: 'Fechamento', f: 'Negócios', d: 'Sua parte: participar das reuniões, negociar e fechar. A RevHackers segue ajustando a operação toda semana.', you: true },
 ];
 
 

@@ -5,7 +5,6 @@ import { GhlBookingEmbed } from '@/components/shared/GhlBookingEmbed';
 import { GHL_CALENDARS } from '@/config/ghl';
 import HeroSection from '@/components/quem-somos/HeroSection';
 import HistorySection from '@/components/quem-somos/HistorySection';
-import TimelineSection from '@/components/quem-somos/TimelineSection';
 import ValuesSection from '@/components/quem-somos/ValuesSection';
 import FounderShowcase from '@/components/quem-somos/FounderShowcase';
 import SEO from '@/components/shared/SEO';
@@ -36,9 +35,6 @@ const QuemSomos = () => {
 
         {/* Nossa História */}
         <HistorySection />
-
-        {/* Timeline Section */}
-        <TimelineSection />
 
         {/* Nossos Valores */}
         <ValuesSection />
