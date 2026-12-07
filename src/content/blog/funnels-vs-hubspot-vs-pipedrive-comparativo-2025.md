@@ -102,3 +102,5 @@ Não existe CRM universalmente melhor. Existe o CRM certo para o seu contexto:
 3. Se você quer o pipeline visual mais intuitivo e não precisa de marketing: **Pipedrive**
 
 Avalie com base no custo real (incluindo ferramentas adicionais), não apenas no preço da licença.
+
+Leitura relacionada: [Funnels vs HubSpot](https://usefunnels.io/compare/hubspot/) e [Funnels vs Pipedrive](https://usefunnels.io/blog/funnels-vs-pipedrive-comparativo-2026/).

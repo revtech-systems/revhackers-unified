@@ -53,7 +53,7 @@ A tabela segue a comparação da [HubSpot](https://blog.hubspot.com/sales/foreca
 
 ## Como melhorar a previsão no dia a dia?
 
-- **Padronize os estágios do funil** com critério objetivo de entrada e saída.
+- **Padronize os estágios do [pipeline de vendas](https://usefunnels.io/blog/o-que-e-pipeline-de-vendas-guia-completo/)** com critério objetivo de entrada e saída.
 - **Registre a data real de fechamento**, não a esperada.
 - **Compare previsto e realizado** todo mês e anote por que errou.
 - **Misture julgamento e dados.** A visão do vendedor sobre cada negócio ajuda a corrigir o modelo.

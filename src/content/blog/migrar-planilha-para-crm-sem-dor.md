@@ -147,3 +147,5 @@ O custo real da planilha é invisível até que se calcule o tempo perdido e a r
 A migração de planilha para CRM não precisa ser traumática. Com dados limpos, pipeline definido e um CRM simples, é possível migrar em 2 dias e ter o time usando em 1 semana.
 
 O momento certo para migrar é quando a planilha começa a limitar o crescimento. Se 2 ou mais sinais da lista acima existem na sua operação, o momento é agora.
+
+Leitura relacionada: [como migrar da planilha para o CRM, passo a passo](https://usefunnels.io/blog/como-migrar-planilha-para-crm-guia-passo-a-passo/).

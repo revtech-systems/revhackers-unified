@@ -56,7 +56,7 @@ A HubSpot propõe cinco passos:
 
 1. Definir a atuação de cada área.
 2. Combinar o uso das métricas.
-3. Ter ferramentas integradas (CRM, BI e automação).
+3. Ter ferramentas integradas ([CRM](https://usefunnels.io/blog/o-que-e-crm-guia-definitivo-para-iniciantes/), BI e automação).
 4. Estabelecer objetivos em comum.
 5. Alinhar a abordagem ao cliente do início ao fim.
 

@@ -44,3 +44,5 @@ O [Funnels](https://usefunnels.io) tem importador nativo com mapeamento de campo
 ---
 
 *Expansão do cluster CRM & Tech Stack.*
+
+Leitura relacionada: [como migrar planilhas para um CRM, passo a passo](https://usefunnels.io/blog/como-migrar-planilha-para-crm-guia-passo-a-passo/).

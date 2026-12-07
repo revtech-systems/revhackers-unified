@@ -131,3 +131,5 @@ Forecast = Commit + (% de Best Case baseado em histórico)
 O pipeline é o coração do CRM. Um pipeline bem configurado, com 5 a 6 estágios, critérios claros, automações e métricas, transforma sua operação de vendas de um processo manual e imprevisível em uma máquina de previsibilidade.
 
 Comece com um pipeline simples, meça tudo, limpe semanalmente e ajuste com base nos dados.
+
+Leitura relacionada: [o que é pipeline de vendas, guia completo](https://usefunnels.io/blog/o-que-e-pipeline-de-vendas-guia-completo/).
