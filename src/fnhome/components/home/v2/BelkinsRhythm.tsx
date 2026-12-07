@@ -145,7 +145,21 @@ const buildDepos = (): Depo[] => {
 export const ReviewsPlaceholder: React.FC = () => {
     const depos = React.useMemo(buildDepos, []);
     const track = React.useRef<HTMLDivElement>(null);
-    const go = (d: number) => track.current?.scrollBy({ left: d * 380, behavior: 'smooth' });
+    const [active, setActive] = React.useState(0);
+    const [open, setOpen] = React.useState<Depo | null>(null);
+    const step = () => {
+        const t = track.current;
+        const first = t?.children[0] as HTMLElement | undefined;
+        return first ? first.offsetWidth + 24 : 380;
+    };
+    const go = (d: number) => track.current?.scrollBy({ left: d * step(), behavior: 'smooth' });
+    const onScroll = () => {
+        const t = track.current;
+        if (!t) return;
+        const atEnd = t.scrollLeft + t.clientWidth >= t.scrollWidth - 4;
+        setActive(atEnd ? depos.length - 1 : Math.min(depos.length - 1, Math.round(t.scrollLeft / step())));
+    };
+    const goTo = (i: number) => track.current?.scrollTo({ left: i * step(), behavior: 'smooth' });
     return (
         <Section tone="light" className="pt-0">
             <Container>
@@ -156,22 +170,42 @@ export const ReviewsPlaceholder: React.FC = () => {
                         <img src="/brand/revhackers-wordmark-white.png" alt="" aria-hidden="true" className="h-[0.9em] w-auto brightness-0" />
                     </h2>
                 </Reveal>
-                <div ref={track} className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+                <div ref={track} onScroll={onScroll} className="mt-10 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                     {depos.map((d) => (
-                        <figure key={d.author} className="flex w-[300px] shrink-0 snap-start flex-col justify-between rounded-3xl border border-ink-200 p-7 md:w-[356px]">
-                            <blockquote className="text-base leading-relaxed text-ink-800">“{d.quote}”</blockquote>
-                            <figcaption className="mt-6 flex items-center gap-4 border-t border-ink-200 pt-4 text-sm">
-                                {d.image ? <img src={d.image} alt={`Foto de ${d.author}`} loading="lazy" className="h-12 w-12 shrink-0 rounded-full object-cover object-top" /> : null}
-                                <span><span className="font-semibold text-ink-900">{d.author}</span><br /><span className="text-ink-500">{d.role}</span></span>
+                        <figure key={d.author} className="flex h-[380px] w-[84vw] max-w-[356px] shrink-0 snap-start flex-col rounded-3xl border border-ink-200 p-7 md:w-[356px]">
+                            <blockquote className="line-clamp-[8] text-base leading-relaxed text-ink-800">“{d.quote}”</blockquote>
+                            {d.quote.length > 230 ? (
+                                <button type="button" onClick={() => setOpen(d)} className="mt-3 self-start text-sm font-semibold text-[#00853F]">Ler mais</button>
+                            ) : null}
+                            <figcaption className="mt-auto flex items-center gap-4 border-t border-ink-200 pt-4 text-sm">
+                                {d.image ? <img src={d.image} alt={`Foto de ${d.author}`} loading="lazy" className="h-12 w-12 shrink-0 rounded-full object-cover object-top" /> : <span className="h-12 w-12 shrink-0 rounded-full bg-ink-100" />}
+                                <span className="min-w-0"><span className="block font-semibold text-ink-900">{d.author}</span><span className="block text-ink-500">{d.role}</span></span>
                             </figcaption>
                         </figure>
                     ))}
                 </div>
-                <div className="mt-6 flex justify-center gap-3">
+                <div className="mt-6 flex items-center justify-center gap-4">
                     <button type="button" aria-label="Anterior" onClick={() => go(-1)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900"><ArrowRight className="h-4 w-4 rotate-180" strokeWidth={1.75} /></button>
+                    <div className="flex items-center gap-2">
+                        {depos.map((d, i) => (
+                            <button key={d.author} type="button" aria-label={`Depoimento ${i + 1}`} onClick={() => goTo(i)} className={`h-2 rounded-full transition-all ${i === active ? 'w-6 bg-[#00CC6A]' : 'w-2 bg-ink-200'}`} />
+                        ))}
+                    </div>
                     <button type="button" aria-label="Próximo" onClick={() => go(1)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900"><ArrowRight className="h-4 w-4" strokeWidth={1.75} /></button>
                 </div>
             </Container>
+            {open ? (
+                <div className="fixed inset-0 z-[80] flex items-center justify-center bg-black/60 p-5" role="dialog" aria-modal="true" onClick={() => setOpen(null)}>
+                    <div className="max-h-[85vh] w-full max-w-[560px] overflow-y-auto rounded-3xl bg-white p-8" onClick={(e) => e.stopPropagation()}>
+                        <blockquote className="text-lg leading-relaxed text-ink-800">“{open.quote}”</blockquote>
+                        <div className="mt-6 flex items-center gap-4 border-t border-ink-200 pt-4 text-sm">
+                            {open.image ? <img src={open.image} alt="" className="h-12 w-12 rounded-full object-cover object-top" /> : null}
+                            <span><span className="block font-semibold text-ink-900">{open.author}</span><span className="block text-ink-500">{open.role}</span></span>
+                        </div>
+                        <button type="button" onClick={() => setOpen(null)} className="mt-6 h-11 rounded-lg border border-ink-200 px-5 text-sm font-semibold text-ink-900">Fechar</button>
+                    </div>
+                </div>
+            ) : null}
         </Section>
     );
 };
