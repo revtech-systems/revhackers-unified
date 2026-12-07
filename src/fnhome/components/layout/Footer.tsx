@@ -10,7 +10,7 @@ export const Footer = ({ dark = false }: { dark?: boolean }) => {
         <footer className={dark ? 'dark-footer bg-black text-white pt-24 pb-10' : 'bg-surface-1 text-ink-900 pt-24 pb-10 border-t border-ink-100'}>
             {dark && <style dangerouslySetInnerHTML={{ __html: '.dark-footer .text-ink-900{color:#fff}.dark-footer .text-ink-500{color:#a3a3a3}.dark-footer .text-ink-300{color:#737373}.dark-footer .border-ink-100{border-color:#262626}.dark-footer h4{text-transform:none!important;letter-spacing:0!important;font-size:14px!important;font-family:inherit!important}.dark-footer img.brightness-0{filter:none!important}' }} />}
             <Container>
-                <div className="grid grid-cols-1 md:grid-cols-12 gap-16 mb-24">
+                <div className="grid grid-cols-1 md:grid-cols-12 gap-x-10 gap-y-14 mb-24">
 
                     {/* Brand Column (Left) */}
                     <div className="md:col-span-3 space-y-8">
@@ -63,19 +63,10 @@ export const Footer = ({ dark = false }: { dark?: boolean }) => {
                         </ul>
                     </div>
 
-                    {/* Legal Column */}
-                    <div className="md:col-span-2">
-                        <h4 className="font-bold text-[10px] mb-6 text-ink-900 uppercase tracking-widest font-space">Legal</h4>
-                        <ul className="space-y-4 text-sm text-ink-500 font-inter font-medium">
-                            <li><Link to="/privacidade" className="hover:text-ink-900 transition-colors">Privacidade</Link></li>
-                            <li><Link to="/termos-de-uso" className="hover:text-ink-900 transition-colors">Termos</Link></li>
-                        </ul>
-                    </div>
-
                     {/* Newsletter Column (embed GHL existente, inalterado) */}
-                    <div className="md:col-span-3">
+                    <div className="md:col-span-5">
                         <h4 className="font-bold text-[10px] mb-6 text-ink-900 uppercase tracking-widest font-space">Newsletter</h4>
-                        <div className={dark ? 'rounded-lg bg-white p-4 text-ink-900' : ''}><NewsletterForm variant="footer" /></div>
+                        <div className={dark ? 'rounded-3xl bg-white p-6 md:p-8 text-ink-900' : ''}><NewsletterForm variant="footer" /></div>
                     </div>
 
                 </div>
@@ -83,7 +74,9 @@ export const Footer = ({ dark = false }: { dark?: boolean }) => {
                 {/* Bottom Bar */}
                 <div className="pt-8 border-t border-ink-100 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase tracking-widest text-ink-300 font-space">
                     <p>&copy; {new Date().getFullYear()} REVHACKERS. Brasil.</p>
-                    <div className="flex gap-4">
+                    <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                        <Link to="/privacidade" className="hover:text-ink-900 transition-colors">Privacidade</Link>
+                        <Link to="/termos-de-uso" className="hover:text-ink-900 transition-colors">Termos</Link>
                         <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 bg-[#00CC6A] rounded-full"></span> Operação online</span>
                     </div>
                 </div>
