@@ -2,78 +2,97 @@ import React, { useEffect, useRef, useState } from 'react';
 import { motion, useInView, useReducedMotion } from 'framer-motion';
 import { EASE_PREMIUM } from '../../../../lib/motion';
 
-type Id = 'g' | 'em' | 'ab' | 'wa' | 'li' | 're' | 'ag' | 'ta';
+type Id = 'g' | 'em' | 'ab' | 'wa' | 're' | 'ag' | 'li' | 'ta';
+type Mark = 'mail' | 'wa' | 'in' | null;
 
 interface N {
     tag: string;
     title: string;
-    /** Posição no canvas 1000x340: x, y do canto superior esquerdo. */
+    mark: Mark;
+    /** Posição no canvas 1000x300 (canto superior esquerdo). */
     x: number;
     y: number;
 }
 
-const W = 140;
-const H = 66;
+const W = 125;
+const H = 88;
+const A = 28;
+const B = 184;
 
 /** Exemplo fictício e ilustrativo de cadência. Sem métricas e sem clientes reais. */
 const NODES: Record<Id, N> = {
-    g: { tag: 'Gatilho', title: 'Conta-alvo entra no CRM', x: 0, y: 137 },
-    em: { tag: 'E-mail', title: 'Mensagem por cargo e setor', x: 172, y: 137 },
-    ab: { tag: 'Condição', title: 'Abriu o e-mail?', x: 344, y: 137 },
-    wa: { tag: 'WhatsApp', title: 'Mensagem curta', x: 516, y: 32 },
-    li: { tag: 'LinkedIn', title: 'Conexão, outro ângulo', x: 516, y: 242 },
-    re: { tag: 'Condição', title: 'Respondeu?', x: 688, y: 137 },
-    ag: { tag: 'Agenda', title: 'Convite e cadência pausa', x: 860, y: 32 },
-    ta: { tag: 'Tarefa', title: 'Ligação para o dono', x: 860, y: 242 },
+    g: { tag: 'Gatilho', title: 'Conta-alvo entra no CRM', mark: null, x: 0, y: A },
+    em: { tag: 'E-mail', title: 'Mensagem por cargo', mark: 'mail', x: 175, y: A },
+    ab: { tag: 'Condição', title: 'Abriu o e-mail?', mark: null, x: 350, y: A },
+    wa: { tag: 'WhatsApp', title: 'Mensagem curta', mark: 'wa', x: 525, y: A },
+    re: { tag: 'Condição', title: 'Respondeu?', mark: null, x: 700, y: A },
+    ag: { tag: 'Agenda', title: 'Convite na agenda', mark: null, x: 875, y: A },
+    li: { tag: 'LinkedIn', title: 'Outro ângulo', mark: 'in', x: 525, y: B },
+    ta: { tag: 'Tarefa', title: 'Ligar para o dono', mark: null, x: 700, y: B },
 };
 
 interface Edge {
     a: Id;
     b: Id;
-    label?: string;
-    lx?: number;
-    ly?: number;
+    d: string;
+    /** Chip de espera sobre a linha. */
+    wait?: string;
+    /** Rótulo sim ou não ao lado da linha. */
+    label?: { text: string; x: number; y: number };
 }
 
+const mid = (id: Id) => NODES[id].y + H / 2;
+const right = (id: Id) => NODES[id].x + W;
+const straight = (a: Id, b: Id) => `M${right(a)},${mid(a)} H${NODES[b].x}`;
+
 const EDGES: Edge[] = [
-    { a: 'g', b: 'em' },
-    { a: 'em', b: 'ab', label: '2 dias' },
-    { a: 'ab', b: 'wa', label: 'sim' },
-    { a: 'ab', b: 'li', label: 'não' },
-    { a: 'wa', b: 're', label: '1 dia' },
-    { a: 'li', b: 're', label: '1 dia' },
-    { a: 're', b: 'ag', label: 'sim' },
-    { a: 're', b: 'ta', label: 'não' },
+    { a: 'g', b: 'em', d: straight('g', 'em') },
+    { a: 'em', b: 'ab', d: straight('em', 'ab'), wait: '2 dias' },
+    { a: 'ab', b: 'wa', d: straight('ab', 'wa'), label: { text: 'sim', x: 489, y: mid('ab') - 14 } },
+    { a: 'wa', b: 're', d: straight('wa', 're'), wait: '1 dia' },
+    { a: 're', b: 'ag', d: straight('re', 'ag'), label: { text: 'sim', x: 839, y: mid('re') - 14 } },
+    {
+        a: 'ab',
+        b: 'li',
+        d: `M${NODES.ab.x + W / 2},${NODES.ab.y + H} V${mid('li') - 12} Q${NODES.ab.x + W / 2},${mid('li')} ${NODES.ab.x + W / 2 + 12},${mid('li')} H${NODES.li.x}`,
+        label: { text: 'não', x: NODES.ab.x + W / 2 + 14, y: 160 },
+    },
+    { a: 'li', b: 'ta', d: straight('li', 'ta'), wait: '1 dia' },
 ];
 
 const PATHS: Id[][] = [
     ['g', 'em', 'ab', 'wa', 're', 'ag'],
-    ['g', 'em', 'ab', 'li', 're', 'ta'],
+    ['g', 'em', 'ab', 'li', 'ta'],
 ];
-
-const out = (id: Id) => ({ x: NODES[id].x + W, y: NODES[id].y + H / 2 });
-const inn = (id: Id) => ({ x: NODES[id].x, y: NODES[id].y + H / 2 });
-
-const pathD = (e: Edge) => {
-    const s = out(e.a);
-    const t = inn(e.b);
-    const mx = (s.x + t.x) / 2;
-    return `M${s.x},${s.y} C${mx},${s.y} ${mx},${t.y} ${t.x},${t.y}`;
-};
 
 const STEP_MS = 1500;
 const HOLD_MS = 2800;
+const LIT = '#00CC6A';
 
-const Chip: React.FC<{ text: string; lit: boolean; className?: string; style?: React.CSSProperties }> = ({ text, lit, className = '', style }) => (
-    <span
-        style={style}
-        className={`whitespace-nowrap rounded-full border bg-[#111111] px-2.5 py-0.5 text-[11px] transition-colors duration-300 ${
-            lit ? 'border-[#00CC6A] text-[#00CC6A]' : 'border-ink-800 text-ink-500'
-        } ${className}`}
-    >
-        {text}
-    </span>
-);
+const MarkIcon: React.FC<{ mark: Mark; color: string }> = ({ mark, color }) => {
+    if (mark === 'mail')
+        return (
+            <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" fill="none" stroke={color} strokeWidth={1.4} aria-hidden="true">
+                <rect x="1.5" y="3.5" width="13" height="9" rx="1.5" />
+                <path d="M2 4.5l6 4.5 6-4.5" />
+            </svg>
+        );
+    if (mark === 'wa')
+        return (
+            <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" fill="none" stroke={color} strokeWidth={1.4} aria-hidden="true">
+                <path d="M8 1.8a6.2 6.2 0 0 0-5.3 9.4L1.8 14.2l3.1-.8A6.2 6.2 0 1 0 8 1.8z" />
+                <path d="M5.8 5.6c.2 2.2 2.4 4.3 4.6 4.5l.9-1-1.5-.9-.7.6c-.8-.3-1.6-1.1-1.9-1.9l.6-.7-.9-1.5z" />
+            </svg>
+        );
+    if (mark === 'in')
+        return (
+            <svg viewBox="0 0 16 16" className="h-3.5 w-3.5" fill="none" stroke={color} strokeWidth={1.4} aria-hidden="true">
+                <rect x="1.5" y="1.5" width="13" height="13" rx="2" />
+                <path d="M5 7v4.5M5 4.8v.1M8 11.5V7m0 2c0-1.2.8-2 1.9-2s1.600.7 1.600 2v2.5" />
+            </svg>
+        );
+    return null;
+};
 
 export const CadenceFlow: React.FC = () => {
     const reduce = useReducedMotion();
@@ -101,50 +120,64 @@ export const CadenceFlow: React.FC = () => {
     const idxOf = (id: Id) => path.indexOf(id);
     const reached = (id: Id) => idxOf(id) !== -1 && idxOf(id) <= i;
     const active = (id: Id) => idxOf(id) === i;
-    const edgeLit = (e: Edge) => idxOf(e.a) !== -1 && idxOf(e.b) !== -1 && idxOf(e.b) === idxOf(e.a) + 1 && idxOf(e.b) <= i;
+    const edgeLit = (e: Edge) => idxOf(e.a) !== -1 && idxOf(e.b) === idxOf(e.a) + 1 && idxOf(e.b) <= i;
+    const edgeOf = (a: Id, b: Id) => EDGES.find((e) => e.a === a && e.b === b) as Edge;
     const dur = reduce ? 0 : 0.4;
 
-    const card = (id: Id, extra = '') => {
+    const card = (id: Id, extra = '', compact = false) => {
         const n = NODES[id];
         const a = active(id);
+        const color = a ? LIT : '#A3A3A3';
         return (
             <motion.div
                 initial={false}
-                animate={{ opacity: reached(id) ? 1 : 0.32 }}
+                animate={{ opacity: reached(id) ? 1 : 0.7 }}
                 transition={{ duration: dur, ease: EASE_PREMIUM }}
-                className={`rounded-[6px] border px-3 py-2 transition-colors duration-300 ${a ? 'border-[#00CC6A] bg-[#151515]' : 'border-ink-800 bg-[#111111]'} ${extra}`}
+                className={`rounded-[6px] border transition-colors duration-300 ${
+                    compact ? 'px-3 py-2' : 'px-3 py-2.5 xl:px-4 xl:py-3'
+                } ${a ? 'border-[#00CC6A] bg-[#151515]' : reached(id) ? 'border-[#4A4A4A] bg-[#111111]' : 'border-[#333333] bg-[#111111]'} ${extra}`}
             >
-                <p className={`text-xs font-medium ${a ? 'text-[#00CC6A]' : 'text-ink-500'}`}>{n.tag}</p>
-                <p className="mt-0.5 text-[13px] font-semibold leading-snug text-white">{n.title}</p>
+                <p className="flex items-center gap-1.5 text-xs font-medium xl:text-[13px]" style={{ color }}>
+                    <MarkIcon mark={n.mark} color={color} />
+                    {n.tag}
+                </p>
+                <p className={`mt-1 font-semibold leading-snug ${reached(id) ? 'text-white' : 'text-ink-300'} ${compact ? 'text-[14px]' : 'text-[13px] xl:text-[16px]'}`}>
+                    {n.title}
+                </p>
             </motion.div>
         );
     };
 
-    const wait = (text: string, lit: boolean) => (
-        <div className="flex items-center gap-3 pl-6">
-            <span className={`h-5 w-px transition-colors duration-300 ${lit ? 'bg-[#00CC6A]' : 'bg-ink-800'}`} />
-            <Chip text={text} lit={lit} />
+    const chipCls = (lit: boolean) =>
+        `whitespace-nowrap rounded-full border bg-[#111111] px-2.5 py-0.5 text-[12px] transition-colors duration-300 ${
+            lit ? 'border-[#00CC6A] text-[#00CC6A]' : 'border-[#4A4A4A] text-ink-300'
+        }`;
+
+    const link = (text: string, lit: boolean) => (
+        <div className="flex items-center gap-2 py-1 pl-5">
+            <span className={`h-3 w-px transition-colors duration-300 ${lit ? 'bg-[#00CC6A]' : 'bg-[#4A4A4A]'}`} />
+            <span className={`text-[12px] ${lit ? 'text-[#00CC6A]' : 'text-ink-300'}`}>{text}</span>
         </div>
     );
 
     return (
         <div ref={ref} className="overflow-hidden rounded-md border border-ink-800 bg-[#111111]">
             <div className="flex items-center justify-between gap-4 border-b border-ink-800 px-4 py-2.5">
-                <span className="truncate text-xs text-ink-300">Entregável: cadência de prospecção instalada no seu CRM</span>
+                <span className="truncate text-xs text-ink-300">Entregável: cadência de prospecção no seu CRM</span>
                 <span className="hidden text-xs text-ink-300 sm:block">exemplo ilustrativo</span>
             </div>
 
             {/* Canvas de workflow, desktop */}
-            <div className="hidden px-8 py-8 lg:block">
-                <div className="relative w-full" style={{ aspectRatio: '1000 / 340' }}>
-                    <svg viewBox="0 0 1000 340" className="absolute inset-0 h-full w-full" fill="none" aria-hidden="true">
+            <div className="hidden px-6 py-6 lg:block xl:px-8">
+                <div className="relative w-full" style={{ aspectRatio: '1000 / 300' }}>
+                    <svg viewBox="0 0 1000 300" className="absolute inset-0 h-full w-full" fill="none" aria-hidden="true">
                         {EDGES.map((e) => (
                             <g key={e.a + e.b}>
-                                <path d={pathD(e)} stroke="#2B2B2B" strokeWidth={1.25} />
+                                <path d={e.d} stroke="#3A3A3A" strokeWidth={1.5} />
                                 <motion.path
-                                    d={pathD(e)}
-                                    stroke="#00CC6A"
-                                    strokeWidth={1.5}
+                                    d={e.d}
+                                    stroke={LIT}
+                                    strokeWidth={1.75}
                                     initial={false}
                                     animate={{ pathLength: edgeLit(e) ? 1 : 0, opacity: edgeLit(e) ? 1 : 0 }}
                                     transition={{ duration: reduce ? 0 : 0.5, ease: EASE_PREMIUM }}
@@ -152,24 +185,29 @@ export const CadenceFlow: React.FC = () => {
                             </g>
                         ))}
                     </svg>
-                    {EDGES.filter((e) => e.label).map((e) => {
-                        const s = out(e.a);
-                        const t = inn(e.b);
-                        return (
-                            <Chip
-                                key={'c' + e.a + e.b}
-                                text={e.label as string}
-                                lit={edgeLit(e)}
-                                className="absolute -translate-x-1/2 -translate-y-1/2"
-                                style={{ left: `${((s.x + t.x) / 2) / 10}%`, top: `${((s.y + t.y) / 2) / 3.4}%` }}
-                            />
-                        );
-                    })}
+                    {EDGES.filter((e) => e.wait).map((e) => (
+                        <span
+                            key={'w' + e.a + e.b}
+                            className={`absolute -translate-x-1/2 -translate-y-1/2 ${chipCls(edgeLit(e))}`}
+                            style={{ left: `${(right(e.a) + NODES[e.b].x) / 2 / 10}%`, top: `${mid(e.a) / 3}%` }}
+                        >
+                            {e.wait}
+                        </span>
+                    ))}
+                    {EDGES.filter((e) => e.label).map((e) => (
+                        <span
+                            key={'l' + e.a + e.b}
+                            className={`absolute -translate-x-1/2 -translate-y-1/2 text-[12px] font-medium xl:text-[13px] ${edgeLit(e) ? 'text-[#00CC6A]' : 'text-ink-300'}`}
+                            style={{ left: `${(e.label as { x: number }).x / 10}%`, top: `${(e.label as { y: number }).y / 3}%` }}
+                        >
+                            {e.label?.text}
+                        </span>
+                    ))}
                     {(Object.keys(NODES) as Id[]).map((id) => (
                         <div
                             key={id}
                             className="absolute"
-                            style={{ left: `${NODES[id].x / 10}%`, top: `${NODES[id].y / 3.4}%`, width: `${W / 10}%`, height: `${H / 3.4}%` }}
+                            style={{ left: `${NODES[id].x / 10}%`, top: `${NODES[id].y / 3}%`, width: `${W / 10}%`, height: `${H / 3}%` }}
                         >
                             {card(id, 'h-full')}
                         </div>
@@ -177,33 +215,27 @@ export const CadenceFlow: React.FC = () => {
                 </div>
             </div>
 
-            {/* Mesma cadência, vertical, mobile e tablet */}
-            <div className="flex flex-col px-5 py-6 md:px-8 lg:hidden" aria-hidden="true">
-                {card('g')}
-                {wait('na hora', edgeLit(EDGES[0]))}
-                {card('em')}
-                {wait('aguarda 2 dias', edgeLit(EDGES[1]))}
-                {card('ab')}
-                <div className="grid grid-cols-2 gap-3 pt-3">
-                    <div className="flex flex-col gap-2">
-                        <Chip text="sim" lit={edgeLit(EDGES[2])} className="self-start" />
-                        {card('wa')}
+            {/* Mesma cadência, compacta, mobile e tablet */}
+            <div className="px-4 py-4 md:px-8 md:py-6 lg:hidden" aria-hidden="true">
+                {card('g', '', true)}
+                {link('na hora', edgeLit(edgeOf('g', 'em')))}
+                {card('em', '', true)}
+                {link('espera 2 dias', edgeLit(edgeOf('em', 'ab')))}
+                {card('ab', '', true)}
+                <div className="mt-3 grid grid-cols-2 gap-x-3">
+                    <div>
+                        <p className={`mb-1.5 text-[12px] font-medium ${edgeLit(edgeOf('ab', 'wa')) ? 'text-[#00CC6A]' : 'text-ink-300'}`}>sim</p>
+                        {card('wa', '', true)}
+                        {link('espera 1 dia', edgeLit(edgeOf('wa', 're')))}
+                        {card('re', '', true)}
+                        {link('sim', edgeLit(edgeOf('re', 'ag')))}
+                        {card('ag', '', true)}
                     </div>
-                    <div className="flex flex-col gap-2">
-                        <Chip text="não" lit={edgeLit(EDGES[3])} className="self-start" />
-                        {card('li')}
-                    </div>
-                </div>
-                <div className="pt-2">{wait('aguarda 1 dia', edgeLit(EDGES[4]) || edgeLit(EDGES[5]))}</div>
-                {card('re')}
-                <div className="grid grid-cols-2 gap-3 pt-3">
-                    <div className="flex flex-col gap-2">
-                        <Chip text="sim" lit={edgeLit(EDGES[6])} className="self-start" />
-                        {card('ag')}
-                    </div>
-                    <div className="flex flex-col gap-2">
-                        <Chip text="não" lit={edgeLit(EDGES[7])} className="self-start" />
-                        {card('ta')}
+                    <div>
+                        <p className={`mb-1.5 text-[12px] font-medium ${edgeLit(edgeOf('ab', 'li')) ? 'text-[#00CC6A]' : 'text-ink-300'}`}>não</p>
+                        {card('li', '', true)}
+                        {link('espera 1 dia', edgeLit(edgeOf('li', 'ta')))}
+                        {card('ta', '', true)}
                     </div>
                 </div>
             </div>
