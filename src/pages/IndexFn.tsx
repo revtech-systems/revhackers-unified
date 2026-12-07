@@ -10,7 +10,7 @@ import { WeekV2 } from '@/fnhome/components/home/v2/WeekV2';
 import { IntegrationsFlowV2 } from '@/fnhome/components/home/v2/IntegrationsFlowV2';
 import { BeforeAfterV2 } from '@/fnhome/components/home/v2/BeforeAfterV2';
 import { FaqV2 } from '@/fnhome/components/home/v2/FaqV2';
-import { ServicesBlock, ChallengesGrid, CasesRow, ReviewsPlaceholder } from '@/fnhome/components/home/v2/BelkinsRhythm';
+import { ChallengesGrid, CasesRow, ReviewsPlaceholder } from '@/fnhome/components/home/v2/BelkinsRhythm';
 import { JourneyBlock, DifferenceCards } from '@/fnhome/components/home/v2/JourneyBlock';
 import { StackStrip, CasesCarousel, ContentRow, LogoStrip } from '@/fnhome/components/home/v2/BelkinsExtra';
 import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
@@ -40,7 +40,6 @@ const IndexFn = () => {
         <HeroV2 />
         {bk ? (<>
           <JourneyBlock afterCadence={<LogoStrip />} />
-          <ServicesBlock />
           <ChallengesGrid />
           <DifferenceCards />
           <WeekV2 />
