@@ -17,7 +17,7 @@ export const HeroV2: React.FC = () => {
     const variant = typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('hero') : null;
 
     return (
-        <Section tone="dark" className="pt-28 pb-12 md:pt-36 md:pb-16">
+        <Section tone="dark" className="pt-28 pb-12 md:pt-36 md:pb-16" style={{ background: '#000' }}>
             <Container>
                 <div className="mx-auto flex max-w-[1180px] flex-col items-center text-center">
                     <Heading

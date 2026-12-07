@@ -158,7 +158,7 @@ export const JourneyBlock: React.FC<{ afterCadence?: React.ReactNode }> = ({ aft
     return (
         <>
             <section className="relative overflow-clip bg-black py-16 text-white md:py-24">
-                <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(50% 60% at 50% 0%, rgba(0,204,106,0.16) 0%, transparent 70%)' }} />
+                <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 45% at 50% 35%, rgba(0,204,106,0.12) 0%, transparent 70%)' }} />
                 <Container>
                     <Reveal className="relative mx-auto max-w-[760px] text-center">
                         <Eyebrow>Cadência de automação</Eyebrow>
