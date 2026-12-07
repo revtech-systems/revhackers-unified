@@ -1,3 +1,4 @@
+import { RhWordmark } from '@/fnhome/components/ui/RhWordmark';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
@@ -23,7 +24,7 @@ const CasesFn = () => {
             <Header />
             <main>
                 <PageHero
-                    title={<>Como empresas conduzem <span className="text-[#00CC6A]">ABM</span> com a RevHackers.</>}
+                    title={<>Como empresas conduzem <span className="text-[#00CC6A]">ABM</span> com a <RhWordmark dark />.</>}
                     sub="Casos reais de clientes. "
                 />
                 <Section tone="light">

@@ -1,3 +1,4 @@
+import { RhWordmark } from '../../ui/RhWordmark';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
@@ -34,7 +35,7 @@ export const ServicesBlock: React.FC = () => (
                 <Reveal className="relative mx-auto max-w-[820px] text-center">
                     <Eyebrow>Operação feita para você</Eyebrow>
                     <Heading level="section" as="h2" className="mt-4 text-inherit">
-                        A RevHackers dentro da sua operação de ABM, com agentes de IA.
+                        <RhWordmark dark /> dentro da sua operação de ABM, com agentes de IA.
                     </Heading>
                     <p className="mt-4 text-lg text-ink-300">Estratégia, execução e rotina semanal no seu CRM, conduzidas pelo fundador com agentes de IA e com a sua aprovação.</p>
                 </Reveal>
@@ -94,7 +95,7 @@ export const CasesRow: React.FC = () => (
     <Section tone="light">
         <Container>
             <Reveal className="flex flex-wrap items-end justify-between gap-4">
-                <Heading level="section" as="h2" className="max-w-[640px] text-inherit">Como empresas conduzem ABM com a RevHackers.</Heading>
+                <Heading level="section" as="h2" className="max-w-[640px] text-inherit">Como empresas conduzem ABM com a <RhWordmark />.</Heading>
                 <Link to="/cases" className="text-base font-semibold text-ink-900 underline-offset-4 hover:underline">Ver todos os cases</Link>
             </Reveal>
             <div className="mt-10 grid gap-6 md:grid-cols-3">
@@ -121,7 +122,7 @@ export const CasesRow: React.FC = () => (
 );
 
 /** Selos e avaliações: espaço marcado até haver prova real. */
-const QUOTES = ['fmu-virtual', 'cruzeiro-sul', 'bldn'];
+const QUOTES = ['fmu-virtual', 'anhembi-morumbi', 'bldn'];
 /** Foto do autor do depoimento: a do Cruzeiro do Sul veio de um bucket externo; cópia local, mesma imagem. */
 const PHOTOS: Record<string, string> = { 'cruzeiro-sul': '/uploads/oftw/author-cruzeiro-sul.jpg' };
 

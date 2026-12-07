@@ -1,3 +1,4 @@
+import { RhWordmark } from '@/fnhome/components/ui/RhWordmark';
 import { useEffect, useState } from 'react';
 import PageLayout from '@/components/layout/PageLayout';
 import { Check, Plus } from 'lucide-react';
@@ -66,7 +67,7 @@ const BookingPage = () => {
           ) : null}
           <h1 className="text-[34px] font-extrabold leading-[1.12] tracking-[-0.02em] md:text-[50px]">
             {leadContext.company ? (
-              <>Diagnóstico RevHackers para a <span className="text-[#00CC6A]">{leadContext.company}</span></>
+              <>Diagnóstico <RhWordmark dark /> para a <span className="text-[#00CC6A]">{leadContext.company}</span></>
             ) : (
               <>Em 30 minutos, você descobre onde sua operação comercial <span className="text-[#00CC6A]">perde vendas</span> e o que corrigir primeiro.</>
             )}

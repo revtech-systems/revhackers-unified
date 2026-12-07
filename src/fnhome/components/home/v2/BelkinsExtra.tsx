@@ -1,3 +1,4 @@
+import { RhWordmark } from '../../ui/RhWordmark';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
@@ -105,7 +106,7 @@ export const CasesCarousel: React.FC = () => {
         <Section tone="light">
             <Container>
                 <Reveal className="flex flex-col items-center gap-6 text-center">
-                    <Heading level="section" as="h2" className="max-w-[760px] text-inherit">Como empresas conduzem ABM com a RevHackers.</Heading>
+                    <Heading level="section" as="h2" className="max-w-[760px] text-inherit">Como empresas conduzem ABM com a <RhWordmark />.</Heading>
                     <div className="flex items-center gap-6">
                         <Link to="/cases" className="text-base font-semibold text-ink-900 underline-offset-4 hover:underline">Ver todos os cases</Link>
                         <div className="hidden gap-2 md:flex">
