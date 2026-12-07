@@ -30,7 +30,7 @@ export const PILLARS: readonly Pillar[] = [
         side: 'right',
         eyebrow: 'Tração e mídia paga',
         title: 'Mídia que vira pipeline, não vaidade',
-        intro: 'Campanhas desenhadas para atingir decisores no momento de compra.',
+        intro: 'Desenhamos e operamos campanhas para atingir decisores no momento de compra.',
         bullets: [
             'Account-Based Ads para as contas que você quer fechar.',
             'Tracking e atribuição até o contrato fechado.',
@@ -54,9 +54,9 @@ export const PILLARS: readonly Pillar[] = [
         side: 'left',
         eyebrow: 'Ecossistema e CRM',
         title: 'A verdade da receita está nos dados',
-        intro: 'Centralize a operação e elimine os pontos cegos do funil.',
+        intro: 'Organizamos a operação e eliminamos os pontos cegos do funil.',
         bullets: [
-            'Implementação profissional em HubSpot, Salesforce ou Pipedrive.',
+            'Implementamos HubSpot, Salesforce ou Pipedrive no seu processo.',
             'Dashboards de receita com CAC, LTV e velocidade de pipeline.',
         ],
         href: '/servicos/ecossistema-crm',
@@ -78,8 +78,8 @@ export const PILLARS: readonly Pillar[] = [
         tone: 'light',
         side: 'right',
         eyebrow: 'Automação e IA',
-        title: 'Agentes de IA como SDRs de elite',
-        intro: 'IA treinada com seus melhores scripts para atender e qualificar 24/7.',
+        title: 'Automação de prospecção instalada no seu CRM',
+        intro: 'Desenhamos e instalamos automações com IA dentro do seu CRM e acompanhamos até o time assumir.',
         bullets: [
             'Seu time humano só fala com quem tem intenção real de compra.',
             'Leads quentes agendados; curiosos nutridos automaticamente.',

@@ -12,7 +12,7 @@ export const Eyebrow: React.FC<{
 }> = ({ children, className = '' }) => (
     <span
         className={cn(
-            'block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-ink-500 [.surface-dark_&]:text-ink-300',
+            'block text-sm font-semibold text-[#00853F] [.surface-dark_&]:text-[#00CC6A]',
             className,
         )}
     >

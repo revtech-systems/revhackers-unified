@@ -11,7 +11,7 @@ export const BeforeAfterV2 = () => (
         <Container>
             <Reveal>
                 <div className="mx-auto mb-12 max-w-[760px] text-center">
-                    <Eyebrow className="mb-5">O DIAGNÓSTICO</Eyebrow>
+                    <Eyebrow className="mb-5">O diagnóstico</Eyebrow>
                     <Heading level="section" className="mb-5">
                         Você não tem um problema de ferramenta.
                     </Heading>

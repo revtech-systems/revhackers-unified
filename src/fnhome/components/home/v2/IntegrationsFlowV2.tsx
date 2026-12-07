@@ -43,7 +43,7 @@ export const IntegrationsFlowV2 = () => {
         <Section tone="muted">
             <Container>
                 <Reveal className="mx-auto max-w-[760px] text-center">
-                    <Eyebrow>STACK CONECTADA</Eyebrow>
+                    <Eyebrow>Stack conectada</Eyebrow>
                     <Heading level="section" as="h2" className="mt-4">
                         Integramos as ferramentas que você já usa.
                     </Heading>

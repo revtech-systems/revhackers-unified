@@ -32,8 +32,8 @@ export const ProofV2 = () => {
 
             <Container>
                 <div className="pb-10 md:pb-12 text-center">
-                    <p className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-500">
-                        Empresas que confiam na REVHACKERS
+                    <p className="text-sm text-ink-500">
+                        Empresas que confiam na RevHackers
                     </p>
                 </div>
             </Container>
