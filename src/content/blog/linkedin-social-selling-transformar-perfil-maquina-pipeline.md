@@ -6,7 +6,6 @@ author: "giulliano-alves"
 date: "2026-01-24"
 ---
 
-Em B2B, LinkedIn é a plataforma #1 para construir autoridade e gerar pipeline.
 
 ---
 

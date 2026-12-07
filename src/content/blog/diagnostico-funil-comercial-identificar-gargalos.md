@@ -51,7 +51,6 @@ Configure 'Validation Rules' no seu CRM para impedir o avanço de etapa sem pree
 
 ## Sinais de Colapso do Funil
 
-- Deals parados na mesma etapa por mais de 30 dias (Zombie Pipeline)
 - Vendedores não sabem explicar POR QUE perderam um deal ('O cliente sumiu')
 
 ## Protocolo de Desbloqueio Imediato

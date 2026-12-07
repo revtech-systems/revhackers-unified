@@ -6,7 +6,7 @@ author: "equipe-revhackers"
 date: "2025-07-27"
 ---
 
-Um funil de vendas "furado" é a causa #1 de estagnação em empresas B2B. Aumentar o tráfego em um funil ruim é queimar dinheiro.
+Aumentar o tráfego em um funil ruim é queimar dinheiro.
 
 ## Resumo
 

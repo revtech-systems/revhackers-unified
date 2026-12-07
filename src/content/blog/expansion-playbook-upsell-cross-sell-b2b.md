@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-03-01"
 ---
 
-Expandir receita de clientes existentes é a forma mais eficiente de crescer em receita recorrente. Segundo a ProfitWell, o CAC para expandir um cliente existente é 5 a 7 vezes menor que o CAC para adquirir um novo.
+Expandir receita de clientes existentes é a forma mais eficiente de crescer em receita recorrente.
 
 Apesar disso, a maioria das empresas B2B não tem um processo estruturado de expansão. Expansion acontece de forma oportunista, depende de iniciativa individual e não é medida com o mesmo rigor que aquisição.
 

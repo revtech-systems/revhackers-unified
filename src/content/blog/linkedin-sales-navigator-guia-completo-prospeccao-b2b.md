@@ -56,7 +56,6 @@ Não conecte imediatamente. Salve como lead e monitore. O Sales Navigator te avi
 
 ## Erros que queimam seu perfil (LinkedIn Jail)
 
-- Enviar mais de 50 conexões por dia (O algoritmo vai te bloquear).
 - Usar ferramentas de automação não-oficiais (Chrome Extensions baratas).
 - Vender no primeiro, segundo ou terceiro inbox. Pitch só vem depois do rapport.
 - Não ter um perfil otimizado (Foto ruim, Headline confusa) - Ninguém aceita conexão de bot.

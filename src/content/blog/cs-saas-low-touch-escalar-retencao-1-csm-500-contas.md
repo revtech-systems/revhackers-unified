@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2026-02-13"
 ---
 
-Customer Success high-touch funciona para Enterprise: 1 CSM para 20-30 contas, calls mensais, EBRs trimestrais. Impossível economicamente.
+Impossível economicamente.
 
 
 ---

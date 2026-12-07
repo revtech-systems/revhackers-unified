@@ -36,8 +36,6 @@ const MaterialThankYou = lazy(() => import("./pages/MaterialThankYou"));
 const MaterialAccess = lazy(() => import("./pages/MaterialAccess"));
 const Metodologia = lazy(() => import("./pages/Metodologia"));
 const Booking = lazy(() => import("./pages/Booking"));
-const PartnerDetail = lazy(() => import("./pages/PartnerDetail"));
-const PartnerEnics = lazy(() => import("./pages/PartnerEnics"));
 const TermosDeUso = lazy(() => import("./pages/TermosDeUso"));
 const Privacidade = lazy(() => import("./pages/Privacidade"));
 const ThankYou = lazy(() => import("./pages/ThankYou"));
@@ -82,8 +80,8 @@ const App = () => (
                 <Route path="/metodologia" element={<Metodologia />} />
                 <Route path="/cases" element={<Cases />} />
                 <Route path="/cases/:slug" element={<CasesDetalhe />} />
-                <Route path="/partners/:slug" element={<PartnerDetail />} />
-                <Route path="/partners/enics" element={<PartnerEnics />} />
+                <Route path="/partners/:slug" element={<Navigate to="/cases" replace />} />
+                <Route path="/partners/enics" element={<Navigate to="/cases/enics" replace />} />
                 <Route path="/materiais" element={<Materiais />} />
                 <Route path="/materiais/:slug" element={<MaterialLanding />} />
                 <Route path="/materiais/obrigado" element={<MaterialThankYou />} />

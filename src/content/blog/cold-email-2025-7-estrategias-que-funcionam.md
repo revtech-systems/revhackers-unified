@@ -63,7 +63,6 @@ O último email da cadência não é para chorar, é para qualificar através da
 
 - Você usa linguagem de promoção ('Oferta', 'Grátis', 'Compre', 'Melhor preço').
 - Seu email tem mais HTML/Imagens do que texto (Parece marketing, não conversa).
-- Você envia mais de 50 emails por dia da mesma conta sem aquecimento.
 - Você coloca links e anexos logo no primeiro email (Gatilho imediato de filtro).
 
 ## Checklist de Entregabilidade Blindada

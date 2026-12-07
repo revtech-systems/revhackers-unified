@@ -6,7 +6,7 @@ author: "giulliano-alves"
 date: "2025-12-21"
 ---
 
-High-touch = 1 CSM para 20 clientes (caro). A qualidade da experiência pode ser igual com automação inteligente.
+A qualidade da experiência pode ser igual com automação inteligente.
 
 ---
 
