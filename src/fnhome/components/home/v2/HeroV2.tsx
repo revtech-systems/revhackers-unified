@@ -14,7 +14,7 @@ import { HeroLogos } from './hero/HeroLogos';
 export const HeroV2: React.FC = () => {
     const navigate = useNavigate();
     // Previews de direção: ?hero=a | ?hero=b (remover antes de produção).
-    const variant = typeof window !== 'undefined' ? new URLSearchParams(window.location.search).get('hero') : null;
+    const variant = typeof window !== 'undefined' ? (new URLSearchParams(window.location.search).get('hero') || 'b') : 'b';
 
     return (
         <Section tone="dark" className="pt-28 pb-12 md:pt-36 md:pb-16" style={{ background: '#000' }}>

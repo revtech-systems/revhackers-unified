@@ -20,7 +20,7 @@ import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
  * Mesma ordem de seções da home Funnels; sem números, selos ou depoimentos sem prova.
  */
 const IndexFn = () => {
-  const bk = typeof window !== 'undefined' && new URLSearchParams(window.location.search).get('hero') === 'b';
+  const bk = typeof window !== 'undefined' && (new URLSearchParams(window.location.search).get('hero') || 'b') === 'b';
   return (
     <div className="min-h-screen bg-white">
       <SEO

@@ -2,7 +2,7 @@ import React from 'react';
 
 /** Direção A: lista tipográfica das frentes que a RH coloca para rodar. Só texto real do site. */
 const ROWS = [
-    { t: 'Contas-alvo e cadência', d: 'Lista de contas definida com você e abordagem em e-mail, LinkedIn e WhatsApp, escrita e revisada pelo nosso time.' },
+    { t: 'Contas-alvo e cadência', d: 'Lista de contas definida com você e abordagem em e-mail, LinkedIn e WhatsApp, escrita por agentes de IA, conduzida pelo Giulliano.' },
     { t: 'Tração e mídia paga', d: 'Campanhas B2B para as contas que você quer fechar, com rastreamento que mostra qual anúncio gerou o contrato.' },
     { t: 'CRM e dados', d: 'Seu processo comercial implantado no CRM, base limpa e dashboards de receita.' },
     { t: 'IA no atendimento', d: 'Agentes treinados com os seus scripts e objeções, qualificando antes de chegar ao seu time.' },

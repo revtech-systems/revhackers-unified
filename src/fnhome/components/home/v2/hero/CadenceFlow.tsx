@@ -16,11 +16,11 @@ interface Step {
 
 /** Exemplo ilustrativo de cadência. Sem pessoa, sem cliente, sem métrica. */
 const STEPS: Record<Id, Step> = {
-    s1: { title: 'Mensagem por cargo e setor', logo: 'gmail', name: 'E-mail', who: 'Escrita pelo time RevHackers' },
+    s1: { title: 'Mensagem por cargo e setor', logo: 'gmail', name: 'E-mail', who: 'Escrita por agentes de IA' },
     s2: { title: 'Convite com outro ângulo', logo: 'linkedin', name: 'LinkedIn', who: 'Aprovado por você' },
     s3: { title: 'Mensagem curta', logo: 'whatsapp', name: 'WhatsApp', who: 'Aprovada por você' },
-    sim: { title: 'Cadência pausa e a reunião cai na agenda', logo: 'gcal', name: 'Google Agenda', who: 'Time RevHackers avisa o seu executivo' },
-    nao: { title: 'Nova tentativa, outro momento', logo: 'gmail', name: 'E-mail', who: 'Time RevHackers reescreve' },
+    sim: { title: 'Cadência pausa e a reunião cai na agenda', logo: 'gcal', name: 'Google Agenda', who: 'Aviso automático ao seu executivo' },
+    nao: { title: 'Nova tentativa, outro momento', logo: 'gmail', name: 'E-mail', who: 'Agente de IA reescreve' },
 };
 
 const MAIN: Id[] = ['s1', 's2', 's3'];
@@ -90,8 +90,8 @@ export const CadenceFlow: React.FC = () => {
     };
 
     return (
-        <div ref={ref} className="mx-auto w-full max-w-[880px]" role="img" aria-label="Exemplo ilustrativo de cadência escrita pelo time RevHackers">
-            <p className="text-center text-xs text-ink-400">Exemplo de cadência, escrita e revisada pelo time RevHackers. Ilustrativo.</p>
+        <div ref={ref} className="mx-auto w-full max-w-[880px]" role="img" aria-label="Exemplo ilustrativo de cadência escrita por agentes de IA">
+            <p className="text-center text-xs text-ink-400">Exemplo de cadência, escrita por agentes de IA. Ilustrativo.</p>
 
             {/* Linha do tempo, desktop */}
             <div className="mt-8 hidden grid-cols-4 gap-8 md:grid" aria-hidden="true">
