@@ -122,25 +122,35 @@ export const CasesRow: React.FC = () => (
 
 /** Selos e avaliações: espaço marcado até haver prova real. */
 const QUOTES = ['fmu-virtual', 'cruzeiro-sul', 'bldn'];
+/** Foto do autor do depoimento: a do Cruzeiro do Sul veio de um bucket externo; cópia local, mesma imagem. */
+const PHOTOS: Record<string, string> = { 'cruzeiro-sul': '/uploads/oftw/author-cruzeiro-sul.jpg' };
 
 /** Depoimentos já publicados no site atual (revhackers.com.br, seção de resultados e cases). */
 export const ReviewsPlaceholder: React.FC = () => (
     <Section tone="light" className="pt-0">
         <Container>
-            <Reveal><Heading level="section" as="h2" className="max-w-[640px] text-inherit">O que dizem sobre a RevHackers.</Heading></Reveal>
+            <Reveal>
+                <h2 className="mx-auto flex max-w-[760px] flex-wrap items-center justify-center gap-x-3 gap-y-2 text-center font-sans text-[32px] font-semibold leading-tight tracking-tight text-ink-900 md:text-[44px]">
+                    <span className="sr-only">O que dizem sobre a RevHackers.</span>
+                    <span aria-hidden="true">O que dizem sobre a</span>
+                    <img src="/brand/revhackers-wordmark-white.png" alt="" aria-hidden="true" className="h-[0.9em] w-auto brightness-0" />
+                </h2>
+            </Reveal>
             <div className="mt-10 grid gap-6 md:grid-cols-3">
                 {QUOTES.map((k) => {
-                    const c = (casesData as Record<string, { quote?: string; author?: string; role?: string }>)[k];
+                    const c = (casesData as Record<string, { quote?: string; author?: string; role?: string; authorImage?: string }>)[k];
                     if (!c || !c.quote) return null;
                     return (
-                        <figure key={k} className="flex flex-col justify-between rounded-2xl border border-ink-200 p-7">
+                        <figure key={k} className="flex flex-col justify-between rounded-3xl border border-ink-200 p-7">
                             <blockquote className="text-base leading-relaxed text-ink-800">“{c.quote}”</blockquote>
-                            <figcaption className="mt-6 border-t border-ink-200 pt-4 text-sm"><span className="font-semibold text-ink-900">{c.author}</span><br /><span className="text-ink-500">{c.role}</span></figcaption>
+                            <figcaption className="mt-6 flex items-center gap-4 border-t border-ink-200 pt-4 text-sm">
+                                {c.authorImage ? <img src={PHOTOS[k] || c.authorImage} alt={`Foto de ${c.author}`} loading="lazy" className="h-12 w-12 shrink-0 rounded-full object-cover object-top" /> : null}
+                                <span><span className="font-semibold text-ink-900">{c.author}</span><br /><span className="text-ink-500">{c.role}</span></span>
+                            </figcaption>
                         </figure>
                     );
                 })}
             </div>
-            <Placeholder label="Notas e avaliações" need="notas verificáveis (Google, G2 etc.), com link da fonte" className="mt-6" />
         </Container>
     </Section>
 );

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import { ArrowLeft, ArrowRight } from 'lucide-react';
 import { Section } from '../../ui/Section';
 import { Container } from '../../ui/Container';
 import { Heading } from '../../ui/Heading';
@@ -34,43 +34,132 @@ export const StackStrip: React.FC = () => (
 
 const KEYS = ['heineken', 'fmu-virtual', 'cruzeiro-sul', 'lindoya', 'anhembi-morumbi'];
 
-/** Carrossel de cases: logo, título, 2 métricas publicadas na página do case, link. */
-export const CasesCarousel: React.FC = () => (
-    <Section tone="light">
-        <Container>
-            <Reveal className="flex flex-wrap items-end justify-between gap-4">
-                <Heading level="section" as="h2" className="max-w-[640px] text-inherit">Como empresas conduzem ABM com a RevHackers.</Heading>
-                <Link to="/cases" className="text-base font-semibold text-ink-900 underline-offset-4 hover:underline">Ver todos os cases</Link>
-            </Reveal>
-        </Container>
-        <div className="mt-10 flex snap-x snap-mandatory scroll-pl-6 gap-5 overflow-x-auto px-6 pb-4 md:px-[max(2rem,calc((100vw-1180px)/2))]" style={{ scrollbarWidth: 'none' }}>
-            {KEYS.map((k) => {
-                const c = (casesData as Record<string, { title: string; category: string; logo: string }>)[k];
-                if (!c) return null;
-                return (
-                    <Link key={k} to={`/cases/${k}`} className="grid min-h-[300px] w-[88%] shrink-0 snap-start grid-cols-1 gap-6 rounded-2xl border border-ink-200 p-7 transition-colors hover:border-[#00CC6A] md:w-[760px] md:grid-cols-[1fr_260px]">
-                        <div className="flex flex-col justify-between">
-                            <div>
-                                <div className="flex h-10 items-center"><img src={c.logo} alt={`Logo ${c.title}`} className="max-h-full max-w-[140px] object-contain" /></div>
-                                <p className="mt-6 text-2xl font-semibold leading-snug text-ink-900">{c.title}</p>
-                                <p className="mt-1 text-sm text-ink-500">{c.category}</p>
-                            </div>
-                            <span className="mt-6 flex items-center gap-2 text-base font-semibold text-ink-900">Ler o case <ArrowRight className="h-4 w-4" strokeWidth={1.75} /></span>
+/** Carrossel de cases: ativo (autoplay em passos, setas, pausa no hover e no toque, loop sem salto, arraste). */
+type CaseItem = { title: string; category: string; logo: string; metrics?: { value: string; label: string }[] };
+
+export const CasesCarousel: React.FC = () => {
+    const items = KEYS.map((k) => ({ k, c: (casesData as unknown as Record<string, CaseItem>)[k] })).filter((x) => x.c);
+    const n = items.length;
+    const loop = [...items, ...items, ...items];
+    const trackRef = React.useRef<HTMLDivElement>(null);
+    const paused = React.useRef(false);
+    const drag = React.useRef<{ x: number; left: number; moved: boolean } | null>(null);
+
+    const step = () => {
+        const t = trackRef.current;
+        if (!t) return 0;
+        const first = t.children[0] as HTMLElement | undefined;
+        const second = t.children[1] as HTMLElement | undefined;
+        return first && second ? second.offsetLeft - first.offsetLeft : 0;
+    };
+    const setW = () => step() * n;
+
+    React.useEffect(() => {
+        const t = trackRef.current;
+        if (!t) return;
+        t.style.scrollSnapType = 'none';
+        t.scrollLeft = setW();
+        t.style.scrollSnapType = '';
+        const fix = () => {
+            const w = setW();
+            if (!w) return;
+            if (t.scrollLeft < w * 0.5) t.scrollLeft += w;
+            else if (t.scrollLeft >= w * 1.5) t.scrollLeft -= w;
+        };
+        let timer: number | undefined;
+        const onScroll = () => { window.clearTimeout(timer); timer = window.setTimeout(fix, 120); };
+        t.addEventListener('scroll', onScroll, { passive: true });
+        const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const id = reduce ? undefined : window.setInterval(() => {
+            if (paused.current || document.hidden) return;
+            t.scrollBy({ left: step(), behavior: 'smooth' });
+        }, 3500);
+        return () => { t.removeEventListener('scroll', onScroll); window.clearTimeout(timer); if (id) window.clearInterval(id); };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
+
+    const go = (dir: number) => trackRef.current?.scrollBy({ left: dir * step(), behavior: 'smooth' });
+    const onDown = (e: React.PointerEvent) => {
+        paused.current = true;
+        if (e.pointerType !== 'mouse') return;
+        const t = trackRef.current!;
+        drag.current = { x: e.clientX, left: t.scrollLeft, moved: false };
+        t.style.scrollSnapType = 'none';
+    };
+    const onMove = (e: React.PointerEvent) => {
+        const d = drag.current;
+        if (!d) return;
+        const dx = e.clientX - d.x;
+        if (Math.abs(dx) > 4) d.moved = true;
+        trackRef.current!.scrollLeft = d.left - dx;
+    };
+    const onUp = () => {
+        const t = trackRef.current!;
+        if (drag.current) {
+            drag.current = null;
+            t.style.scrollSnapType = '';
+            t.scrollBy({ left: 1, behavior: 'smooth' });
+        }
+    };
+
+    return (
+        <Section tone="light">
+            <Container>
+                <Reveal className="flex flex-wrap items-end justify-between gap-4">
+                    <Heading level="section" as="h2" className="max-w-[640px] text-inherit">Como empresas conduzem ABM com a RevHackers.</Heading>
+                    <div className="flex items-center gap-6">
+                        <Link to="/cases" className="text-base font-semibold text-ink-900 underline-offset-4 hover:underline">Ver todos os cases</Link>
+                        <div className="hidden gap-2 md:flex">
+                            <button type="button" aria-label="Case anterior" onClick={() => go(-1)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900 transition-colors hover:border-[#00CC6A]"><ArrowLeft className="h-4 w-4" strokeWidth={1.75} /></button>
+                            <button type="button" aria-label="Próximo case" onClick={() => go(1)} className="flex h-11 w-11 items-center justify-center rounded-full border border-ink-200 text-ink-900 transition-colors hover:border-[#00CC6A]"><ArrowRight className="h-4 w-4" strokeWidth={1.75} /></button>
                         </div>
-                        <div className="flex flex-col gap-3">
-                            {((c as unknown as { metrics?: { value: string; label: string }[] }).metrics || []).slice(0, 2).map((m) => (
-                                <div key={m.label} className="flex flex-1 flex-col justify-center rounded-lg border border-ink-200 px-5 py-4">
-                                    <p className="text-3xl font-semibold text-ink-900">{m.value}</p>
-                                    <p className="text-sm text-ink-500">{m.label}</p>
+                    </div>
+                </Reveal>
+                <div
+                    className="relative mt-10"
+                    onMouseEnter={() => { paused.current = true; }}
+                    onMouseLeave={() => { paused.current = false; onUp(); }}
+                    onTouchStart={() => { paused.current = true; }}
+                    onTouchEnd={() => { window.setTimeout(() => { paused.current = false; }, 4000); }}
+                    onFocus={() => { paused.current = true; }}
+                    onBlur={() => { paused.current = false; }}
+                >
+                    <div
+                        ref={trackRef}
+                        data-cases-track
+                        className="flex cursor-grab snap-x snap-mandatory gap-5 overflow-x-auto pb-2 active:cursor-grabbing"
+                        style={{ scrollbarWidth: 'none' }}
+                        onPointerDown={onDown}
+                        onPointerMove={onMove}
+                        onPointerUp={onUp}
+                        onClickCapture={(e) => { if (drag.current?.moved) e.preventDefault(); }}
+                    >
+                        {loop.map(({ k, c }, i) => (
+                            <Link key={`${k}-${i}`} to={`/cases/${k}`} draggable={false} aria-hidden={i < n || i >= 2 * n ? true : undefined} tabIndex={i < n || i >= 2 * n ? -1 : 0} className="grid min-h-[300px] w-[88%] shrink-0 snap-start grid-cols-1 gap-6 rounded-3xl border border-ink-200 p-7 transition-colors hover:border-[#00CC6A] md:w-[calc((100%-1.25rem)/1.6)] md:grid-cols-[1fr_240px]">
+                                <div className="flex flex-col justify-between">
+                                    <div>
+                                        <div className="flex h-10 items-center"><img src={c.logo} alt={`Logo ${c.title}`} draggable={false} className="max-h-full max-w-[140px] object-contain" /></div>
+                                        <p className="mt-6 text-2xl font-semibold leading-snug text-ink-900">{c.title}</p>
+                                        <p className="mt-1 text-sm text-ink-500">{c.category}</p>
+                                    </div>
+                                    <span className="mt-6 flex items-center gap-2 text-base font-semibold text-ink-900">Ler o case <ArrowRight className="h-4 w-4" strokeWidth={1.75} /></span>
                                 </div>
-                            ))}
-                        </div>
-                    </Link>
-                );
-            })}
-        </div>
-    </Section>
-);
+                                <div className="flex flex-col gap-3">
+                                    {(c.metrics || []).slice(0, 2).map((m) => (
+                                        <div key={m.label} className="flex flex-1 flex-col justify-center rounded-xl border border-ink-200 px-5 py-4">
+                                            <p className="text-3xl font-semibold text-ink-900">{m.value}</p>
+                                            <p className="text-sm text-ink-500">{m.label}</p>
+                                        </div>
+                                    ))}
+                                </div>
+                            </Link>
+                        ))}
+                    </div>
+                </div>
+            </Container>
+        </Section>
+    );
+};
 
 /** Conteúdo: blog e materiais já existem; webinars e podcasts ficam marcados. */
 export const ContentRow: React.FC = () => (
