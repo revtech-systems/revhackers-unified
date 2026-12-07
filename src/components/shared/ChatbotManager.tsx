@@ -1,41 +1,46 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
-// IDs dos Widgets GHL (preencher com IDs reais)
-const BOT_SALES_ID = import.meta.env.VITE_GHL_SALES_BOT_ID || "";
-const BOT_CONTENT_ID = import.meta.env.VITE_GHL_CONTENT_BOT_ID || "";
+// Widgets de chat da RevHackers (um por area do site).
+const WIDGETS = {
+    site: '6b161d6ecd02f49b70e0ef27', // RH Lead Site
+    blog: '6b161f64d7cd2cb8be6101ab', // RH Blog
+    materiais: '6b162bc7afe76b8365a9bf72', // RH Materiais
+} as const;
 
-// Rotas onde o chatbot DEVE aparecer (somente frontend publico)
-const SALES_ROUTES = ['/', '/servicos', '/quem-somos', '/booking', '/agenda', '/agenda-diagnostico'];
-const CONTENT_PREFIXES = ['/blog', '/cases', '/materiais'];
+type Area = keyof typeof WIDGETS;
 
-function isPublicRoute(path: string): false | 'sales' | 'content' {
-    if (SALES_ROUTES.includes(path) || path.startsWith('/servicos/')) return 'sales';
-    for (const prefix of CONTENT_PREFIXES) {
-        if (path === prefix || path.startsWith(prefix + '/')) return 'content';
-    }
-    return false;
+const SITE_ROUTES = ['/', '/servicos', '/quem-somos', '/metodologia', '/diagnostico'];
+
+function areaFor(path: string): Area | null {
+    if (path === '/blog' || path.startsWith('/blog/')) return 'blog';
+    if (path === '/materiais' || (path.startsWith('/materiais/') && !path.startsWith('/materiais/obrigado') && !path.startsWith('/materiais/acesso'))) return 'materiais';
+    if (path === '/cases' || path.startsWith('/cases/')) return 'blog';
+    if (SITE_ROUTES.includes(path) || path.startsWith('/servicos/') || path.startsWith('/partners/')) return 'site';
+    return null;
 }
 
-function removeAllChatWidgets() {
-    // GHL chat widget script
-    const ghlScript = document.getElementById('ghl-chat-script');
-    if (ghlScript) ghlScript.remove();
-    // GHL chat-widget custom elements
-    document.querySelectorAll('chat-widget').forEach(el => el.remove());
-    // LeadConnector containers
-    document.querySelectorAll('[id*="chat-widget"], [class*="chat-widget"], [id*="leadconnector"], [class*="leadconnector"]').forEach(el => el.remove());
-    // Remove only iframes tagged by our chatbot loader - never touch booking/calendar iframes
-    document.querySelectorAll('iframe[data-revhackers-chatbot]').forEach(el => el.remove());
+function removeChatWidget() {
+    document.querySelectorAll('script[data-rh-chat]').forEach((el) => el.remove());
+    document.querySelectorAll('chat-widget, #chat-widget, #leadconnector-chat-widget, .hl-chat-widget, #hl-chat-widget-container, [id^="lc_text-widget"], [id*="chat-widget"]').forEach((el) => el.remove());
+    document.querySelectorAll('iframe[src*="chat-widget"]').forEach((el) => el.remove());
 }
 
 const ChatbotManager = () => {
+    const { pathname } = useLocation();
+    const area = areaFor(pathname);
+
     useEffect(() => {
-        // Purge any GHL chat widget scripts or elements completely
-        document.getElementById('ghl-chat-script')?.remove();
-        document.querySelectorAll('chat-widget').forEach(el => el.remove());
-        document.querySelectorAll('[id*="chat-widget"], [class*="chat-widget"], [id*="leadconnector"]').forEach(el => el.remove());
-    }, []);
+        if (!area) return;
+        const s = document.createElement('script');
+        s.src = 'https://widgets.leadconnectorhq.com/loader.js';
+        s.setAttribute('data-resources-url', 'https://widgets.leadconnectorhq.com/chat-widget/loader.js');
+        s.setAttribute('data-widget-id', WIDGETS[area]);
+        s.setAttribute('data-rh-chat', area);
+        s.async = true;
+        document.body.appendChild(s);
+        return () => removeChatWidget();
+    }, [area]);
 
     return null;
 };

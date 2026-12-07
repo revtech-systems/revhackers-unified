@@ -1,5 +1,4 @@
 import { lazy, Suspense } from "react";
-import FounderVideoWidget from "@/components/shared/FounderVideoWidget";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -61,14 +60,6 @@ const queryClient = new QueryClient({
   },
 });
 
-const FounderWidgetGate = () => {
-  const location = useLocation();
-  // Booking page: hide the floating widget so it doesn't compete with the calendar.
-  if (location.pathname.startsWith('/booking')) return null;
-  if (location.pathname === '/') return null;
-  return <FounderVideoWidget />;
-};
-
 const App = () => (
   <QueryClientProvider client={queryClient}>
     <TooltipProvider>
@@ -123,7 +114,6 @@ const App = () => (
               </Routes>
             </ErrorBoundary>
           </Suspense>
-          <FounderWidgetGate />
         </>
       </BrowserRouter>
     </TooltipProvider>
