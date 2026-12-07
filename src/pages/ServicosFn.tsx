@@ -43,26 +43,29 @@ const ServicosFn = () => (
                         <Eyebrow>O que fazemos</Eyebrow>
                         <Heading level="section" as="h2" className="mt-4 text-inherit">Cada frente com passos claros.</Heading>
                     </Reveal>
-                    <div className="mt-12">
+                    <div className="mt-12 space-y-5 md:mt-16 md:space-y-6">
                         {FRENTES.map((f, n) => (
                             <Reveal key={f.slug}>
-                                <div className="grid gap-8 border-t border-ink-200 py-10 md:grid-cols-[1fr_1fr] md:gap-16 md:py-14">
-                                    <div>
-                                        <p className="text-sm text-ink-500">Frente {n + 1}</p>
-                                        <h3 className="mt-2 text-3xl font-semibold leading-tight text-ink-900">{f.t}</h3>
-                                        <p className="mt-4 text-lg leading-relaxed text-ink-600">{f.d}</p>
-                                        <Link to={`/servicos/${f.slug}`} className="mt-6 inline-flex items-center gap-2 text-base font-semibold text-ink-900 underline-offset-4 hover:underline">
-                                            Ver detalhes <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
-                                        </Link>
+                                <div className="relative overflow-hidden rounded-3xl border border-black/10 bg-white p-6 md:p-10">
+                                    <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(40% 60% at 100% 0%, rgba(0,204,106,0.07), transparent 70%)' }} />
+                                    <div className="relative grid gap-8 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:gap-14">
+                                        <div>
+                                            <span className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#00CC6A] text-sm font-semibold text-black">{n + 1}</span>
+                                            <h3 className="mt-5 text-[26px] font-bold leading-tight tracking-tight text-black md:text-3xl">{f.t}</h3>
+                                            <p className="mt-3 text-lg leading-relaxed text-ink-600">{f.d}</p>
+                                            <Link to={`/servicos/${f.slug}`} className="mt-6 inline-flex items-center gap-2 text-base font-semibold text-black underline-offset-4 hover:underline">
+                                                Ver detalhes <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
+                                            </Link>
+                                        </div>
+                                        <ol className="relative grid gap-3 sm:grid-cols-2">
+                                            {f.steps.map((st, k) => (
+                                                <li key={st} className="flex items-center gap-4 rounded-xl border border-black/10 bg-[#f7f7f5] p-4 md:p-5">
+                                                    <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-black text-xs font-semibold text-[#00CC6A]">{k + 1}</span>
+                                                    <span className="text-base font-semibold leading-snug text-black">{st}</span>
+                                                </li>
+                                            ))}
+                                        </ol>
                                     </div>
-                                    <ol>
-                                        {f.steps.map((s, k) => (
-                                            <li key={s} className="flex items-baseline gap-5 border-b border-ink-200 py-4 first:pt-0">
-                                                <span className="w-8 text-2xl font-light text-ink-300">{String(k + 1).padStart(2, '0')}</span>
-                                                <span className="text-lg font-semibold text-ink-900">{s}</span>
-                                            </li>
-                                        ))}
-                                    </ol>
                                 </div>
                             </Reveal>
                         ))}
