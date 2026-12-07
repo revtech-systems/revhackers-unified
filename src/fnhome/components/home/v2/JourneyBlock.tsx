@@ -218,7 +218,7 @@ export const JourneyBlock: React.FC = () => {
                                         style={{ width: `${w}%`, marginTop: k ? 6 : 0, clipPath: 'polygon(0 0, 100% 0, 94% 100%, 6% 100%)', background: on ? G : '#0b0b0b', color: on ? '#000' : '#fff' }}>
                                         <div>
                                             <p className="text-base font-semibold md:text-xl">{s.f}</p>
-                                            <p className={`px-4 text-xs ${on ? 'text-black/70' : 'text-white/60'}`}>{(s as { n?: string }).n || 'a preencher com dado real'}</p>
+                                            {(s as { n?: string }).n && <p className={`px-4 text-xs ${on ? 'text-black/70' : 'text-white/60'}`}>{(s as { n?: string }).n}</p>}
                                         </div>
                                     </div>
                                 );

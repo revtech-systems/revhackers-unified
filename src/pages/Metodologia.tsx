@@ -34,14 +34,14 @@ const Metodologia = () => {
                 <ModernTechnicalBackground />
                 <div className="relative z-10 max-w-4xl mx-auto px-6 text-center space-y-6">
                     <h1 className="font-sans text-3xl sm:text-4xl md:text-5xl font-extrabold text-white leading-[1.2] tracking-tight text-center max-w-3xl mx-auto">
-                        Multiplique seu pipeline B2B por 3x em 90 dias <span className="text-[#00CC6A]">sem contratar mais vendedores.</span>
+                        Receita previsível em 90 dias, <span className="text-[#00CC6A]">com IA e CRM trabalhando por você.</span>
                     </h1>
                     <p className="text-zinc-300 text-sm sm:text-base md:text-lg font-medium leading-relaxed max-w-2xl mx-auto text-center">
                         Instalamos a metodologia de Revenue Engineering que integra GTM, RevOps e IA para automatizar 80% das rotinas operacionais de vendas.
                     </p>
                     <div className="pt-2 flex justify-center">
                         <Button asChild className="bg-[#00CC6A] text-zinc-950 hover:bg-[#00b35e] font-extrabold text-sm sm:text-base h-12 px-8 rounded-xl shadow-lg transition-all">
-                            <Link to="/booking">Auditar Minha Operação →</Link>
+                            <Link to="/booking">Agendar diagnóstico de 30 minutos →</Link>
                         </Button>
                     </div>
                 </div>
@@ -163,10 +163,10 @@ const Metodologia = () => {
                         Pare de queimar caixa <span className="text-zinc-500 line-through">adivinhando</span>.
                     </h2>
                     <p className="text-sm md:text-base font-normal text-zinc-500 mb-12 max-w-2xl mx-auto tracking-tight">
-                        Deixe a IA e o CRM trabalharem suas conversões. Vagas Restritas (Max 3/mês).
+                        Deixe a IA e o CRM trabalharem suas conversões.
                     </p>
                     <Button asChild className="bg-black text-white hover:bg-[#00CC6A] hover:text-black font-semibold text-sm h-11 px-6 rounded-lg uppercase transition-all shadow-sm hover:translate-y-[-2px]">
-                        <Link to="/booking">Auditar Minha Operação</Link>
+                        <Link to="/booking">Agendar diagnóstico de 30 minutos</Link>
                     </Button>
 
                     <div className="mt-8 flex items-center justify-center gap-2 text-xxs font-bold uppercase tracking-tight text-zinc-400">

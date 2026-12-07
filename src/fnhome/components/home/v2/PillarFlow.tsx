@@ -15,19 +15,19 @@ const FLOWS: Record<string, FlowNode[]> = {
     tracao: [
         { tag: 'Diagnóstico', title: 'Auditamos contas, campanhas e rastreio', body: 'Entregável: mapa de onde a verba vaza', link: 'Com o time de marketing' },
         { tag: 'Desenho', title: 'Definimos contas-alvo e mensagens por cargo e setor', body: 'Entregável: plano de campanhas ABM', link: 'Aprovado por você' },
-        { tag: 'Implementação', title: 'Colocamos campanhas, tracking e atribuição no ar', body: 'Entregável: rastreio do clique ao contrato fechado', link: 'Com especialista na conta' },
+        { tag: 'Implementação', title: 'Colocamos campanhas, tracking e atribuição no ar', body: 'Entregável: rastreio do clique ao contrato fechado', link: 'Com a RevHackers dentro do seu ambiente' },
         { tag: 'Operação acompanhada', title: 'Otimizamos toda semana junto com o seu time', body: 'Entregável: relatório de pipeline, não de cliques' },
     ],
     crm: [
         { tag: 'Diagnóstico', title: 'Mapeamos funil, dados e ferramentas atuais', body: 'Entregável: diagnóstico do CRM e dos pontos cegos', link: 'Com vendas, marketing e CS' },
         { tag: 'Desenho', title: 'Desenhamos pipeline, campos e regras com o seu time', body: 'Entregável: blueprint do ecossistema de receita', link: 'Aprovado por você' },
-        { tag: 'Implementação', title: 'Configuramos o CRM e migramos os dados', body: 'Entregável: CRM funcionando no seu processo', link: 'Com especialista no projeto' },
+        { tag: 'Implementação', title: 'Configuramos o CRM e migramos os dados', body: 'Entregável: CRM funcionando no seu processo', link: 'Com a RevHackers dentro do seu ambiente' },
         { tag: 'Operação acompanhada', title: 'Acompanhamos a rotina de pipeline até o time assumir', body: 'Entregável: dashboards de receita e rotina treinada' },
     ],
     automacao: [
         { tag: 'Diagnóstico', title: 'Entendemos como o seu time qualifica hoje', body: 'Entregável: mapa da rotina comercial', link: 'Com o time de vendas' },
         { tag: 'Desenho', title: 'Escrevemos roteiros e regras com os seus melhores scripts', body: 'Entregável: fluxos de qualificação e follow-up', link: 'Aprovado por você' },
-        { tag: 'Implementação', title: 'Instalamos as automações com IA no seu CRM', body: 'Entregável: automações funcionando e registradas', link: 'Com especialista na conta' },
+        { tag: 'Implementação', title: 'Instalamos as automações com IA no seu CRM', body: 'Entregável: automações funcionando e registradas', link: 'Com a RevHackers dentro do seu ambiente' },
         { tag: 'Operação acompanhada', title: 'Revisamos conversas e ajustamos toda semana', body: 'Entregável: time humano só com quem tem intenção real' },
     ],
 };

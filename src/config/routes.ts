@@ -25,7 +25,6 @@ export const APP_ROUTES = {
     MATERIAL_LANDING: '/materiais/:slug',
     MATERIAL_THANK_YOU: '/materiais/obrigado',
     MATERIAL_ACCESS: '/materiais/acesso/:slug',
-    COMUNIDADE: '/comunidade',
     BOOKING: '/booking',
     AGENDA: '/agenda', // redirects to /booking
     AGENDA_DIAGNOSTICO: '/agenda-diagnostico', // redirects to /booking

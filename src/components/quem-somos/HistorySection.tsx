@@ -59,16 +59,6 @@ const HistorySection = () => {
           </div>
         </div>
 
-        {/* Minimal Metadata Footer */}
-        <div className="max-w-6xl mx-auto mt-20 pt-8 border-t border-zinc-50 flex justify-between items-center opacity-30">
-          <span className="text-3xs font-sans text-black font-bold uppercase tracking-wider">
-            SYST_SECURE // ARCH_STABLE
-          </span>
-          <div className="flex gap-8">
-            <span className="text-3xs font-sans font-bold uppercase tracking-wider">LATENCY: NULL</span>
-            <span className="text-3xs font-sans font-bold uppercase tracking-wider">SYNC: 2026.REVHACKERS</span>
-          </div>
-        </div>
       </div>
     </section>
   );

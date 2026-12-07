@@ -35,16 +35,9 @@ const pages = [
     canonical: 'https://revhackers.com.br/cases'
   },
   {
-    route: 'comunidade',
-    title: 'Comunidade RevHackers | Revenue Operations & Growth',
-    description: 'Junte-se à comunidade de executivos, founders e líderes de RevOps do Brasil. Conteúdos exclusivos, ferramentas e networking.',
-    defaultImage: '/uploads/oftw/67f7fc91b95d208445a1317a.jpeg',
-    canonical: 'https://revhackers.com.br/comunidade'
-  },
-  {
     route: 'quem-somos',
     title: 'Quem Somos | RevHackers Consultoria RevOps',
-    description: 'A primeira consultoria de Revenue Operations do Brasil. Conheça nossa história, equipe e metodologia de arquitetura de receita.',
+    description: 'A primeira consultoria de Revenue Operations do Brasil. Conheça nossa história, o fundador e a metodologia de arquitetura de receita.',
     defaultImage: '/uploads/oftw/67f7fc91b95d208445a1317a.jpeg',
     canonical: 'https://revhackers.com.br/quem-somos'
   },

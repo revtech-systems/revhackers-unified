@@ -121,7 +121,7 @@ const Header = () => {
               size="default"
               className="bg-[#00CC6A] text-black hover:bg-[#00b35e] font-bold text-sm rounded-lg h-10 px-5 border-none transition-colors flex items-center gap-2"
             >
-              <span>Falar com especialista</span>
+              <span>Agendar diagnóstico</span>
               <ArrowRight className="w-4 h-4" strokeWidth={2} />
             </Button>
           </div>
@@ -184,7 +184,7 @@ const Header = () => {
                   size="lg"
                   className="w-full bg-[#00CC6A] text-black hover:bg-[#00b35e] font-bold text-sm h-12 rounded-lg border-none"
                 >
-                  Falar com especialista <ArrowRight className="w-4 h-4 ml-1" strokeWidth={2} />
+                  Agendar diagnóstico <ArrowRight className="w-4 h-4 ml-1" strokeWidth={2} />
                 </Button>
               </div>
             </div>

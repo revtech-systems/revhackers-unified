@@ -89,7 +89,7 @@ export const FounderShowcase = () => {
             <div className="pt-4 flex flex-col sm:flex-row items-center gap-4">
               <Button asChild size="lg" className="bg-[#00CC6A] text-black hover:bg-[#00b35e] font-bold text-xs uppercase tracking-wider h-12 px-8 w-full sm:w-auto rounded-xl">
                 <Link to="/booking">
-                  Agendar Diagnóstico com o Time
+                  Agendar diagnóstico de 30 minutos
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="border-zinc-800 bg-zinc-900 text-zinc-300 hover:text-white hover:bg-zinc-800 font-bold text-xs uppercase tracking-wider h-12 px-6 w-full sm:w-auto rounded-xl">

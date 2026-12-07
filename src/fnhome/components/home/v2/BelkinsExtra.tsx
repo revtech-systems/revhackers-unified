@@ -41,7 +41,9 @@ export const StackStrip: React.FC = () => (
 const KEYS = ['heineken', 'fmu-virtual', 'cruzeiro-sul', 'lindoya', 'anhembi-morumbi'];
 
 /** Carrossel de cases: ativo (autoplay em passos, setas, pausa no hover e no toque, loop sem salto, arraste). */
-type CaseItem = { title: string; category: string; logo: string; metrics?: { value: string; label: string }[] };
+type CaseItem = { title: string; category: string; logo: string; metrics?: { value: string; label: string }[]; quote?: string };
+/** Métricas citadas no depoimento do próprio case vêm primeiro, para card e depoimento não divergirem. */
+const orderMetrics = (c: CaseItem) => { const q = c.quote || ''; const m = c.metrics || []; const hit = (v: string) => { const d = v.replace(/[^0-9]/g, ''); return !!d && new RegExp(`(^|\\D)${d}\\s*%`).test(q); }; return [...m.filter((x) => hit(x.value)), ...m.filter((x) => !hit(x.value))]; };
 
 export const CasesCarousel: React.FC = () => {
     const items = KEYS.map((k) => ({ k, c: (casesData as unknown as Record<string, CaseItem>)[k] })).filter((x) => x.c);
@@ -152,7 +154,7 @@ export const CasesCarousel: React.FC = () => {
                                     <span className="mt-6 flex items-center gap-2 text-base font-semibold text-ink-900">Ler o case <ArrowRight className="h-4 w-4" strokeWidth={1.75} /></span>
                                 </div>
                                 <div className="flex flex-col gap-3">
-                                    {(c.metrics || []).slice(0, 2).map((m) => (
+                                    {orderMetrics(c).slice(0, 2).map((m) => (
                                         <div key={m.label} className="flex min-w-0 flex-1 flex-col justify-center rounded-xl border border-ink-200 px-4 py-3">
                                             <p className="text-2xl font-semibold text-ink-900">{m.value}</p>
                                             <p className="break-words text-xs text-ink-500">{m.label}</p>

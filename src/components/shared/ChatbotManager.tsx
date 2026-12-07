@@ -7,7 +7,7 @@ const BOT_CONTENT_ID = import.meta.env.VITE_GHL_CONTENT_BOT_ID || "";
 
 // Rotas onde o chatbot DEVE aparecer (somente frontend publico)
 const SALES_ROUTES = ['/', '/servicos', '/quem-somos', '/booking', '/agenda', '/agenda-diagnostico'];
-const CONTENT_PREFIXES = ['/blog', '/cases', '/materiais', '/comunidade'];
+const CONTENT_PREFIXES = ['/blog', '/cases', '/materiais'];
 
 function isPublicRoute(path: string): false | 'sales' | 'content' {
     if (SALES_ROUTES.includes(path) || path.startsWith('/servicos/')) return 'sales';

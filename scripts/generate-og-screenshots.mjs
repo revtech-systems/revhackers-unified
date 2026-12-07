@@ -16,7 +16,6 @@ const routes = [
   { route: 'diagnostico', file: 'diagnostico.png' },
   { route: 'servicos', file: 'servicos.png' },
   { route: 'cases', file: 'cases.png' },
-  { route: 'comunidade', file: 'comunidade.png' },
   { route: 'quem-somos', file: 'quem-somos.png' },
 ];
 

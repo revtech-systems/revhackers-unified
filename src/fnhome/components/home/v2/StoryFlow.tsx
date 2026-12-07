@@ -52,7 +52,7 @@ const SCENES: Record<string, Scene> = {
             { kind: 'email', who: 'E-mail para a Adriana', text: 'Oi, Adriana. Vi que a Horizonte está contratando vendedores. Posso te mostrar como times de logística organizam a prospecção?', at: 0 },
             { kind: 'whats-in', who: 'Adriana no WhatsApp', text: 'Pode ser quinta à tarde?', at: 0 },
             { kind: 'whats-out', who: 'Resposta no WhatsApp', text: 'Quinta às 15h funciona. Já te envio o convite.', at: 0 },
-            { kind: 'email', who: 'Confirmação por e-mail', text: 'Reunião confirmada: quinta, 15h, com a nossa especialista. O convite já está na sua agenda.', at: 0 },
+            { kind: 'email', who: 'Confirmação por e-mail', text: 'Reunião confirmada: quinta, 15h, com o Giulliano, fundador da RevHackers. O convite já está na sua agenda.', at: 0 },
         ],
     },
 };

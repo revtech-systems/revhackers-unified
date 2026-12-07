@@ -30,7 +30,7 @@ const ValuesSection = () => {
     },
     {
       title: "Excelência técnica",
-      description: "Mantemos o mais alto padrão de qualidade técnica em nossas implementações, estratégias e recomendações, com equipe especializada e em constante atualização."
+      description: "Mantemos o mais alto padrão de qualidade técnica em nossas implementações, estratégias e recomendações, com atualização constante das práticas e das ferramentas."
     }
   ];
 

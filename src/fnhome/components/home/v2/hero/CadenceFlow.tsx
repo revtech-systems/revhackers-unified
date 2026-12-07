@@ -17,7 +17,7 @@ interface Step {
 /** Exemplo ilustrativo de cadência. Sem pessoa, sem cliente, sem métrica. */
 const STEPS: Record<Id, Step> = {
     s1: { title: 'Mensagem por cargo e setor', logo: 'gmail', name: 'E-mail', who: 'Escrita pelo time RevHackers' },
-    s2: { title: 'Convite com outro ângulo', logo: 'linkedin', name: 'LinkedIn', who: 'Revisado por especialista' },
+    s2: { title: 'Convite com outro ângulo', logo: 'linkedin', name: 'LinkedIn', who: 'Aprovado por você' },
     s3: { title: 'Mensagem curta', logo: 'whatsapp', name: 'WhatsApp', who: 'Aprovada por você' },
     sim: { title: 'Cadência pausa e a reunião cai na agenda', logo: 'gcal', name: 'Google Agenda', who: 'Time RevHackers avisa o seu executivo' },
     nao: { title: 'Nova tentativa, outro momento', logo: 'gmail', name: 'E-mail', who: 'Time RevHackers reescreve' },

@@ -185,7 +185,7 @@ export const Header = () => {
                                 onClick={() => setIsLeadModalOpen(true)}
                                 className="text-xs font-space font-bold text-ink-900 bg-[#00CC6A] px-6 py-2.5 rounded-[12px] transition-all hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00CC6A]/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]"
                             >
-                                Falar com especialista
+                                Agendar diagnóstico
                             </button>
                         </div>
 
@@ -271,7 +271,7 @@ export const Header = () => {
                                 setIsLeadModalOpen(true);
                             }}
                         >
-                            Falar com especialista
+                            Agendar diagnóstico
                         </button>
                     </div>
                 </div>

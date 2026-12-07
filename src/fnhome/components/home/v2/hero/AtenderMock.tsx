@@ -9,7 +9,7 @@ const MESSAGES: { side: Side; text: string; pause: number }[] = [
     { side: 'in', text: 'Oi, vi o anúncio. Quanto custa?', pause: 700 },
     { side: 'out', text: 'Olá, Ana! Posso te mostrar o plano ideal. Qual o tamanho do seu time?', pause: 1700 },
     { side: 'in', text: 'Somos 12 vendedores.', pause: 700 },
-    { side: 'out', text: 'Ótimo. Vou sugerir um horário com um especialista.', pause: 1700 },
+    { side: 'out', text: 'Ótimo. Vou sugerir um horário com o Giulliano, fundador.', pause: 1700 },
 ];
 
 /**

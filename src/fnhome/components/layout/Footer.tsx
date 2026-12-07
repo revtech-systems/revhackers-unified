@@ -59,7 +59,6 @@ export const Footer = ({ dark = false }: { dark?: boolean }) => {
                             <li><Link to="/quem-somos" className="hover:text-ink-900 transition-colors">Quem Somos</Link></li>
                             <li><Link to="/diagnostico" className="hover:text-ink-900 transition-colors">Diagnóstico</Link></li>
                             <li><Link to="/materiais" className="hover:text-ink-900 transition-colors">Materiais</Link></li>
-                            <li><Link to="/comunidade" className="hover:text-ink-900 transition-colors">Comunidade</Link></li>
                             <li><Link to="/blog" className="hover:text-ink-900 transition-colors">Blog</Link></li>
                         </ul>
                     </div>

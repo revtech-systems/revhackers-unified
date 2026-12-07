@@ -33,7 +33,7 @@ const ServicosFn = () => (
         <main>
             <PageHero
                 title={<>Quatro frentes, uma operação de <span className="text-[#00CC6A]">ABM</span> rodando junto.</>}
-                sub="Estratégia, execução e rotina semanal conduzidas por especialistas, dentro do seu CRM e com a sua aprovação."
+                sub="Estratégia, execução e rotina semanal conduzidas pela RevHackers, dentro do seu CRM e com a sua aprovação."
             />
             <LogoStrip />
 

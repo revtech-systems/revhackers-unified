@@ -43,7 +43,7 @@ const PartnerEnics = () => {
                 </Button>
                 <Button variant="outline" className="border-white text-white hover:bg-white/10">
                   <Link to="#contato">
-                    Falar com especialista
+                    Agendar diagnóstico
                   </Link>
                 </Button>
               </div>

@@ -57,7 +57,6 @@ const Footer = () => {
               <li><Link to={APP_ROUTES.PUBLIC.SERVICOS} className="hover:text-white transition-colors">Ecossistema IA + CRM</Link></li>
               <li><Link to={APP_ROUTES.PUBLIC.CASES} className="hover:text-white transition-colors">Clientes & Fechamentos</Link></li>
               <li><Link to="/quem-somos" className="hover:text-white transition-colors">Quem Somos</Link></li>
-              <li><Link to={APP_ROUTES.PUBLIC.COMUNIDADE} className="hover:text-white transition-colors">Operações Fechadas</Link></li>
             </ul>
           </div>
 

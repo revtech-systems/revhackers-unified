@@ -154,7 +154,7 @@ const FounderVideoWidget = () => {
     if (pathname.includes('/calculator') || pathname.includes('/calculadora')) return 'Ajuda com Calculadoras';
     if (pathname.startsWith('/cases/') && pathname.split('/').filter(Boolean).length > 1) return 'Dúvida sobre este Case?';
     if (pathname.includes('/cases') || pathname.includes('/servicos')) return 'Ver Cases & Motores';
-    return 'Falar com Especialista';
+    return 'Agendar diagnóstico';
   };
 
   // Initial pills per page category (Zero Emojis, 100% Vector Focus)
@@ -183,7 +183,7 @@ const FounderVideoWidget = () => {
     return [
       "Rodar Auditoria de Receita",
       "Ver Cases (Heineken, Anhembi)",
-      "Falar com Especialista"
+      "Agendar diagnóstico"
     ];
   };
 
@@ -388,7 +388,7 @@ const FounderVideoWidget = () => {
                   </span>
                   <span className="text-[10px] text-zinc-400 font-medium flex items-center gap-1.5 mt-0.5">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#00CC6A] animate-pulse inline-block shrink-0" />
-                    Founder RevHackers • Online agora
+                    Founder RevHackers
                   </span>
                 </div>
               </div>

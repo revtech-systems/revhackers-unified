@@ -36,7 +36,6 @@ const MaterialLanding = lazy(() => import("./pages/MaterialLanding"));
 const MaterialThankYou = lazy(() => import("./pages/MaterialThankYou"));
 const MaterialAccess = lazy(() => import("./pages/MaterialAccess"));
 const Metodologia = lazy(() => import("./pages/Metodologia"));
-const Comunidade = lazy(() => import("./pages/Comunidade"));
 const Booking = lazy(() => import("./pages/Booking"));
 const PartnerDetail = lazy(() => import("./pages/PartnerDetail"));
 const PartnerEnics = lazy(() => import("./pages/PartnerEnics"));
@@ -98,7 +97,6 @@ const App = () => (
                 <Route path="/materiais/:slug" element={<MaterialLanding />} />
                 <Route path="/materiais/obrigado" element={<MaterialThankYou />} />
                 <Route path="/materiais/acesso/:slug" element={<MaterialAccess />} />
-                <Route path="/comunidade" element={<Comunidade />} />
                 <Route path="/booking" element={<Booking />} />
                 <Route path="/agenda" element={<Navigate to="/booking" replace />} />
                 <Route path="/agenda-diagnostico" element={<Navigate to="/booking" replace />} />
