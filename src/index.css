@@ -365,3 +365,15 @@
     size: A4 portrait;
   }
 }
+/* ─── Funnels design system globals (nova home) ─── */
+@layer components {
+  .surface-dark {
+    background-color: #0A0A0A;
+    color: #FFFFFF;
+  }
+  .num {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+}

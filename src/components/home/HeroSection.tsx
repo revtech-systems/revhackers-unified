@@ -38,7 +38,7 @@ const HeroSection = () => {
         >
           Nós não vendemos consultoria.{' '}
           <span className="text-[#00CC6A]">
-            Instalamos sua máquina de receita B2B com ABM e IA em 90 dias.
+            Sua máquina de prospecção ABM com IA rodando em 90 dias.
           </span>
         </motion.h1>
 
@@ -112,7 +112,7 @@ const HeroSection = () => {
         >
           <Button asChild size="lg" className="bg-[#00CC6A] text-black hover:bg-[#00b35e] font-semibold text-sm h-11 px-6 w-full sm:w-auto rounded-lg transition-colors">
             <Link to={buildBookingUrl('homepage', 'hero_primary')} onClick={scrollToTop}>
-              Instalar Engenharia de Receita
+              Ver a Engenharia de Receita rodando
               <ArrowRight className="w-4 h-4 ml-2" strokeWidth={2} />
             </Link>
           </Button>

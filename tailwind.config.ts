@@ -53,6 +53,10 @@ export default {
 				'display':   ['"Plus Jakarta Sans"', 'sans-serif'],
 				'mono':      ['"JetBrains Mono"', 'monospace'],
 				'mono-tech': ['"JetBrains Mono"', 'monospace'],
+				// Aliases do sistema Funnels (mesma família Plus Jakarta Sans)
+				'space':     ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+				'inter':     ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+				'jakarta':   ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
 			},
 			colors: {
 				border:     'hsl(var(--border))',
@@ -98,6 +102,23 @@ export default {
 				revhackers: {
 					DEFAULT: '#00CC6A',
 				},
+				// ─── Funnels design system tokens (nova home) ───
+				canvas:    '#FFFFFF',
+				'surface-1': '#FAFAFA',
+				'surface-2': '#F5F5F5',
+				'brand-hover': '#171717',
+				ink: {
+					50:  '#F5F5F5',
+					100: '#E5E5E5',
+					200: '#D4D4D4',
+					300: '#A3A3A3',
+					500: '#666666',
+					600: '#525252',
+					800: '#1F1F1F',
+					900: '#0A0A0A',
+				},
+				hairline:         'rgba(10, 10, 11, 0.06)',
+				'hairline-strong':'rgba(10, 10, 11, 0.10)',
 			},
 			borderRadius: {
 				// System: 2px | 4px | 8px | 12px | 9999px

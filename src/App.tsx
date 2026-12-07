@@ -9,6 +9,7 @@ import ScrollToTop from "./components/ScrollToTop";
 
 // ─── Imports eager ───────────────────────────────────────────────────
 import Index from "./pages/Index";
+import IndexFn from "./pages/IndexFn";
 import NotFound from "./pages/NotFound";
 import { ErrorBoundary } from "./components/shared/ErrorBoundary";
 import { PageErrorBoundary } from "./components/shared/PageErrorBoundary";
@@ -65,6 +66,7 @@ const FounderWidgetGate = () => {
   const location = useLocation();
   // Booking page: hide the floating widget so it doesn't compete with the calendar.
   if (location.pathname.startsWith('/booking')) return null;
+  if (location.pathname === '/') return null;
   return <FounderVideoWidget />;
 };
 
@@ -80,7 +82,7 @@ const App = () => (
           <Suspense fallback={<PageLoader />}>
             <ErrorBoundary>
               <Routes>
-                <Route path="/" element={<Index />} />
+                <Route path="/" element={<IndexFn />} />
                 <Route path="/blog" element={<Blog />} />
                 <Route path="/blog/:slug" element={<BlogPost />} />
                 <Route path="/diagnostico" element={<Diagnostico />} />
