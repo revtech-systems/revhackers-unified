@@ -49,9 +49,14 @@ const MUDA: [string, string][] = [
 ];
 
 const DUVIDAS: [string, string][] = [
-    ['Em que ordem as coisas são instaladas?', 'Diagnóstico primeiro, depois fundação (CRM, rastreio e automações), depois campanhas e escala. A ordem evita escalar sobre uma base com problema.'],
+    ['Já tentei agência e não funcionou. Por que seria diferente?', 'Não vendemos horas de consultoria nem relatório de vaidade. Começamos pelo diagnóstico dos seus dados, instalamos a fundação (CRM, rastreio e automações) antes de escalar e rastreamos cada campanha até o contrato. Tudo dentro do seu ambiente, com visão para o seu time.'],
+    ['Qual é o risco de começar?', 'O primeiro passo é o diagnóstico de 30 minutos, gratuito e sem compromisso. Nele olhamos a sua operação e apontamos onde a receita está vazando, antes de qualquer decisão sua.'],
+    ['Quanto tempo leva?', 'O ciclo inicial é de 90 dias, em três marcos: diagnóstico, fundação e escala. Ajustamos toda semana e passamos a rotina ao seu time quando ela anda sozinha.'],
+    ['Vai funcionar com o meu CRM?', 'Implementamos e integramos HubSpot, Salesforce e Pipedrive, sempre alinhados ao processo real da sua operação.'],
+    ['E se eu não quiser depender de IA?', 'Quem conduz é uma pessoa, o fundador. Os agentes executam tarefas de rotina, como qualificação, follow-up e relatórios, e o processo é revisado toda semana.'],
+    ['Quem executa o trabalho?', 'O Giulliano Alves, fundador, com agentes de IA.'],
+    ['Em que ordem as coisas são instaladas?', 'Diagnóstico, fundação, campanhas e escala. A ordem evita escalar sobre uma base com problema.'],
     ['Os dados e as ferramentas ficam comigo?', 'Sim. A instalação acontece dentro do seu ambiente, nas suas ferramentas.'],
-    ['Quem executa a rotina?', 'O fundador conduz e agentes de IA executam as tarefas de rotina, como qualificação, follow-up e relatórios.'],
     ['Meu time precisa mudar a forma de trabalhar?', 'O processo é desenhado em cima da sua operação real. Ao final, o seu time é treinado para manter a rotina.'],
 ];
 
@@ -176,7 +181,7 @@ const Metodologia = () => {
 
             <section className="bg-white py-16 md:py-24">
                 <div className="mx-auto max-w-[800px] px-5 md:px-6">
-                    <div className="mx-auto max-w-[760px] text-center"><span className="block text-sm font-semibold text-[#00853F]">Dúvidas sobre o método</span><h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">O que costumam perguntar.</h2></div>
+                    <div className="mx-auto max-w-[760px] text-center"><span className="block text-sm font-semibold text-[#00853F]">Objeções comuns</span><h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">Respostas diretas antes de você decidir.</h2></div>
                     <div className="mt-12 divide-y divide-black/10 border-y border-black/10">
                         {DUVIDAS.map(([q, r]) => (
                             <details key={q} className="group py-5">
