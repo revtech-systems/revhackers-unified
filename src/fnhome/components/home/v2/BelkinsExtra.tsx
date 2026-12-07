@@ -18,13 +18,14 @@ const CLAUDE = "M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.07
 export const StackStrip: React.FC = () => (
     <section className="border-t border-ink-200 bg-white py-10 md:py-12">
         <Container>
-            <p className="text-center text-sm text-ink-500">Tecnologias que usamos</p>
+            <p className="text-center text-sm text-ink-500">Tecnologias e parceiros</p>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-x-12 gap-y-6">
                 <span className="flex items-center gap-3">
                     <svg viewBox="0 0 24 24" className="h-6 w-6" aria-hidden="true"><path d={CLAUDE} fill="#D97757" /></svg>
                     <span className="text-lg font-semibold text-ink-900">Claude</span>
                 </span>
                 <img src="/brand/funnels-logo-black.png" alt="Funnels" className="h-7 w-auto" />
+                <img src="/brand/google-for-startups.svg" alt="Google for Startups" className="h-8 w-auto" />
             </div>
         </Container>
     </section>
