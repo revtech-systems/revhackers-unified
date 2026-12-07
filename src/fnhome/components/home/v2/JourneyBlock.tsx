@@ -218,11 +218,12 @@ const DIFFS = [
 const HEIGHTS = ['md:min-h-[430px]', 'md:min-h-[430px]', 'md:min-h-[400px]', 'md:min-h-[430px]'];
 
 export const DifferenceCards: React.FC = () => (
-    <Section tone="dark" className="relative overflow-hidden">
+    <Section tone="dark" className="relative overflow-clip">
         <div className="pointer-events-none absolute -right-40 top-10 h-[520px] w-[520px] rounded-full" style={{ background: 'radial-gradient(circle, rgba(0,204,106,0.22) 0%, rgba(0,204,106,0.05) 55%, transparent 70%)' }} />
         <Container>
             <div className="relative grid gap-10 md:grid-cols-[5fr_6fr] md:gap-16">
-                <Reveal className="md:sticky md:top-28 md:self-start">
+                <div className="md:sticky md:top-28 md:self-start">
+                  <Reveal>
                     <Heading level="section" as="h2" className="text-inherit">O que nos diferencia.</Heading>
                     <p className="mt-5 max-w-[460px] text-lg leading-relaxed text-ink-300">
                         A RevHackers implementa dentro do seu CRM em vez de entregar relatório. É isso que muda o resultado:
@@ -230,7 +231,8 @@ export const DifferenceCards: React.FC = () => (
                     <Link to="/booking" className="mt-8 inline-flex items-center gap-2 rounded-xl bg-[#00CC6A] px-6 py-3 text-base font-semibold text-black transition-opacity duration-200 hover:opacity-90">
                         Agendar diagnóstico <ArrowRight className="h-4 w-4" strokeWidth={1.75} />
                     </Link>
-                </Reveal>
+                  </Reveal>
+                </div>
                 <div className="flex flex-col gap-5">
                     {DIFFS.map((x, i) => (
                         <div key={x.t} className={`flex flex-col rounded-3xl border border-white/10 bg-[#111] p-3 ${HEIGHTS[i]}`}>
