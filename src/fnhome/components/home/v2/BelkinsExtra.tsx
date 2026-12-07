@@ -195,13 +195,13 @@ const LOGO_H: Record<string, number> = { Heineken: 32, Lindoya: 50, FMU: 32, 'An
 export const LogoStrip: React.FC = () => (
     <section className="bg-black px-4 pb-10 pt-0 md:px-6 md:pb-14" aria-label="Empresas que confiam na RevHackers">
         <style>{`@keyframes lstrip{from{transform:translateX(0)}to{transform:translateX(-50%)}} .lstrip-track{animation:lstrip 55s linear infinite} .lstrip:hover .lstrip-track,.lstrip:focus-within .lstrip-track{animation-play-state:paused} @media (prefers-reduced-motion: reduce){.lstrip-track{animation:none}}`}</style>
-        <div className="mx-auto max-w-[1216px] overflow-hidden rounded-3xl bg-[#f3f3f0] py-6 md:py-7">
-            <p className="text-center text-xs text-ink-500">Empresas que confiam na RevHackers</p>
-            <div className="lstrip relative mt-5 overflow-hidden" style={{ maskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)', WebkitMaskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)' }}>
+        <div className="mx-auto max-w-[1216px] overflow-hidden rounded-3xl bg-[#f3f3f0] py-4 md:py-7">
+            <p className="px-4 text-center text-xs text-ink-500">Empresas que confiam na RevHackers</p>
+            <div className="lstrip relative mt-2 md:mt-5 overflow-hidden" style={{ maskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)', WebkitMaskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)' }}>
                 <div className="lstrip-track flex w-max items-center">
                     {[0, 1].map((r) => STRIP.map((l) => (
-                        <div key={`${r}-${l.name}`} className={`mx-7 flex h-[76px] w-[130px] shrink-0 items-center justify-center md:mx-9 md:w-[150px] ${r ? 'lstrip-dup' : ''}`} aria-hidden={r ? true : undefined}>
-                            <img src={l.src} alt={r ? '' : `Logo ${l.name}`} loading="lazy" draggable={false} style={{ height: LOGO_H[l.name] || 38 }} className="w-auto max-w-full object-contain" />
+                        <div key={`${r}-${l.name}`} className={`mx-3 flex h-[52px] w-[92px] shrink-0 items-center justify-center md:mx-9 md:h-[76px] md:w-[150px] ${r ? 'lstrip-dup' : ''}`} aria-hidden={r ? true : undefined}>
+                            <img src={l.src} alt={r ? '' : `Logo ${l.name}`} loading="lazy" draggable={false} style={{ height: LOGO_H[l.name] || 38 }} className="w-auto max-w-full origin-center scale-[0.7] object-contain md:scale-100" />
                         </div>
                     )))}
                 </div>
