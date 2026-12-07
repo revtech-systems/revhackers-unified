@@ -12,23 +12,24 @@ interface N {
     /** Posição no canvas 1000x300 (canto superior esquerdo). */
     x: number;
     y: number;
+    foot: string;
 }
 
 const W = 125;
-const H = 88;
-const A = 28;
-const B = 184;
+const H = 112;
+const A = 20;
+const B = 188;
 
 /** Exemplo fictício e ilustrativo de cadência. Sem métricas e sem clientes reais. */
 const NODES: Record<Id, N> = {
-    g: { tag: 'Gatilho', title: 'Conta-alvo entra no CRM', mark: null, x: 0, y: A },
-    em: { tag: 'E-mail', title: 'Mensagem por cargo', mark: 'mail', x: 175, y: A },
-    ab: { tag: 'Condição', title: 'Abriu o e-mail?', mark: null, x: 350, y: A },
-    wa: { tag: 'WhatsApp', title: 'Mensagem curta', mark: 'wa', x: 525, y: A },
-    re: { tag: 'Condição', title: 'Respondeu?', mark: null, x: 700, y: A },
-    ag: { tag: 'Agenda', title: 'Convite na agenda', mark: null, x: 875, y: A },
-    li: { tag: 'LinkedIn', title: 'Outro ângulo', mark: 'in', x: 525, y: B },
-    ta: { tag: 'Tarefa', title: 'Ligar para o dono', mark: null, x: 700, y: B },
+    g: { tag: 'Gatilho', title: 'Conta-alvo entra no CRM', mark: null, x: 0, y: A, foot: 'Lista aprovada por você' },
+    em: { tag: 'E-mail', title: 'Mensagem por cargo', mark: 'mail', x: 175, y: A, foot: 'Escrito pelo time RH' },
+    ab: { tag: 'Condição', title: 'Abriu o e-mail?', mark: null, x: 350, y: A, foot: 'Regra desenhada com você' },
+    wa: { tag: 'WhatsApp', title: 'Mensagem curta', mark: 'wa', x: 525, y: A, foot: 'Revisado por especialista' },
+    re: { tag: 'Condição', title: 'Respondeu?', mark: null, x: 700, y: A, foot: 'A cadência pausa sozinha' },
+    ag: { tag: 'Agenda', title: 'Convite na agenda', mark: null, x: 875, y: A, foot: 'Reunião com o seu time' },
+    li: { tag: 'LinkedIn', title: 'Outro ângulo', mark: 'in', x: 525, y: B, foot: 'Escrito pelo time RH' },
+    ta: { tag: 'Tarefa', title: 'Ligar para o dono', mark: null, x: 700, y: B, foot: 'Lembrete para o seu time' },
 };
 
 interface Edge {
@@ -55,7 +56,7 @@ const EDGES: Edge[] = [
         a: 'ab',
         b: 'li',
         d: `M${NODES.ab.x + W / 2},${NODES.ab.y + H} V${mid('li') - 12} Q${NODES.ab.x + W / 2},${mid('li')} ${NODES.ab.x + W / 2 + 12},${mid('li')} H${NODES.li.x}`,
-        label: { text: 'não', x: NODES.ab.x + W / 2 + 14, y: 160 },
+        label: { text: 'não', x: NODES.ab.x + W / 2 + 14, y: 165 },
     },
     { a: 'li', b: 'ta', d: straight('li', 'ta'), wait: '1 dia' },
 ];
@@ -67,7 +68,7 @@ const PATHS: Id[][] = [
 
 const STEP_MS = 1500;
 const HOLD_MS = 2800;
-const LIT = '#00CC6A';
+const LIT = '#00853F';
 
 const MarkIcon: React.FC<{ mark: Mark; color: string }> = ({ mark, color }) => {
     if (mark === 'mail')
@@ -127,53 +128,54 @@ export const CadenceFlow: React.FC = () => {
     const card = (id: Id, extra = '', compact = false) => {
         const n = NODES[id];
         const a = active(id);
-        const color = a ? LIT : '#A3A3A3';
+        const color = a ? LIT : '#737373';
         return (
             <motion.div
                 initial={false}
-                animate={{ opacity: reached(id) ? 1 : 0.7 }}
+                animate={{ opacity: reached(id) ? 1 : 0.78 }}
                 transition={{ duration: dur, ease: EASE_PREMIUM }}
                 className={`rounded-[6px] border transition-colors duration-300 ${
                     compact ? 'px-3 py-2' : 'px-3 py-2.5 xl:px-4 xl:py-3'
-                } ${a ? 'border-[#00CC6A] bg-[#151515]' : reached(id) ? 'border-[#4A4A4A] bg-[#111111]' : 'border-[#333333] bg-[#111111]'} ${extra}`}
+                } ${a ? 'border-[#00853F] bg-[#F4FAF6]' : reached(id) ? 'border-[#A3A3A3] bg-white' : 'border-[#E5E5E5] bg-white'} ${extra}`}
             >
                 <p className="flex items-center gap-1.5 text-xs font-medium xl:text-[13px]" style={{ color }}>
                     <MarkIcon mark={n.mark} color={color} />
                     {n.tag}
                 </p>
-                <p className={`mt-1 font-semibold leading-snug ${reached(id) ? 'text-white' : 'text-ink-300'} ${compact ? 'text-[14px]' : 'text-[13px] xl:text-[16px]'}`}>
+                <p className={`mt-1 font-semibold leading-snug ${reached(id) ? 'text-ink-900' : 'text-ink-600'} ${compact ? 'text-[14px]' : 'text-[13px] xl:text-[16px]'}`}>
                     {n.title}
                 </p>
+                <p className={`mt-2 border-t border-ink-200 pt-1.5 leading-snug text-ink-500 ${compact ? 'text-[12px]' : 'text-[12px] xl:text-[13px]'}`}>{n.foot}</p>
             </motion.div>
         );
     };
 
     const chipCls = (lit: boolean) =>
-        `whitespace-nowrap rounded-full border bg-[#111111] px-2.5 py-0.5 text-[12px] transition-colors duration-300 ${
-            lit ? 'border-[#00CC6A] text-[#00CC6A]' : 'border-[#4A4A4A] text-ink-300'
+        `whitespace-nowrap rounded-full border bg-white px-2.5 py-0.5 text-[12px] transition-colors duration-300 ${
+            lit ? 'border-[#00853F] text-[#00853F]' : 'border-[#D4D4D4] text-ink-600'
         }`;
 
     const link = (text: string, lit: boolean) => (
         <div className="flex items-center gap-2 py-1 pl-5">
-            <span className={`h-3 w-px transition-colors duration-300 ${lit ? 'bg-[#00CC6A]' : 'bg-[#4A4A4A]'}`} />
-            <span className={`text-[12px] ${lit ? 'text-[#00CC6A]' : 'text-ink-300'}`}>{text}</span>
+            <span className={`h-3 w-px transition-colors duration-300 ${lit ? 'bg-[#00853F]' : 'bg-[#D4D4D4]'}`} />
+            <span className={`text-[12px] ${lit ? 'text-[#00853F]' : 'text-ink-600'}`}>{text}</span>
         </div>
     );
 
     return (
-        <div ref={ref} className="overflow-hidden rounded-md border border-ink-800 bg-[#111111]">
-            <div className="flex items-center justify-between gap-4 border-b border-ink-800 px-4 py-2.5">
-                <span className="truncate text-xs text-ink-300">Entregável: cadência de prospecção no seu CRM</span>
-                <span className="hidden text-xs text-ink-300 sm:block">exemplo ilustrativo</span>
+        <div ref={ref} className="overflow-hidden rounded-md border border-ink-200 bg-white">
+            <div className="flex items-center justify-between gap-4 border-b border-ink-200 px-4 py-2.5">
+                <span className="truncate text-xs text-ink-600">Entregável: cadência de prospecção no seu CRM</span>
+                <span className="hidden text-xs text-ink-600 sm:block">exemplo ilustrativo</span>
             </div>
 
             {/* Canvas de workflow, desktop */}
             <div className="hidden px-6 py-6 lg:block xl:px-8">
-                <div className="relative w-full" style={{ aspectRatio: '1000 / 300' }}>
-                    <svg viewBox="0 0 1000 300" className="absolute inset-0 h-full w-full" fill="none" aria-hidden="true">
+                <div className="relative w-full" style={{ aspectRatio: '1000 / 320' }}>
+                    <svg viewBox="0 0 1000 320" className="absolute inset-0 h-full w-full" fill="none" aria-hidden="true">
                         {EDGES.map((e) => (
                             <g key={e.a + e.b}>
-                                <path d={e.d} stroke="#3A3A3A" strokeWidth={1.5} />
+                                <path d={e.d} stroke="#D4D4D4" strokeWidth={1.5} />
                                 <motion.path
                                     d={e.d}
                                     stroke={LIT}
@@ -189,7 +191,7 @@ export const CadenceFlow: React.FC = () => {
                         <span
                             key={'w' + e.a + e.b}
                             className={`absolute -translate-x-1/2 -translate-y-1/2 ${chipCls(edgeLit(e))}`}
-                            style={{ left: `${(right(e.a) + NODES[e.b].x) / 2 / 10}%`, top: `${mid(e.a) / 3}%` }}
+                            style={{ left: `${(right(e.a) + NODES[e.b].x) / 2 / 10}%`, top: `${mid(e.a) / 3.2}%` }}
                         >
                             {e.wait}
                         </span>
@@ -197,8 +199,8 @@ export const CadenceFlow: React.FC = () => {
                     {EDGES.filter((e) => e.label).map((e) => (
                         <span
                             key={'l' + e.a + e.b}
-                            className={`absolute -translate-x-1/2 -translate-y-1/2 text-[12px] font-medium xl:text-[13px] ${edgeLit(e) ? 'text-[#00CC6A]' : 'text-ink-300'}`}
-                            style={{ left: `${(e.label as { x: number }).x / 10}%`, top: `${(e.label as { y: number }).y / 3}%` }}
+                            className={`absolute -translate-x-1/2 -translate-y-1/2 text-[12px] font-medium xl:text-[13px] ${edgeLit(e) ? 'text-[#00853F]' : 'text-ink-600'}`}
+                            style={{ left: `${(e.label as { x: number }).x / 10}%`, top: `${(e.label as { y: number }).y / 3.2}%` }}
                         >
                             {e.label?.text}
                         </span>
@@ -207,7 +209,7 @@ export const CadenceFlow: React.FC = () => {
                         <div
                             key={id}
                             className="absolute"
-                            style={{ left: `${NODES[id].x / 10}%`, top: `${NODES[id].y / 3}%`, width: `${W / 10}%`, height: `${H / 3}%` }}
+                            style={{ left: `${NODES[id].x / 10}%`, top: `${NODES[id].y / 3.2}%`, width: `${W / 10}%`, height: `${H / 3.2}%` }}
                         >
                             {card(id, 'h-full')}
                         </div>
@@ -224,7 +226,7 @@ export const CadenceFlow: React.FC = () => {
                 {card('ab', '', true)}
                 <div className="mt-3 grid grid-cols-2 gap-x-3">
                     <div>
-                        <p className={`mb-1.5 text-[12px] font-medium ${edgeLit(edgeOf('ab', 'wa')) ? 'text-[#00CC6A]' : 'text-ink-300'}`}>sim</p>
+                        <p className={`mb-1.5 text-[12px] font-medium ${edgeLit(edgeOf('ab', 'wa')) ? 'text-[#00853F]' : 'text-ink-600'}`}>sim</p>
                         {card('wa', '', true)}
                         {link('espera 1 dia', edgeLit(edgeOf('wa', 're')))}
                         {card('re', '', true)}
@@ -232,7 +234,7 @@ export const CadenceFlow: React.FC = () => {
                         {card('ag', '', true)}
                     </div>
                     <div>
-                        <p className={`mb-1.5 text-[12px] font-medium ${edgeLit(edgeOf('ab', 'li')) ? 'text-[#00CC6A]' : 'text-ink-300'}`}>não</p>
+                        <p className={`mb-1.5 text-[12px] font-medium ${edgeLit(edgeOf('ab', 'li')) ? 'text-[#00853F]' : 'text-ink-600'}`}>não</p>
                         {card('li', '', true)}
                         {link('espera 1 dia', edgeLit(edgeOf('li', 'ta')))}
                         {card('ta', '', true)}
