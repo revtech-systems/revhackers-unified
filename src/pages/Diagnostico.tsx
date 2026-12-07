@@ -1,9 +1,9 @@
 import PageLayout from '@/components/layout/PageLayout';
-import Section from '@/components/ui/Section';
-import { ArrowUpRight, BarChart2, Globe, TrendingUp, User } from 'lucide-react';
+import { ArrowRight, BarChart2, Globe, TrendingUp, User } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 import SEO from '@/components/shared/SEO';
-import ModernTechnicalBackground from '@/components/shared/ModernTechnicalBackground';
+import { PageHero } from '@/fnhome/components/home/v2/PageHero';
+import { FinalCtaV2 } from '@/fnhome/components/home/v2/FinalCtaV2';
 
 const DiagnosticoGateway = () => {
   const navigate = useNavigate();
@@ -12,24 +12,21 @@ const DiagnosticoGateway = () => {
     {
       id: 'growth',
       title: 'Diagnóstico 360º de Growth',
-      description: 'Avaliação completa dos canais de aquisição, retenção, tração e métricas de receita.',
-      badge: 'POPULAR',
+      description: 'Avaliação dos canais de aquisição, retenção, tração e métricas de receita.',
       icon: TrendingUp,
       path: '/score',
     },
     {
       id: 'revenue',
       title: 'Diagnóstico CRM & Revenue Ops',
-      description: 'Mapeamento de gargalos no pipeline comercial, SLA de vendas e automações com IA.',
-      badge: 'REVOPS',
+      description: 'Mapeamento de gargalos no pipeline comercial, SLA de vendas e automações.',
       icon: BarChart2,
       path: '/score-revenue',
     },
     {
       id: 'founder',
       title: 'Diagnóstico de Autoridade do Fundador',
-      description: 'Análise preditiva de presença digital, Social Selling e autoridade no LinkedIn.',
-      badge: 'FOUNDER',
+      description: 'Análise da presença digital, do Social Selling e da autoridade no LinkedIn.',
       icon: User,
       path: '/score-founder',
     },
@@ -37,7 +34,6 @@ const DiagnosticoGateway = () => {
       id: 'site',
       title: 'Diagnóstico de Site & Landing Page',
       description: 'Auditoria de taxa de conversão (CRO), velocidade, SEO e infraestrutura digital.',
-      badge: 'CRO',
       icon: Globe,
       path: '/score-site',
     },
@@ -45,67 +41,43 @@ const DiagnosticoGateway = () => {
 
   return (
     <PageLayout>
-      <SEO title="Central de Diagnósticos" description="Descubra onde estão os vazamentos na sua operação B2B com diagnósticos gratuitos de Growth, CRM, Founder e Site." canonical="https://revhackers.com.br/diagnostico" />
-      
-      <section className="bg-black pt-28 pb-12 relative overflow-hidden">
-        <ModernTechnicalBackground />
-        <div className="max-w-5xl mx-auto px-6 relative z-10 space-y-4 text-center">
-          <p className="text-[#00CC6A] text-xs font-mono font-bold tracking-widest uppercase">
-            CENTRAL DE DIAGNÓSTICOS
-          </p>
-
-          <h1 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-white tracking-tight leading-tight max-w-3xl mx-auto">
-            Diagnósticos Preditivos de <span className="text-[#00CC6A]">Maturidade Comercial.</span>
-          </h1>
-
-          <p className="text-xs md:text-sm text-zinc-400 max-w-xl mx-auto leading-relaxed">
-            Avalie a maturidade da sua operação B2B em 1 minuto. Nossa IA calcula os vazamentos e entrega seu plano de ação.
-          </p>
-        </div>
-      </section>
-
-      <section className="py-10 bg-zinc-50/50 min-h-[50vh]">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {diagnostics.map((diag) => {
+      <SEO title="Central de Diagnósticos" description="Descubra onde estão os vazamentos na sua operação B2B com diagnósticos de Growth, CRM, Founder e Site." canonical="https://revhackers.com.br/diagnostico" />
+      <PageHero
+        title={<>Descubra onde sua operação comercial <span className="text-[#00CC6A]">perde receita.</span></>}
+        sub="Escolha o diagnóstico da área que você quer avaliar."
+        cta={null}
+      />
+      <section className="bg-white py-16 md:py-24">
+        <div className="mx-auto max-w-[1216px] px-5 md:px-6">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+            {diagnostics.map((diag, i) => {
               const Icon = diag.icon;
+              const dark = i === 0 || i === 3;
               return (
-                <div
+                <button
                   key={diag.id}
+                  type="button"
                   onClick={() => navigate(diag.path)}
-                  className="group cursor-pointer bg-white border border-zinc-200/80 rounded-2xl p-6 hover:border-zinc-300 transition-all duration-300 shadow-xs hover:shadow-md flex flex-col justify-between space-y-5"
+                  className={`group relative flex min-h-[260px] flex-col justify-between overflow-hidden rounded-3xl border p-8 text-left ${dark ? 'border-white/10 bg-[#111] text-white' : 'border-black/10 bg-white text-black'}`}
                 >
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between">
-                      <div className="w-10 h-10 rounded-xl bg-zinc-950 text-white flex items-center justify-center border border-zinc-800">
-                        <Icon size={20} className="text-[#00CC6A]" />
-                      </div>
-                      <span className="text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-md bg-zinc-100 text-zinc-700 border border-zinc-200">
-                        {diag.badge}
-                      </span>
-                    </div>
-
-                    <h3 className="text-lg font-bold text-zinc-900 group-hover:text-black tracking-tight leading-snug">
-                      {diag.title}
-                    </h3>
-
-                    <p className="text-xs text-zinc-500 font-normal leading-relaxed">
-                      {diag.description}
-                    </p>
+                  {dark && <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 50% at 80% 100%, rgba(0,204,106,0.14), transparent 70%)' }} />}
+                  <div className="relative">
+                    <span className={`flex h-12 w-12 items-center justify-center rounded-xl border ${dark ? 'border-white/10 bg-black' : 'border-black/10 bg-black'}`}>
+                      <Icon size={22} className="text-[#00CC6A]" strokeWidth={1.75} />
+                    </span>
+                    <h3 className="mt-6 text-[22px] font-semibold leading-snug tracking-[-0.01em]">{diag.title}</h3>
+                    <p className={`mt-3 text-base leading-relaxed ${dark ? 'text-ink-300' : 'text-ink-600'}`}>{diag.description}</p>
                   </div>
-
-                  <div className="pt-3 border-t border-zinc-100 flex items-center justify-between text-xs font-bold text-zinc-900 group-hover:text-black">
-                    <span>Iniciar Diagnóstico Gratuito</span>
-                    <div className="w-6 h-6 rounded-lg bg-zinc-50 border border-zinc-200 flex items-center justify-center group-hover:bg-zinc-950 group-hover:text-white transition-all">
-                      <ArrowUpRight size={13} className="text-zinc-500 group-hover:text-[#00CC6A]" />
-                    </div>
-                  </div>
-                </div>
+                  <span className={`relative mt-8 inline-flex items-center gap-2 text-base font-semibold ${dark ? 'text-[#00CC6A]' : 'text-[#00853F]'}`}>
+                    Iniciar diagnóstico <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" strokeWidth={1.75} />
+                  </span>
+                </button>
               );
             })}
           </div>
         </div>
       </section>
+      <FinalCtaV2 />
     </PageLayout>
   );
 };
