@@ -39,7 +39,7 @@ const CasesFn = () => {
                             {list.map(([k, c]) => (
                                 <Link key={k} to={`/cases/${k}`} className="flex min-h-[280px] flex-col justify-between rounded-2xl border border-ink-200 p-7 transition-colors hover:border-[#00CC6A]">
                                     <div>
-                                        <div className="flex h-10 items-center"><img src={c.logo} alt={`Logo ${c.title}`} loading="lazy" className="max-h-full max-w-[140px] object-contain" /></div>
+                                        <div className="flex h-10 items-center">{c.logo ? <img src={c.logo} alt={`Logo ${c.title}`} loading="lazy" className="max-h-full max-w-[140px] object-contain" /> : null}</div>
                                         <p className="mt-6 text-xl font-semibold leading-snug text-ink-900">{c.title}</p>
                                         
                                     </div>
