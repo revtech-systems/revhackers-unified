@@ -1,267 +1,105 @@
 ---
-title: "Processo Comercial B2B: O Guia Completo para Construir uma Máquina de Vendas"
-description: "SPICED, MEDDIC, Pipeline Velocity, Forecasting: os frameworks que transformam vendas B2B de arte em ciência. O manual completo com benchmarks, processos e implementação prática para líderes de receita."
+title: "Processo de vendas B2B: etapas, como montar e como medir"
+description: "Processo de vendas B2B é a sequência de etapas que leva um contato de prospect a cliente. Veja as sete etapas, a diferença para metodologia e como medir."
 category: "Vendas"
 author: "giulliano-alves"
 date: "2026-03-14"
+updated: "2026-12-07"
 ---
 
-Todo CEO de empresa B2B já viveu o seguinte cenário: um vendedor excepcional que carrega o time inteiro nas costas. Quando esse vendedor sai, a receita despenca. A empresa depende de talentos individuais porque não tem um **processo comercial escalável**.
+Processo de vendas B2B é a sequência de etapas que uma empresa segue para levar um contato de prospect a cliente, da prospecção ao pós-venda. Ele define o que acontece em cada etapa, quem faz e o que precisa estar pronto para avançar. Um processo documentado deixa o resultado menos dependente de um vendedor específico e mais fácil de medir.
 
-**Vendas como ciência** é a construção de um processo repetível, mensurável e escalável que funciona independentemente de quem o executa. Este guia apresenta os frameworks, benchmarks e práticas que as melhores operações de vendas B2B do mundo utilizam.
+**Em resumo**
 
----
+- A Salesforce descreve sete etapas: prospecção, qualificação, apresentação, proposta, negociação, fechamento e pós-venda.
+- Processo e metodologia são coisas diferentes: o processo é próprio de cada empresa e a metodologia (SPICED, SPIN, Challenger) é uma filosofia pública que informa como conduzir as etapas, segundo a HubSpot.
+- Para medir, use poucas métricas ligadas às etapas, como a [velocidade de vendas](/blog/pipeline-velocity-acelerar-ciclo-vendas).
 
-## Vendas como Arte vs Vendas como Ciência
+Este guia é para você se:
 
-A diferença entre uma operação de vendas madura e uma imatura não está no talento dos vendedores. Está na existência de um sistema que permite que profissionais de nível médio produzam resultados consistentemente bons.
+- vende B2B e cada vendedor conduz as vendas de um jeito;
+- quer escrever o processo da empresa pela primeira vez;
+- precisa de critérios claros para saber em que etapa cada negócio está.
 
-| Dimensão | Vendas como Arte | Vendas como Ciência |
-|---|---|---|
-| Dependência | Talentos individuais | Processos documentados |
-| Previsibilidade | Imprevisível, baseada em gut feel | Previsível, baseada em dados |
-| Escalabilidade | Não escala (depende de contratar stars) | Escala com contratação e treinamento |
-| Onboarding | 6 a 12 meses para ramp-up | 2 a 4 meses com playbook |
-| Forecast | "Acho que fecha" (30% precisão) | Stage-weighted + data (60-80% precisão) |
-| Coaching | Ad hoc, baseado em feeling | Estruturado, baseado em métricas |
+## Quais são as etapas do processo de vendas?
 
-A transição de arte para ciência não elimina a criatividade ou o relacionamento. Ela cria uma base sólida sobre a qual vendedores talentosos podem performar ainda melhor.
+![As sete etapas do processo de vendas, segundo a Salesforce](/images/blog/processo-etapas.svg)
 
----
+A Salesforce descreve sete etapas:
 
-## As 7 Etapas do Processo Comercial B2B
+| Etapa | O que é |
+|---|---|
+| 1. Prospecção | Identificar e abordar potenciais clientes, transformando contatos em oportunidades |
+| 2. Qualificação | Identificar e segmentar prospects com potencial de virar clientes |
+| 3. Apresentação | Mostrar a empresa e a solução e como resolvem as dores do lead |
+| 4. Proposta | Documento com valores, prazos, funcionalidades e demais informações da solução |
+| 5. Negociação | Definir preços, prazos e condições do fechamento |
+| 6. Fechamento | Assinatura e alinhamento do que foi acordado |
+| 7. Pós-venda | Atendimento e Customer Success trabalham a fidelização |
 
-Todo processo comercial B2B pode ser decomposto em sete etapas universais. A nomenclatura pode variar entre empresas, mas a estrutura fundamental é a mesma.
+Os nomes variam entre empresas. O que importa é que cada etapa tenha um objetivo e um critério claro para o negócio avançar.
 
-| # | Etapa | Objetivo | Responsável | Saída |
-|---|---|---|---|---|
-| 1 | **Prospecção** | Identificar contas alvo e contatos | SDR | Lista qualificada de prospects |
-| 2 | **Contato** | Iniciar conversa e gerar interesse | SDR | Reunião agendada (SAL) |
-| 3 | **Discovery** | Entender necessidade profundamente | AE | SPICED documentado no CRM |
-| 4 | **Demonstração** | Demonstrar valor específico | AE | Proposta solicitada |
-| 5 | **Negociação** | Alinhar termos comerciais | AE | Contrato em revisão |
-| 6 | **Fechamento** | Obter assinatura | AE | Cliente convertido |
-| 7 | **Handoff** | Transferir para pós-vendas | AE + CS | Kickoff de onboarding agendado |
+## Como funciona cada etapa na venda B2B?
 
-Cada etapa deve ter **critérios de entrada e saída** claramente definidos. Um deal só avança para a próxima etapa quando os critérios são atendidos. Isso evita o problema comum de pipelines inflados com deals que nunca vão fechar.
+- **Prospecção.** Antes de abordar, levante dados do público-alvo: o que influencia a decisão de compra e quais as principais dores dos clientes. A Salesforce sugere partir da carteira de clientes, dos leads de marketing e das indicações. Defina antes o [ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar).
+- **Qualificação.** É uma sondagem inicial, ainda sem intenção de vender, para focar nas oportunidades mais promissoras. A reunião de discovery entende situação, dores e critérios como BANT. A Salesforce cita também a técnica SPIN: situação, problema, implicação e necessidade. Para um framework centrado no impacto no cliente, veja o [SPICED](/blog/spiced-framework-discovery-winning-by-design).
+- **Apresentação.** Personalize pela dor da persona. A demonstração prática e cases de sucesso reforçam. No fim, confirme se o lead quer seguir.
+- **Proposta.** Formaliza em documento e, se aceita, em contrato.
+- **Negociação.** A Salesforce recomenda definir antes o ponto de reserva, ou seja, as condições menos favoráveis que você aceita.
+- **Fechamento.** Repasse as informações finais e resuma o que foi acordado para não restar dúvida.
+- **Pós-venda.** Passagem para Customer Success. Veja o [playbook de renovação](/blog/playbook-renovacao-8-etapas-nrr-acima-110).
 
----
+## Processo ou metodologia?
 
-## SPICED: O Framework de Discovery que Substitui BANT
+Segundo a HubSpot, a diferença é a especificidade. O processo é uma série de passos únicos de cada organização, moldados por setor, personas, posição de mercado e estrutura. Metodologias são mais públicas e aplicáveis a várias empresas, geralmente criadas por consultorias ou fornecedores, e podem ser usadas só em partes do processo, como discovery ou demonstração.
 
-O SPICED foi criado pela Winning by Design como alternativa ao BANT (Budget, Authority, Need, Timeline), que foi projetado para vendas transacionais. O SPICED é centrado no cliente e projetado para vendas consultivas.
+A HubSpot recomenda adaptar o processo que vem junto com uma metodologia à sua realidade: quem vende pacotes de investimento não deve usar o mesmo processo de quem vende equipamento de mineração só porque adotou a mesma metodologia.
 
-### As 5 Dimensões do SPICED
+## Como montar o processo da sua empresa?
 
-| Letra | Dimensão | O que Descobrir | Pergunta-Chave |
-|---|---|---|---|
-| **S** | Situation | Contexto atual do cliente | "Me conte como funciona o processo de receita hoje." |
-| **P** | Pain | Os problemas reais (não sintomas) | "Se pudesse resolver um único problema na operação, qual seria?" |
-| **I** | Impact | O custo do problema em reais | "Quanto esse problema custa por trimestre em receita perdida?" |
-| **C** | Critical Event | O gatilho de urgência | "O que precisa acontecer até quando para ser um sucesso?" |
-| **E** | Decision | O processo de compra | "Quem mais precisa dar aprovação e quais critérios cada pessoa avalia?" |
+1. **Mapeie como a venda acontece hoje**, da primeira conversa à assinatura.
+2. **Defina etapas e critérios de entrada e saída** para cada uma.
+3. **Escolha quem faz o quê.** Quem prospecta, quem conduz o discovery, quem fecha e quem recebe o cliente depois.
+4. **Escolha uma metodologia** para as etapas em que precisa de mais disciplina, como discovery.
+5. **Registre no CRM** com campos e etapas iguais às do processo. Veja [o que é um pipeline de vendas](https://usefunnels.io/blog/o-que-e-pipeline-de-vendas-guia-completo/).
+6. **Meça e revise.** Compare a velocidade de vendas por período e [a previsão de vendas](/blog/sales-forecasting-5-modelos-previsibilidade) com o que de fato fechou.
 
-### SPICED vs BANT vs MEDDIC
+## Como medir o processo?
 
-| Critério | BANT | MEDDIC | SPICED |
-|---|---|---|---|
-| **Foco** | Qualificação rápida | Validação enterprise | Centrado no cliente |
-| **Melhor para** | Transacional, ACV < R$10k | Enterprise, ACV > R$100k | Consultivo, ACV R$10k a R$100k |
-| **Complexidade** | Baixa | Alta | Média |
-| **Tempo de Discovery** | 15 minutos | 45 a 60 minutos | 30 a 45 minutos |
-| **Saída** | Qualificado ou não | Champion validado, economic buyer mapeado | Dor quantificada, urgência identificada |
+A [velocidade de vendas](/blog/pipeline-velocity-acelerar-ciclo-vendas) reúne quatro variáveis: oportunidades, valor médio, taxa de vitória e duração do ciclo. Acompanhe também a conversão entre etapas para achar onde os negócios travam.
 
+## O que ler e fazer a seguir?
 
----
+Para continuar: veja [pipeline velocity](/blog/pipeline-velocity-acelerar-ciclo-vendas), [o framework SPICED](/blog/spiced-framework-discovery-winning-by-design) e [lead scoring](/blog/lead-scoring-crm-guia-pratico). Se preferir um material para aplicar, baixe o [Framework de Vendas por Timing](/materiais/timing-sales-playbook) ou veja todos os [materiais gratuitos](/materiais).
 
-## Pipeline Velocity: A Métrica que Conecta Toda a Operação de Vendas
+[[material:timing-sales-playbook]]
 
-Pipeline Velocity é a métrica que mede a velocidade com que a receita flui pelo pipeline. É a melhor métrica única para avaliar a saúde da operação comercial porque incorpora as quatro variáveis mais importantes.
+[[video:QmGVxAv3BYg|Funil de Vendas Poderoso: Construa um Caminho do Zero ao Sucesso para sua Equipe Comercial]]
 
-### A Fórmula
+Mais vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 
-Pipeline Velocity = (Número de Oportunidades × Win Rate × Deal Size Médio) / Sales Cycle em dias
+Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
-### As 4 Alavancas
+## Perguntas frequentes
 
-Cada componente da fórmula é uma alavanca que pode ser otimizada independentemente:
+### O que é processo de vendas B2B?
 
-| Alavanca | Como Otimizar | Impacto Esperado |
-|---|---|---|
-| **Mais Oportunidades** | Melhor ICP, multi-channel cadences, referral programs | +20% a +50% em pipeline |
-| **Maior Win Rate** | Discovery com SPICED, demo focada em dores, Mutual Action Plans | +5 a +15 pontos percentuais |
-| **Maior Deal Size** | Venda consultiva, multi-threading, pricing baseado em valor | +15% a +40% em ACV |
-| **Menor Sales Cycle** | Eliminar etapas sem valor, criar urgência com Critical Events, automação de propostas | -20% a -40% em dias |
+É a sequência de etapas que leva um contato de prospect a cliente em vendas entre empresas, com objetivo e critério de avanço definidos em cada etapa.
 
-### Benchmarks de Pipeline Velocity por ACV
+### Quantas etapas tem um processo de vendas?
 
-| ACV | Sales Cycle | Win Rate | Pipeline:Quota Ratio |
-|---|---|---|---|
-| R$5k a R$15k | 15 a 30 dias | 25% a 35% | 3x |
-| R$15k a R$50k | 30 a 60 dias | 20% a 30% | 3.5x |
-| R$50k a R$200k | 60 a 120 dias | 15% a 25% | 4x |
-| > R$200k | 90 a 180 dias | 10% a 20% | 5x |
+A Salesforce descreve sete: prospecção, qualificação, apresentação, proposta, negociação, fechamento e pós-venda. O número e os nomes mudam por empresa.
 
----
+### Qual a diferença entre processo e metodologia?
 
-## Cadence de Prospecção Outbound
+Segundo a HubSpot, o processo é específico de cada organização e a metodologia é uma filosofia mais ampla e pública que informa como conduzir o processo.
 
-A prospecção outbound é uma ciência de persistência educada. Os melhores SDRs não enviam mais emails; eles enviam emails melhores, no momento certo, pelo canal certo.
+### Preciso de um CRM?
 
-### Cadence Multicanal Recomendada
+Facilita registrar etapas, valores e datas e calcular as métricas. Dá para começar em planilha, desde que as etapas sejam as mesmas do processo.
 
-| Dia | Canal | Ação | Objetivo |
-|---|---|---|---|
-| D1 | LinkedIn | Connection request com nota personalizada (sem pitch) | Abrir relação |
-| D2 | Email | Insight relevante sobre o mercado ou setor do lead | Demonstrar expertise |
-| D3 | LinkedIn | Engajar com conteúdo do prospect (curtir, comentar) | Gerar familiaridade |
-| D5 | Email | Case study ou benchmark relevante para o segmento | Prova social |
-| D7 | Telefone | Ligação consultiva, referenciar emails anteriores | Conversa direta |
-| D10 | Email | Provocação com dado específico + CTA direto | Criar urgência |
-| D14 | Email | Breakup email ("entendo que pode não ser o momento") | Gerar reciprocidade |
+## Fontes
 
-### Benchmarks de Prospecção
-
-| Métrica | Benchmark SMB | Benchmark Mid-Market |
-|---|---|---|
-| Atividades por dia (SDR) | 80 a 120 | 40 a 60 |
-| Taxa de conexão (email) | 15% a 25% open rate | 20% a 35% open rate |
-| Taxa de resposta (email) | 3% a 8% | 5% a 12% |
-| Reuniões agendadas por semana | 8 a 15 | 4 a 8 |
-| SAL → SQL conversion | 60% a 80% | 50% a 70% |
-
----
-
-## Demo: O Framework Tell-Show-Tell
-
-A demonstração do produto é o momento mais desperdiçado no processo comercial B2B. A maioria dos AEs faz "demos de features", percorrendo funcionalidades que o prospect não pediu e não precisa.
-
-O framework Tell-Show-Tell inverte essa lógica:
-
-### Estrutura da Demo
-
-| Fase | Duração | O que Fazer | O que NÃO Fazer |
-|---|---|---|---|
-| **Tell** (Recap) | 5 min | Recapitular o discovery: dores identificadas, impacto quantificado | Não pular direto para features |
-| **Show** (Demo) | 15 a 20 min | Demonstrar APENAS as features que resolvem as dores identificadas | Não mostrar todas as telas |
-| **Tell** (Wrap) | 5 min | Recapitular o valor demonstrado, propor próximos passos com timeline | Não deixar sem next steps |
-
-O segredo da demo é que ela deve responder à pergunta: "Como exatamente vocês vão resolver o problema que eu descrevi no discovery?". Se a demo não conecta diretamente com as dores do SPICED, ela falha antes de começar.
-
----
-
-## Sales Forecasting: Os 5 Modelos de Previsão
-
-Forecasting preciso é o que separa operações de vendas maduras de operações amadoras. Uma empresa que não consegue prever receita com razoável precisão não consegue planejar contratações, investimentos ou caixa.
-
-| # | Modelo | Como Funciona | Precisão Típica |
-|---|---|---|---|
-| 1 | **Gut Feel** | "Acho que vai fechar" | ~30% |
-| 2 | **Stage-Weighted** | Probabilidade pré-definida por estágio × valor | ~50% |
-| 3 | **Historical Run Rate** | Média dos últimos 3 a 6 meses | ~55% |
-| 4 | **Bottoms-Up (AE Commit)** | Cada AE comita deals específicos com justificativa | ~60% |
-| 5 | **AI/Data-Driven** | Signals de engajamento + modelos de machine learning | 70% a 85% |
-
-### Categorias de Forecast
-
-| Categoria | Definição | Probabilidade |
-|---|---|---|
-| **Commit** | Verbal yes, contrato em revisão jurídica | 90%+ |
-| **Best Case** | Demo feita, champion ativo, próximos passos definidos | 50% a 70% |
-| **Pipeline** | Discovery completo, dor quantificada | 20% a 40% |
-| **Upside** | Early stage, reunião agendada ou em andamento | 5% a 15% |
-
-### A Regra dos 3x
-
-Pipeline qualificado deve ser, no mínimo, 3 vezes a meta de receita do período.
-
----
-
-## Estruturação do Time Comercial
-
-A decisão sobre quando e como especializar papéis no time comercial depende do estágio de crescimento da empresa.
-
-| Estágio | ARR Estimado | Estrutura Recomendada | Racional |
-|---|---|---|---|
-| Founder-led sales | < R$1M | Founder faz tudo | Aprendizado de mercado e ICP |
-| Primeiro AE | R$1M a R$3M | AE full-cycle + CS part-time | Valida processo antes de escalar |
-| Especialização inicial | R$3M a R$10M | SDR + AE + CSM dedicados | Eficiência por especialidade |
-| Escala | > R$10M | SDR (inbound + outbound) + AE + SE + CSM + AM | Escala com hierarquia |
-
-### Proporções de Time
-
-| Ratio | Benchmark | Observação |
-|---|---|---|
-| SDR para AE | 2:1 a 3:1 | SDRs geram pipeline, AEs fecham |
-| AE para CSM | 1:1 a 2:1 | Depende de complexidade do onboarding |
-| CSM para contas | 1:30 (enterprise) a 1:200 (SMB) | Depende do touch model |
-
----
-
-## Métricas Essenciais do Processo Comercial
-
-Um processo comercial sem métricas é uma caixa preta. As métricas a seguir devem ser acompanhadas semanalmente em um pipeline review estruturado.
-
-### Métricas de Atividade (Leading Indicators)
-
-| Métrica | O que Mede | Frequência de Acompanhamento |
-|---|---|---|
-| Atividades por SDR/dia | Esforço de prospecção | Diária |
-| Reuniões agendadas/semana | Output do SDR | Semanal |
-| Proposals enviadas/semana | Velocidade do AE | Semanal |
-
-### Métricas de Resultado (Lagging Indicators)
-
-| Métrica | O que Mede | Frequência de Acompanhamento |
-|---|---|---|
-| Pipeline gerado (R$) | Volume de oportunidades | Semanal |
-| Win rate | Eficiência de conversão | Mensal |
-| ACV médio | Qualidade dos deals | Mensal |
-| Sales cycle (dias) | Velocidade do processo | Mensal |
-| CAC | Custo de aquisição completo | Mensal |
-
----
-
-## Pipeline Review: A Cadência que Mantém a Máquina Funcionando
-
-O pipeline review é a reunião mais importante da operação comercial. Sem ele, deals ficam parados, forecasts são imprecisos e oportunidades são perdidas silenciosamente.
-
-### Estrutura Recomendada do Pipeline Review
-
-| Elemento | Duração | Foco |
-|---|---|---|
-| **Números da semana** | 5 min | Pipeline criado, deals movidos, deals fechados |
-| **Coverage check** | 5 min | Pipeline total vs meta (regra dos 3x) |
-| **Deal-by-deal** | 15 min | Top 5 a 10 deals: status, next steps, blockers |
-| **Stuck deals** | 5 min | Deals parados há mais de 2x o sales cycle médio |
-| **Ações da semana** | 5 min | Cada AE sai com 2 a 3 ações claras |
-
-### Frequência por Nível
-
-| Tipo de Review | Frequência | Participantes |
-|---|---|---|
-| Pipeline review (tático) | Semanal | VP Sales + AEs + SDR Lead |
-| Forecast review (estratégico) | Quinzenal | CRO + VP Sales + Heads |
-| Revenue review (executivo) | Mensal | CEO + CRO + CFO + VP Marketing |
-
----
-
-## Erros Comuns no Processo Comercial B2B
-
-1. **Pipeline inflado**: deals que nunca vão fechar ficam meses no CRM. Regra: se o deal não teve interação nos últimos 30 dias, mova para perdido.
-2. **Discovery superficial**: pular direto para a demo sem entender a dor. Resultado: win rate baixo e sales cycle longo.
-3. **Falta de Mutual Action Plan**: o AE não alinha com o prospect os próximos passos, prazos e responsáveis. O deal fica no limbo.
-4. **Single-threading**: depender de um único contato no lado do comprador. Se essa pessoa sai ou muda de prioridade, o deal morre.
-5. **Forecast por gut feel**: confiar na intuição do AE em vez de dados de engajamento e critérios objetivos.
-
----
-
-## Conclusão: Processo Antes de Talento
-
-O maior investimento que uma empresa B2B pode fazer em receita não é contratar mais vendedores. É construir um processo comercial que funciona independente de quem o executa. Quando o processo é sólido, profissionais medianos performam bem e profissionais excepcionais performam extraordinariamente.
-
-O primeiro passo é simples: documente o que seus melhores AEs fazem de diferente. A partir daí, transforme essas práticas em processos repetíveis, meça resultados e otimize continuamente.
-
----
-
-*Este artigo foi desenvolvido pela RevHackers com base nos frameworks da Winning by Design, do Sales Acceleration Formula (Mark Roberge) e na experiência prática com operações comerciais B2B no Brasil.*
+- Salesforce, [Etapas de vendas: quais são e como aplicar?](https://www.salesforce.com/br/blog/etapas-de-vendas/)
+- HubSpot, [Sales Process vs. Sales Methodology](https://blog.hubspot.com/sales/sales-process-or-sales-methodology)
+- Salesforce, [What Is Sales Velocity?](https://www.salesforce.com/blog/sales/sales-velocity/)

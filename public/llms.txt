@@ -1,0 +1,48 @@
+# RevHackers
+
+> RevHackers é uma consultoria de Revenue Operations (RevOps) e Growth B2B, com sede em São Paulo, que estrutura processo comercial, CRM, automação e dados de receita para empresas B2B. Fundador: Giulliano Alves.
+
+Site: https://revhackers.com.br
+Idioma: português do Brasil
+
+## Páginas principais
+
+- [Serviços](https://revhackers.com.br/servicos): visão geral do que a RevHackers faz.
+- [Metodologia](https://revhackers.com.br/metodologia): como a RevHackers trabalha.
+- [Diagnóstico de 30 minutos](https://revhackers.com.br/diagnostico): conversa inicial para olhar a operação comercial.
+- [Cases](https://revhackers.com.br/cases): resultados de clientes.
+- [Quem somos](https://revhackers.com.br/quem-somos): fundador e história.
+- [Materiais gratuitos](https://revhackers.com.br/materiais): guias, playbooks e frameworks.
+- [Blog](https://revhackers.com.br/blog): artigos sobre RevOps, vendas B2B, CRM, Customer Success e métricas, com fontes citadas.
+
+## Serviços
+
+- [Ecossistema CRM](https://revhackers.com.br/servicos/ecossistema-crm)
+- [Automação inteligente](https://revhackers.com.br/servicos/automacao-inteligente)
+- [Founder-led growth](https://revhackers.com.br/servicos/founder-led-growth)
+- [Tração com mídia paga](https://revhackers.com.br/servicos/tracao-midia-paga)
+- [Web conversion](https://revhackers.com.br/servicos/web-conversion)
+- [AI Operations](https://revhackers.com.br/servicos/ai-operations)
+
+## Artigos de referência
+
+- [Revenue Architecture: o que é e para que serve](https://revhackers.com.br/blog/revenue-architecture-guia-definitivo)
+- [Framework de RevOps: os quatro pilares](https://revhackers.com.br/blog/revops-framework-definitivo-revenue-operations)
+- [RevOps vs Sales Ops vs Marketing Ops](https://revhackers.com.br/blog/revops-vs-sales-ops-marketing-ops-diferenca)
+- [Pipeline velocity](https://revhackers.com.br/blog/pipeline-velocity-acelerar-ciclo-vendas)
+- [Net Revenue Retention (NRR)](https://revhackers.com.br/blog/net-revenue-retention-nrr-metrica-unicornios)
+- [CAC payback](https://revhackers.com.br/blog/cac-payback-period-metrica-startups)
+- [LTV vs CAC](https://revhackers.com.br/blog/ltv-vs-cac-calcular-otimizar-crescimento-sustentavel)
+- [SPICED: framework de discovery](https://revhackers.com.br/blog/spiced-framework-discovery-winning-by-design)
+- [Previsão de vendas: métodos](https://revhackers.com.br/blog/sales-forecasting-5-modelos-previsibilidade)
+- [Customer health score](https://revhackers.com.br/blog/customer-health-score-prever-churn)
+
+## Canais
+
+- YouTube: https://www.youtube.com/@RevHackersTV
+- LinkedIn: https://www.linkedin.com/company/revhackers
+- Fundador no LinkedIn: https://www.linkedin.com/in/giullianoalves
+
+## Sitemap
+
+https://revhackers.com.br/sitemap.xml

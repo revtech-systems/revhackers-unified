@@ -95,7 +95,8 @@ const SEO = ({
         ],
         "sameAs": [
             "https://www.linkedin.com/company/revhackers",
-            "https://www.linkedin.com/in/giullianoalves/"
+            "https://www.linkedin.com/in/giullianoalves/",
+            "https://www.youtube.com/@RevHackersTV"
         ],
         "address": {
             "@type": "PostalAddress",
@@ -209,10 +210,17 @@ const SEO = ({
         "image": image ? [image] : [],
         "datePublished": publishedTime || new Date().toISOString(),
         "dateModified": modifiedTime || publishedTime || new Date().toISOString(),
-        "author": [{
+        "author": author === "Giulliano Alves" ? [{
             "@type": "Person",
+            "@id": "https://revhackers.com.br/#giulliano",
             "name": author,
-            "url": "https://revhackers.com.br/quem-somos"
+            "url": "https://revhackers.com.br/quem-somos",
+            "sameAs": ["https://www.linkedin.com/in/giullianoalves/"]
+        }] : [{
+            "@type": "Organization",
+            "@id": "https://revhackers.com.br/#organization",
+            "name": "RevHackers",
+            "url": "https://revhackers.com.br"
         }],
         "publisher": {
             "@type": "Organization",
@@ -241,7 +249,7 @@ const SEO = ({
         },
         "speakable": {
             "@type": "SpeakableSpecification",
-            "cssSelector": ["h1", ".article-content p:first-of-type"]
+            "cssSelector": ["h1", ".post-body p:first-of-type"]
         }
     } : null;
 
