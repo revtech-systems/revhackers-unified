@@ -3,9 +3,11 @@ import App from './App.tsx'
 import './index.css'
 import { SEOProvider } from './components/shared/SEO.tsx'
 import { persistUtmParams } from './utils/utm'
+import { initAnalytics } from './utils/analytics'
 
 // Guarda os UTM da URL de entrada na sessao; os formularios Funnels leem de la.
 persistUtmParams();
+initAnalytics();
 
 // Crash Protection: Catch unhandled auth/chunk errors that might cause White Screen
 window.addEventListener('unhandledrejection', (event) => {

@@ -13,6 +13,7 @@ import NotFound from "./pages/NotFound";
 import { ErrorBoundary } from "./components/shared/ErrorBoundary";
 import { PageErrorBoundary } from "./components/shared/PageErrorBoundary";
 import ChatbotManager from "./components/shared/ChatbotManager";
+import CookieBanner from "./components/shared/CookieBanner";
 
 // ─── Loading Fallback ────────────────────────────────────────────────
 const PageLoader = () => (
@@ -67,6 +68,7 @@ const App = () => (
           <Sonner />
           <ScrollToTop />
           <ChatbotManager />
+          <CookieBanner />
           <Suspense fallback={<PageLoader />}>
             <ErrorBoundary>
               <Routes>
