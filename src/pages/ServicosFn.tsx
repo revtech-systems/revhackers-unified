@@ -82,9 +82,9 @@ const ServicosFn = () => (
                                         <p className="text-sm font-semibold text-[#00CC6A]">Frente {n + 1}</p>
                                         <h3 className="mt-1 text-2xl font-bold leading-tight tracking-tight text-white">{f.t}</h3>
                                         <p className="mt-2 text-base leading-relaxed text-ink-300">{f.d}</p>
-                                        <ul className="mt-4 flex flex-wrap gap-2">
+                                        <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-1">
                                             {f.steps.map((st) => (
-                                                <li key={st} className="rounded-full border border-white/15 px-3 py-1 text-xs text-ink-200">{st}</li>
+                                                <li key={st} className="text-sm text-ink-200">{st}</li>
                                             ))}
                                         </ul>
                                         <Link to={`/servicos/${f.slug}`} className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-white underline-offset-4 hover:underline">

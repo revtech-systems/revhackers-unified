@@ -19,7 +19,7 @@ Viralidade em B2B existe. Não é TikTok-viral. É "meu colega me mostrou essa f
 | Content loop | User cria conteúdo público | Canva, Miro | 0.2-0.5 |
 | Integration loop | Conecta com ferramentas | Zapier, Stripe | 0.1-0.3 |
 | Community loop | Members indicam members | Community-led | 0.2-0.4 |
-| Agency loop | Agência implementa para clientes | HubSpot, GHL | 0.5-1.5 |
+| Agency loop | Agência implementa para clientes | HubSpot, plataformas de CRM | 0.5-1.5 |
 
 ---
 

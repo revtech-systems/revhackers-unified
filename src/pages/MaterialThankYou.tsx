@@ -49,7 +49,7 @@ export default function MaterialThankYou() {
                     <div className="w-16 h-16 rounded-full bg-[#00CC6A]/10 border border-[#00CC6A]/20 flex items-center justify-center mb-6">
                         <CheckCircle2 className="w-8 h-8 text-[#00CC6A]" />
                     </div>
-                    <span className="text-[#00CC6A] text-xs font-semibold uppercase tracking-wider mb-4">
+                    <span className="text-[#00CC6A] text-xs font-semibold mb-4">
                         Material liberado
                     </span>
                     <h1 className="font-sans text-[2.25rem] sm:text-[2.75rem] md:text-[3.25rem] font-extrabold text-white mb-5 leading-[1.15] tracking-tight">

@@ -55,7 +55,7 @@ const MOTORES: { t: string; chips: [number, number, string][]; d: string; p: str
     { t: 'Aquisição previsível', chips: [[8,14,'Inbound'],[38,44,'Outbound'],[10,68,'Teto de CAC']] as [number, number, string][], d: 'Campanhas B2B, inbound e outbound, com teto de CAC calculado antes de investir.', p: ['Campanhas separadas por nível de consciência do lead', 'Anúncios por conta alvo, mirando as empresas que você quer fechar', 'Testes A/B e ajustes constantes de lances e públicos'] },
     { t: 'IA que filtra curiosos', chips: [[10,16,'Qualificação'],[46,40,'Reunião agendada'],[14,68,'Lead sem verba fora']] as [number, number, string][], d: 'A qualificação corta quem não tem verba e agenda só quem tem dor real. Seu vendedor fala com quem importa.', p: ['Qualificação automática dos leads que entram', 'Agendamento de reunião direto na agenda do vendedor'] },
     { t: 'Follow-up automático', chips: [[8,18,'Régua por etapa'],[42,46,'Próximo passo'],[12,70,'Lead marca na agenda']] as [number, number, string][], d: 'O sistema acompanha o lead com consistência até ele marcar na agenda, sem depender de memória.', p: ['Réguas de nutrição por etapa do funil', 'Nenhum lead fica sem próximo passo definido'] },
-    { t: 'CRM como fonte da verdade', chips: [[8,14,'Pipeline limpo'],[44,40,'Handoff'],[10,68,'Painel de receita']] as [number, number, string][], d: 'Pipeline limpo, etapas claras e motivo registrado em toda oportunidade perdida.', p: ['Higienização da base e padronização de campos', 'Passagem de bastão clara entre marketing, vendas e pós-venda', 'Painéis de receita com visão do funil de ponta a ponta'] },
+    { t: 'CRM como fonte da verdade', chips: [[8,14,'Pipeline limpo'],[44,40,'Passagem de contas'],[10,68,'Painel de receita']] as [number, number, string][], d: 'Pipeline limpo, etapas claras e motivo registrado em toda oportunidade perdida.', p: ['Higienização da base e padronização de campos', 'Passagem de bastão clara entre marketing, vendas e pós-venda', 'Painéis de receita com visão do funil de ponta a ponta'] },
 ];
 
 const ETAPAS: { t: string; d: string; r: string[] }[] = [
@@ -197,8 +197,8 @@ const Metodologia = () => {
                                 <p className="mt-4 text-base leading-relaxed text-ink-300">{e.d}</p>
                                 <div className="mt-5 border-t border-white/10 pt-4">
                                     <p className="text-sm font-semibold text-[#00CC6A]">Você recebe</p>
-                                    <ul className="mt-3 flex flex-wrap gap-2">
-                                        {e.r.map((x) => (<li key={x} className="rounded-full border border-white/15 px-3 py-1 text-xs text-white">{x}</li>))}
+                                    <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1">
+                                        {e.r.map((x) => (<li key={x} className="text-sm text-white">{x}</li>))}
                                     </ul>
                                 </div>
                             </li>

@@ -63,7 +63,7 @@ export const WeekV2 = () => {
             <Container>
                 <Reveal className="relative mx-auto max-w-[760px] text-center">
                     <Eyebrow>Como conduzimos</Eyebrow>
-                    <Heading level="section" as="h2" className="mt-4 text-inherit">Três marcos em 90 dias, com a gente ao seu lado.</Heading>
+                    <Heading level="section" as="h2" className="mt-4 text-inherit">Três marcos em 90 dias, com o Giulliano ao seu lado.</Heading>
                 </Reveal>
 
                 <div ref={ref} className="relative mt-14 md:mt-20">
@@ -89,7 +89,7 @@ export const WeekV2 = () => {
                                             <p className="text-sm font-semibold text-[#00CC6A]">Marco {i + 1}</p>
                                             <Heading level="card" as="h3" className="mt-1 text-inherit">{m.name}</Heading>
                                             <p className="mt-2 text-sm leading-relaxed text-ink-300">{m.text}</p>
-                                            <p className="mt-4 inline-flex rounded-full border border-white/15 px-3 py-1 text-xs text-white">{m.deliver}</p>
+                                            <p className="mt-4 text-sm font-medium text-white">{m.deliver}</p>
                                         </div>
                                     </div>
                                 </div>

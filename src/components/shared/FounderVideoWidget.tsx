@@ -273,7 +273,7 @@ const FounderVideoWidget = () => {
           newPills = ["📅 Prefiro já agendar em /booking"];
           setConversationalStep(2);
         } else if (lower.includes("deixar meu e-mail") || lower.includes("deixar meu email") || (lower.includes("e-mail") && lower.includes("prefiro"))) {
-          aiReply = "Perfeito! Digite seu e-mail corporativo abaixo que a gente te retorna com precisão:";
+          aiReply = "Perfeito! Digite seu e-mail corporativo abaixo que o Giulliano te retorna com precisão:";
           newPills = [];
           setConversationalStep(2);
         } else if (lower.includes("ver todos os cases") || lower.includes("site")) {
@@ -285,7 +285,7 @@ const FounderVideoWidget = () => {
           newPills = ["💻 Software B2B (1-5 pessoas)", "🏭 Indústria / Serviços (6-20 pessoas)", "🚀 Escala (+20 pessoas)"];
           setConversationalStep(1);
         } else {
-          aiReply = "Essa eu prefiro não arriscar te dar uma resposta genérica. O Giulliano consegue te responder isso direto numa sessão técnica de 30 min, sem custo, ou você pode digitar seu e-mail que a gente te retorna com precisão.";
+          aiReply = "Essa eu prefiro não arriscar te dar uma resposta genérica. O Giulliano consegue te responder isso direto numa sessão técnica de 30 min, sem custo, ou você pode digitar seu e-mail que o Giulliano te retorna com precisão.";
           newPills = ["📅 Agendar Sessão em /booking", "📩 Prefiro deixar meu e-mail"];
         }
       } else {

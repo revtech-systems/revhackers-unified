@@ -60,8 +60,7 @@ const BookingPage = () => {
         <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 70% at 50% 0%, rgba(0,204,106,0.14), rgba(0,0,0,0) 70%)' }} />
         <div className="relative mx-auto max-w-[900px] px-5 text-center md:px-6">
           {leadContext.company ? (
-            <span className="mb-5 inline-flex items-center gap-2 rounded-full border border-[#00CC6A]/30 px-3.5 py-1.5 text-sm font-semibold text-[#00CC6A]">
-              <span className="h-2 w-2 rounded-full bg-[#00CC6A]" />
+            <span className="mb-5 block text-sm font-semibold text-[#00CC6A]">
               Diagnóstico preparado para você
             </span>
           ) : null}
@@ -107,9 +106,9 @@ const BookingPage = () => {
 
               <div className="rounded-3xl border border-black/10 bg-white p-6">
                 <p className="text-sm font-semibold text-[#00853F]">Para quem é</p>
-                <ul className="mt-3 flex flex-wrap gap-2">
-                  <li className="rounded-full border border-black/15 px-3 py-1 text-sm text-black">B2B de ticket alto, já vendendo</li>
-                  <li className="rounded-full border border-black/15 px-3 py-1 text-sm text-black">Fundador ou C-level na sessão</li>
+                <ul className="mt-3 flex flex-wrap gap-x-5 gap-y-1">
+                  <li className="text-sm text-black">B2B de ticket alto, já vendendo</li>
+                  <li className="text-sm text-black">Fundador ou C-level na sessão</li>
                 </ul>
               </div>
             </div>

@@ -249,7 +249,7 @@ const Orbit: React.FC = () => {
         <Dark>
             <div className="absolute left-1/2 top-1/2 h-[170px] w-[170px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-ink-700" />
             <div className="absolute left-1/2 top-1/2 h-[290px] w-[290px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-ink-800" />
-            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-lg border border-ink-700 px-4 py-2 text-sm text-white">Conta-alvo</div>
+            <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-sm font-medium text-white">Conta-alvo</div>
             {ico.map((n, k) => (
                 <div key={n} className="absolute flex h-9 w-9 items-center justify-center rounded-full border border-ink-700 bg-[#0b0b0b]" style={{ left: pos[k].l, top: pos[k].t }}>
                     <svg viewBox="0 0 24 24" className="h-4 w-4"><path d={BRAND_ICONS[n].d} fill="rgba(255,255,255,0.75)" /></svg>

@@ -100,7 +100,7 @@ const Servicos = () => {
         <ModernTechnicalBackground />
         <div className="relative z-10 w-full max-w-5xl mx-auto px-6 flex flex-col items-center text-center space-y-6">
           <div className="inline-flex items-center gap-2 border-l-2 border-[#00CC6A] pl-3">
-            <span className="text-[#00CC6A] text-xs font-mono font-bold uppercase tracking-[0.2em]">Ecossistema de Engenharia de GTM</span>
+            <span className="text-[#00CC6A] text-xs font-bold">Ecossistema de Engenharia de GTM</span>
           </div>
 
           <h1 className="font-sans text-[2.25rem] sm:text-[3rem] md:text-[3.5rem] font-extrabold text-white leading-[1.1] tracking-tight max-w-4xl mx-auto">
@@ -131,7 +131,7 @@ const Servicos = () => {
       <section className="py-20 bg-zinc-50 text-zinc-900 border-b border-zinc-200">
         <div className="max-w-6xl mx-auto px-6 space-y-12">
           <div className="text-center space-y-3 max-w-2xl mx-auto">
-            <span className="text-[#00CC6A] text-xs font-mono font-bold tracking-widest uppercase">
+            <span className="text-[#00CC6A] text-xs font-bold">
               ARQUITETURA DE INTEGRAÇÃO
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-zinc-900 tracking-tight">
@@ -155,7 +155,7 @@ const Servicos = () => {
 
                 <div className="relative flex items-center justify-between">
                   <RevCardIcon icon={s.icon} size={20} />
-                  <span className="text-[10px] font-mono font-bold text-zinc-500 tracking-widest">
+                  <span className="text-[10px] font-bold text-zinc-500">
                     {s.step}
                   </span>
                 </div>
@@ -172,7 +172,7 @@ const Servicos = () => {
         <div className="max-w-6xl mx-auto px-6 space-y-16">
           
           <div className="max-w-3xl mx-auto text-center space-y-3">
-            <span className="text-[#00CC6A] text-xs font-mono font-bold tracking-[0.2em] uppercase">
+            <span className="text-[#00CC6A] text-xs font-bold">
               Motores de GTM Engineering
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-zinc-900 tracking-tight leading-tight">
@@ -193,13 +193,13 @@ const Servicos = () => {
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
                     <RevCardIcon icon={item.icon} size={22} />
-                    <span className="text-[10px] font-mono font-bold uppercase tracking-wider px-3 py-1 rounded-md bg-zinc-950 text-[#00CC6A] border border-zinc-800">
+                    <span className="text-[10px] font-bold px-3 py-1 rounded-md bg-zinc-950 text-[#00CC6A] border border-zinc-800">
                       {item.badge}
                     </span>
                   </div>
 
                   <div>
-                    <span className="text-xs font-mono font-bold text-zinc-400 tracking-wider block mb-1">
+                    <span className="text-xs font-bold text-zinc-400 block mb-1">
                       {item.id}
                     </span>
                     <h3 className="text-xl font-bold text-zinc-900 tracking-tight leading-snug">
@@ -218,7 +218,7 @@ const Servicos = () => {
                 <div className="space-y-4 pt-4 border-t border-zinc-100">
                   <div className="flex flex-wrap gap-1.5">
                     {item.tech.map((tech) => (
-                      <span key={tech} className="text-[10px] font-semibold text-zinc-700 uppercase bg-zinc-100 border border-zinc-200 px-2.5 py-0.5 rounded-md">
+                      <span key={tech} className="text-[10px] font-semibold text-zinc-700 bg-zinc-100 border border-zinc-200 px-2.5 py-0.5 rounded-md">
                         {tech}
                       </span>
                     ))}
@@ -226,7 +226,7 @@ const Servicos = () => {
 
                   <Link
                     to={`/servicos/${item.slug}`}
-                    className="inline-flex items-center text-xs font-bold text-zinc-900 uppercase tracking-wider hover:text-[#00CC6A] transition-colors gap-2 pt-2"
+                    className="inline-flex items-center text-xs font-bold text-zinc-900 hover:text-[#00CC6A] transition-colors gap-2 pt-2"
                   >
                     <span>Explorar Arquitetura do Motor</span>
                     <ArrowUpRight className="w-4 h-4 text-zinc-500" />
@@ -254,7 +254,7 @@ const Servicos = () => {
           </p>
 
           <div className="pt-2">
-            <Button asChild size="lg" className="bg-[#00CC6A] text-black hover:bg-[#00b35e] font-bold text-xs uppercase tracking-wider h-12 px-8 rounded-xl transition-all">
+            <Button asChild size="lg" className="bg-[#00CC6A] text-black hover:bg-[#00b35e] font-bold text-xs h-12 px-8 rounded-xl transition-all">
               <Link to="/booking">
                 Agendar Diagnóstico do Ecossistema
                 <ArrowRight className="w-4 h-4 ml-2" />

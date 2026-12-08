@@ -78,7 +78,7 @@ const rawCases: Record<string, CaseStudy> = {
  * Para voltar a exibir um número, ele precisa de fonte e liberação (campos period/source).
  */
 export const rawCasesData = rawCases;
-const NUM = /\d+([.,]\d+)?\s?(%|x\b|M\b|mil\b)|R\$|\bROI\b|\bROAS\b/i;
+const NUM = /\d+([.,]\d+)?\s?(%|x\b|M\b|mil\b)|R\$|US\$|\bROI\b|\bROAS\b|\d{1,3}(\.\d{3})+|\b\d+\s+(ingressos|visitas|reuni\w+|imobili\w+|bares|cidades|dias|matr\w+)/i;
 const clean = (t?: string) => {
   if (!t) return t;
   return t.split('\n\n').map((par) => par.split(/(?<=[.!?])\s+/).filter((x) => !NUM.test(x)).join(' ')).filter(Boolean).join('\n\n');

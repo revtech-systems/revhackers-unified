@@ -38,14 +38,6 @@ export const HeroV2: React.FC = () => {
                     </div>
                 </div>
 
-                {(<>
-                    <p className="mt-8 text-center text-[13px] text-ink-300">
-                        <span className="inline-flex items-center gap-2 rounded-full border border-white/15 px-3.5 py-1.5">
-                            <span className="h-1.5 w-1.5 rounded-full bg-[#00CC6A]" />
-                            Operação conduzida por Giulliano Alves, fundador, com agentes de IA
-                        </span>
-                    </p>
-                    </>)}
             </Container>
         </Section>
     );

@@ -23,7 +23,7 @@ const CasesSection = () => {
             viewport={{ once: true }}
             className="font-sans text-2xl sm:text-3xl md:text-4xl font-extrabold text-zinc-950 tracking-tight leading-[1.15] mb-4 text-center"
           >
-            Mais de R$ 50 milhões em pipeline gerado <span className="text-zinc-500">com redução média de 40% no CAC.</span>
+            Operações B2B que escalaram <span className="text-zinc-500">aquisição, conversão e retenção.</span>
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 16 }}
@@ -32,7 +32,7 @@ const CasesSection = () => {
             transition={{ delay: 0.08 }}
             className="text-zinc-600 text-base md:text-lg font-normal leading-relaxed max-w-2xl mx-auto text-center"
           >
-            Resultados auditados em operações B2B que escalaram aquisição, conversão e retenção.
+            Projetos de empresas B2B com quem já trabalhamos.
           </motion.p>
         </div>
 

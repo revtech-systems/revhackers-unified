@@ -223,7 +223,7 @@ export const Header = () => {
                                     <div className="pl-4 border-l border-white/[0.06] flex flex-col gap-8">
                                         {link.megaMenu.map((col, idx) => (
                                             <div key={idx}>
-                                                <span className="text-[10px] font-mono uppercase tracking-[0.08em] text-ink-500 mb-4 block font-bold">/ {col.title}</span>
+                                                <span className="text-xs text-ink-500 mb-4 block font-semibold">/ {col.title}</span>
                                                 <div className="flex flex-col gap-5">
                                                     {col.items.map((item, i) => {
                                                         const Icon = item.icon;

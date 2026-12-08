@@ -32,14 +32,21 @@ const ChatbotManager = () => {
 
     useEffect(() => {
         if (!area) return;
-        const s = document.createElement('script');
-        s.src = 'https://widgets.leadconnectorhq.com/loader.js';
-        s.setAttribute('data-resources-url', 'https://widgets.leadconnectorhq.com/chat-widget/loader.js');
-        s.setAttribute('data-widget-id', WIDGETS[area]);
-        s.setAttribute('data-rh-chat', area);
-        s.async = true;
-        document.body.appendChild(s);
-        return () => removeChatWidget();
+        // Atraso curto: rotas que redirecionam (ex.: /partners/x) nao chegam a montar um widget que depois sobra.
+        const t = window.setTimeout(() => {
+            removeChatWidget();
+            const s = document.createElement('script');
+            s.src = 'https://widgets.leadconnectorhq.com/loader.js';
+            s.setAttribute('data-resources-url', 'https://widgets.leadconnectorhq.com/chat-widget/loader.js');
+            s.setAttribute('data-widget-id', WIDGETS[area]);
+            s.setAttribute('data-rh-chat', area);
+            s.async = true;
+            document.body.appendChild(s);
+        }, 400);
+        return () => {
+            window.clearTimeout(t);
+            removeChatWidget();
+        };
     }, [area]);
 
     return null;

@@ -62,7 +62,7 @@ const CasesDetalhe = () => {
           </Link>
 
           {caseData.logo && (
-            <div className="mb-6 bg-zinc-900/80 border border-zinc-800 p-4 rounded-xl inline-flex items-center justify-center">
+            <div className="mb-6 bg-white p-4 rounded-xl inline-flex items-center justify-center">
               <img
                 src={caseData.logo}
                 alt={`${caseData.title} Logo`}
@@ -70,10 +70,6 @@ const CasesDetalhe = () => {
               />
             </div>
           )}
-
-          <span className="text-[#00CC6A] text-xs font-semibold uppercase tracking-wider mb-3">
-            {caseData.category}
-          </span>
 
           <h1 className="font-sans text-[2rem] sm:text-[2.75rem] md:text-[3.25rem] font-extrabold text-white mb-5 leading-[1.1] tracking-tight text-center max-w-3xl mx-auto">
             {caseData.title}
@@ -96,7 +92,7 @@ const CasesDetalhe = () => {
             <div className="lg:col-span-4 space-y-8 order-2 lg:order-1">
               
               <div className="bg-white border border-zinc-200/80 p-6 rounded-2xl space-y-4">
-                <h4 className="text-xs font-bold text-zinc-900 uppercase tracking-wider">Sobre o Cliente</h4>
+                <h4 className="text-xs font-bold text-zinc-900">Sobre o Cliente</h4>
                 <p className="text-sm text-zinc-600 leading-relaxed">
                   Projeto de inteligência comercial desenvolvido para <strong>{caseData.title}</strong>, focado em <strong>{caseData.category}</strong>.
                 </p>
@@ -110,14 +106,8 @@ const CasesDetalhe = () => {
 
               {caseData.techStack && caseData.techStack.length > 0 && (
                 <div className="bg-white border border-zinc-200/80 p-6 rounded-2xl space-y-3">
-                  <h4 className="text-xs font-bold text-zinc-900 uppercase tracking-wider">Tech Stack & Metodologia</h4>
-                  <div className="flex flex-wrap gap-2 pt-1">
-                    {caseData.techStack.map((tech: string) => (
-                      <span key={tech} className="bg-zinc-100 text-zinc-800 px-3 py-1 rounded-lg text-xs font-semibold border border-zinc-200/60">
-                        {tech}
-                      </span>
-                    ))}
-                  </div>
+                  <h4 className="text-xs font-bold text-zinc-900">Tech Stack & Metodologia</h4>
+                  <p className="text-sm leading-relaxed text-zinc-700">{caseData.techStack.join(", ")}</p>
                 </div>
               )}
 
@@ -164,7 +154,7 @@ const CasesDetalhe = () => {
                     {caseData.metrics.map((m: any, idx: number) => (
                       <div key={idx} className="bg-white border border-zinc-200/80 p-6 rounded-2xl shadow-xs">
                         <span className="text-2xl sm:text-3xl font-extrabold text-zinc-950 block mb-1">{m.value}</span>
-                        <span className="text-xs font-semibold text-zinc-500 uppercase tracking-wider">{m.label}</span>
+                        <span className="text-xs font-semibold text-zinc-500">{m.label}</span>
                       </div>
                     ))}
                   </div>

@@ -80,10 +80,10 @@ const Cases = () => {
         eyebrow="Cases"
         title={
           <>
-            Geramos mais de R$ 50 milhões em pipeline auditado <span className="text-[#00CC6A]">reduzindo o CAC médio em 40%.</span>
+            Operações B2B que escalaram <span className="text-[#00CC6A]">aquisição, conversão e retenção.</span>
           </>
         }
-        subtitle="Resultados reais de empresas B2B que escalaram operações com nossas arquiteturas de IA e ABM."
+        subtitle="Projetos de empresas B2B que escalaram operações com nossas arquiteturas de IA e ABM."
         searchPlaceholder="BUSCAR CASES..."
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
@@ -100,7 +100,7 @@ const Cases = () => {
           {filteredCases.length === 0 ? (
             <div className="text-center py-20 border border-dashed border-zinc-200 bg-zinc-50/30 rounded-2xl">
               <h3 className="text-base md:text-lg font-bold text-zinc-900">Nenhum case encontrado</h3>
-              <Button variant="link" className="text-black font-bold uppercase text-xxs mt-4" onClick={() => { setSearchQuery(''); setActiveCategory('Todos') }}>
+              <Button variant="link" className="text-black font-bold text-xxs mt-4" onClick={() => { setSearchQuery(''); setActiveCategory('Todos') }}>
                 Limpar filtros
               </Button>
             </div>
@@ -118,7 +118,7 @@ const Cases = () => {
                     {/* Conteúdo do Card */}
                     <div className="p-6 md:p-8 flex-1 flex flex-col bg-white">
                       <div className="flex items-center justify-between mb-3">
-                        <span className="text-zinc-500 text-xs font-semibold tracking-wider uppercase">
+                        <span className="text-zinc-500 text-xs font-semibold">
                           {study.case_category}
                         </span>
                       </div>
@@ -130,18 +130,6 @@ const Cases = () => {
                       <p className="text-zinc-500 text-xs leading-relaxed mb-6 flex-1 line-clamp-3">
                         {study.preview_description}
                       </p>
-
-                      {/* Métricas do Case (se existirem) */}
-                      {study.metrics && Array.isArray(study.metrics) && (
-                        <div className="grid grid-cols-2 gap-2 mb-6 pt-4 border-t border-zinc-100">
-                          {study.metrics.slice(0, 2).map((m: any, idx: number) => (
-                            <div key={idx} className="bg-zinc-50 border border-zinc-100 rounded-lg p-2.5">
-                              <span className="text-[10px] text-zinc-400 font-semibold block uppercase tracking-wider">{m.label}</span>
-                              <span className="text-sm font-extrabold text-zinc-950">{m.value}</span>
-                            </div>
-                          ))}
-                        </div>
-                      )}
 
                       <div className="pt-4 border-t border-zinc-100 flex items-center justify-between">
                         <span className="text-xs font-bold text-zinc-950 group-hover:text-zinc-700 transition-colors">

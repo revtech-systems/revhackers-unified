@@ -38,7 +38,7 @@ export const DiagnosticLayout = ({
      {!hideHeader && (
        <section className="bg-black py-8 md:py-12 border-b border-zinc-900 relative overflow-hidden">
          <div className="max-w-4xl mx-auto px-6 text-center space-y-2 relative z-10">
-           <p className="text-[#00CC6A] text-xs font-semibold tracking-wider uppercase">
+           <p className="text-[#00CC6A] text-xs font-semibold">
              Diagnóstico Preditivo B2B
            </p>
            <h1 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-white tracking-tight leading-tight">
