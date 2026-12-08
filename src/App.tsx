@@ -39,6 +39,7 @@ const Metodologia = lazy(() => import("./pages/Metodologia"));
 const Booking = lazy(() => import("./pages/Booking"));
 const TermosDeUso = lazy(() => import("./pages/TermosDeUso"));
 const Privacidade = lazy(() => import("./pages/Privacidade"));
+const Integracoes = lazy(() => import("./pages/Integracoes"));
 const ThankYou = lazy(() => import("./pages/ThankYou"));
 const PesquisaNPS = lazy(() => import("./pages/PesquisaNPS"));
 const ObrigadoNPS = lazy(() => import("./pages/ObrigadoNPS"));
@@ -100,6 +101,7 @@ const App = () => (
                 {/* Legal & Feedback */}
                 <Route path="/termos-de-uso" element={<TermosDeUso />} />
                 <Route path="/privacidade" element={<Privacidade />} />
+                <Route path="/integracoes" element={<Integracoes />} />
                 <Route path="/obrigado" element={<ThankYou />} />
                 <Route path="/pesquisa-nps" element={<PesquisaNPS />} />
                 <Route path="/obrigado-nps" element={<ObrigadoNPS />} />
