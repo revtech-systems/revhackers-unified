@@ -17,6 +17,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, useCallback } from 'react';
 import { GHL_EMBED_BASE, GHL_FORM_EMBED_SCRIPT } from '@/config/ghl';
 import { getPersistedUtmParams } from '@/utils/utm';
+import { formNameFromId, pushOnce } from '@/utils/dataLayer';
 
 export interface GhlFormEmbedProps {
   formId: string;
@@ -157,6 +158,12 @@ export function GhlFormEmbed({
         event.data[1] === '_ud';
 
       if (isFormSubmitted) {
+        pushOnce(`form_submit:${formId}`, {
+          event: 'form_submit',
+          form_name: formNameFromId(formId),
+          form_id: formId,
+          page_path: window.location.pathname,
+        });
         if (onSubmitted) {
           let userEmail: string | undefined;
           try {

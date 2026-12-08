@@ -18,9 +18,10 @@
  * Use minHeight >= 920 for placements that reach the form step.
  */
 
-import { useMemo } from 'react';
+import { useEffect, useMemo, useRef } from 'react';
 import { GHL_EMBED_BASE } from '@/config/ghl';
 import { getPersistedUtmParams } from '@/utils/utm';
+import { pushOnce } from '@/utils/dataLayer';
 
 export interface GhlBookingEmbedProps {
   calendarId: string;
@@ -35,6 +36,26 @@ export function GhlBookingEmbed({
   params = {},
   minHeight = 650,
 }: GhlBookingEmbedProps) {
+  const iframeRef = useRef<HTMLIFrameElement>(null);
+
+  // O widget avisa o agendamento confirmado via postMessage ["msgsndr-booking-complete", {...}].
+  useEffect(() => {
+    const allowedOrigin = new URL(GHL_EMBED_BASE).origin;
+    const onMessage = (event: MessageEvent) => {
+      if (event.origin !== allowedOrigin) return;
+      if (event.source !== iframeRef.current?.contentWindow) return;
+      if (Array.isArray(event.data) && event.data[0] === 'msgsndr-booking-complete') {
+        pushOnce(`booking_confirmed:${calendarId}`, {
+          event: 'booking_confirmed',
+          calendar_id: calendarId,
+          page_path: window.location.pathname,
+        });
+      }
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, [calendarId]);
+
   // Build the iframe src with UTM and custom params
   const iframeSrc = useMemo(() => {
     if (!calendarId) return '';
@@ -55,6 +76,7 @@ export function GhlBookingEmbed({
 
   return (
     <iframe
+      ref={iframeRef}
       id={`${calendarId}_embed`}
       src={iframeSrc}
       title={title}
