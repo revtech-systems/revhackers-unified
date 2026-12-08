@@ -26,7 +26,46 @@ function removeChatWidget() {
     document.querySelectorAll('iframe[src*="chat-widget"]').forEach((el) => el.remove());
 }
 
+const AUTO_OPEN_KEY = 'rh_chat_auto_open';
+
+// Abre o chat em silencio uma vez por visita: 8s depois de montar, ate 15 tentativas de 2s.
+function useChatAutoOpen() {
+    useEffect(() => {
+        let done = false;
+        try {
+            if (sessionStorage.getItem(AUTO_OPEN_KEY)) return;
+        } catch {
+            return;
+        }
+        let tries = 0;
+        let timer: number | undefined;
+        const attempt = () => {
+            if (done) return;
+            tries += 1;
+            const root = (document.querySelector('chat-widget') as (Element & { shadowRoot: ShadowRoot | null }) | null)?.shadowRoot;
+            const bubble = root?.querySelector('button.lc_text-widget--bubble') as HTMLButtonElement | null;
+            if (bubble) {
+                if (!root?.querySelector('.chat-pane')) bubble.click();
+                try {
+                    sessionStorage.setItem(AUTO_OPEN_KEY, '1');
+                } catch {
+                    /* sem storage */
+                }
+                done = true;
+                return;
+            }
+            if (tries < 15) timer = window.setTimeout(attempt, 2000);
+        };
+        timer = window.setTimeout(attempt, 8000);
+        return () => {
+            done = true;
+            if (timer) window.clearTimeout(timer);
+        };
+    }, []);
+}
+
 const ChatbotManager = () => {
+    useChatAutoOpen();
     const { pathname } = useLocation();
     const area = areaFor(pathname);
 
