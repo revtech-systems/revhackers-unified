@@ -32,9 +32,9 @@ export const ServicesBlock: React.FC = () => (
         <Container>
             <div className="relative overflow-hidden rounded-3xl bg-black px-6 py-12 text-white md:px-14 md:py-16">
                 <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(70% 80% at 100% 0%, rgba(0,204,106,0.30) 0%, rgba(0,204,106,0.06) 45%, transparent 70%), radial-gradient(50% 60% at 0% 100%, rgba(0,204,106,0.14) 0%, transparent 70%)' }} />
-                <Reveal className="relative mx-auto max-w-[820px] text-center">
+                <Reveal className="relative max-w-[820px]">
                     <Eyebrow>Operação feita para você</Eyebrow>
-                    <Heading level="section" as="h2" className="mt-4 text-inherit">
+                    <Heading level="section" as="h2" className="text-left text-inherit">
                         <RhWordmark dark /> dentro da sua operação de ABM, com agentes de IA.
                     </Heading>
                     <p className="mt-4 text-lg text-ink-300">Estratégia, execução e rotina semanal no seu CRM, conduzidas pelo fundador com agentes de IA e com a sua aprovação.</p>
@@ -71,13 +71,12 @@ export const ChallengesGrid: React.FC = () => (
         <Container>
             <div className="relative overflow-hidden rounded-3xl bg-black px-6 py-12 text-white md:px-14 md:py-16">
                 <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 70% at 0% 0%, rgba(0,204,106,0.26) 0%, transparent 65%), radial-gradient(40% 50% at 100% 100%, rgba(0,204,106,0.12) 0%, transparent 70%)' }} />
-                <Reveal className="relative mx-auto max-w-[760px] text-center">
-                    <Heading level="section" as="h2" className="text-inherit">O que você pode nos confiar.</Heading>
+                <Reveal className="relative max-w-[760px]">
+                    <Heading level="section" as="h2" className="text-left text-inherit">O que você pode nos confiar.</Heading>
                 </Reveal>
                 <div className="relative mt-10 grid gap-x-12 md:grid-cols-3">
-                    {FEATURE_GRID.slice(0, 6).map((f, i) => (
-                        <div key={f.id} className="border-t border-white/15 py-7">
-                            <p className="text-sm font-semibold text-[#00CC6A]">{String(i + 1).padStart(2, '0')}</p>
+                    {FEATURE_GRID.slice(0, 6).map((f) => (
+                        <div key={f.id} className="py-5">
                             <h3 className="mt-2 text-xl font-semibold">{f.title}</h3>
                             <p className="mt-2 text-base leading-relaxed text-ink-300">{f.description}</p>
                         </div>
@@ -95,7 +94,7 @@ export const CasesRow: React.FC = () => (
     <Section tone="light">
         <Container>
             <Reveal className="flex flex-wrap items-end justify-between gap-4">
-                <Heading level="section" as="h2" className="max-w-[640px] text-inherit">Como empresas conduzem ABM com a <RhWordmark />.</Heading>
+                <Heading level="section" as="h2" className="text-left max-w-[640px] text-inherit">Como empresas conduzem ABM com a <RhWordmark />.</Heading>
                 <Link to="/cases" className="text-base font-semibold text-ink-900 underline-offset-4 hover:underline">Ver todos os cases</Link>
             </Reveal>
             <div className="mt-10 grid gap-6 md:grid-cols-3">

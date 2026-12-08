@@ -128,8 +128,7 @@ const Metodologia = () => {
                     <div className="relative overflow-hidden rounded-3xl bg-black px-5 py-14 text-white md:px-10 md:py-20">
                         <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: "radial-gradient(55% 50% at 80% 100%, rgba(0,204,106,0.16) 0%, transparent 70%), radial-gradient(40% 40% at 0% 0%, rgba(0,204,106,0.08) 0%, transparent 70%)" }} />
                         <div className="relative">
-                            <div className="mx-auto max-w-[760px] text-center">
-<span className="block text-sm font-semibold text-[#00CC6A]">Princípios</span>
+                            <div className="max-w-[760px]">
 <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] md:text-[48px]">Quatro regras que guiam toda implementação.</h2>
 </div>
                             <div className="mt-12 grid gap-4 md:mt-16 md:grid-cols-2 lg:grid-cols-4">
@@ -151,7 +150,6 @@ const Metodologia = () => {
             <section className="bg-zinc-50 py-16 md:py-24">
                 <div className="mx-auto grid max-w-[1216px] gap-10 px-5 md:px-6 lg:grid-cols-[5fr_7fr] lg:gap-16">
                     <div className="lg:sticky lg:top-40 lg:self-start">
-                        <span className="block text-sm font-semibold text-[#00853F]">Os motores</span>
                         <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] text-black md:text-[48px]">A engenharia da venda.</h2>
                         <p className="mt-5 max-w-[440px] text-lg leading-relaxed text-ink-600">Não vendemos horas de consultoria. Montamos estes quatro motores na sua operação.</p>
                         <Link to="/booking" className="mt-8 inline-flex h-12 items-center rounded-lg bg-[#00CC6A] px-6 text-sm font-semibold text-black">Agendar diagnóstico de 30 minutos<ArrowRight className="ml-2 h-4 w-4" strokeWidth={1.75} /></Link>
@@ -183,7 +181,6 @@ const Metodologia = () => {
                 <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: "radial-gradient(55% 50% at 80% 100%, rgba(0,204,106,0.16) 0%, transparent 70%), radial-gradient(40% 40% at 0% 0%, rgba(0,204,106,0.08) 0%, transparent 70%)" }} />
                 <div className="relative mx-auto grid max-w-[1216px] gap-10 px-5 md:px-6 lg:grid-cols-[7fr_5fr] lg:gap-16">
                     <div className="lg:order-2 lg:sticky lg:top-40 lg:self-start">
-                        <span className="block text-sm font-semibold text-[#00CC6A]">Ciclo de implementação</span>
                         <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] md:text-[48px]">O que fazemos e o que você recebe em cada etapa.</h2>
                         <p className="mt-5 max-w-[440px] text-lg leading-relaxed text-ink-300">O ciclo inicial dura 90 dias, em quatro etapas.</p>
                     </div>
@@ -209,8 +206,7 @@ const Metodologia = () => {
 
             <section className="bg-white py-16 md:py-24">
                 <div className="mx-auto max-w-[1216px] px-5 md:px-6">
-                    <div className="mx-auto max-w-[760px] text-center">
-<span className="block text-sm font-semibold text-[#00853F]">Na rotina</span>
+                    <div className="max-w-[760px]">
 <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] md:text-[48px] text-black">Agentes de IA executam. O fundador conduz.</h2>
 <p className="mt-4 text-lg leading-relaxed text-ink-600">A operação é conduzida pelo Giulliano Alves, fundador, com agentes de IA cuidando da rotina.</p>
 </div>
@@ -234,8 +230,7 @@ const Metodologia = () => {
 
             <section className="bg-zinc-50 py-16 md:py-24">
                 <div className="mx-auto max-w-[1216px] px-5 md:px-6">
-                    <div className="mx-auto max-w-[760px] text-center">
-<span className="block text-sm font-semibold text-[#00853F]">O que muda</span>
+                    <div className="max-w-[760px]">
 <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] md:text-[48px] text-black">Da operação no improviso à receita com processo.</h2>
 </div>
                     <div className="mt-12 grid gap-4 md:mt-16 md:grid-cols-2">
@@ -258,8 +253,7 @@ const Metodologia = () => {
 
             <section className="bg-white py-16 md:py-24">
                 <div className="mx-auto max-w-[800px] px-5 md:px-6">
-                    <div className="mx-auto max-w-[760px] text-center">
-<span className="block text-sm font-semibold text-[#00853F]">Objeções comuns</span>
+                    <div className="max-w-[760px]">
 <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] md:text-[48px] text-black">Respostas diretas antes de você decidir.</h2>
 </div>
                     <div className="mt-12 flex flex-col gap-3">

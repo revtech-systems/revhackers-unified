@@ -377,3 +377,6 @@
     letter-spacing: -0.02em;
   }
 }
+
+/* Sem brilhos verdes em cards e seções (hero e CTA final mantêm o gradiente discreto). */
+main [style*="radial-gradient"]:not(.keep-glow):not(.keep-glow *) { background-image: none !important; }

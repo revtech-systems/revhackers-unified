@@ -14,7 +14,7 @@ const PostListItem = ({ post, featured = false }: PostListItemProps) => {
 
   return (
     <article className={cn('group relative flex h-full flex-col rounded-3xl border border-black/10 bg-white p-6 transition-colors hover:border-black/30 md:p-7', featured && 'md:col-span-2 lg:col-span-3 md:p-10')}>
-      <p className="text-sm font-medium text-[#00995a]">{post.category}</p>
+      <p className="text-sm font-medium text-ink-500">{post.category}</p>
       <h2 className={cn('mt-3 font-bold tracking-tight text-black', featured ? 'text-[28px] leading-tight md:text-[40px]' : 'text-[21px] leading-snug')}>
         <Link to={'/blog/' + post.slug} className="after:absolute after:inset-0">
           {post.title}

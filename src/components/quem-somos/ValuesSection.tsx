@@ -36,8 +36,7 @@ const ValuesSection = () => {
   return (
     <section className="bg-white py-16 md:py-24">
       <div className="mx-auto max-w-[1216px] px-5 md:px-6">
-        <div className="mx-auto max-w-[760px] text-center">
-          <span className="block text-sm font-semibold text-[#00853F]">Princípios</span>
+        <div className="max-w-[760px]">
           <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">O que guia a nossa atuação.</h2>
         </div>
         <div className="mt-12 grid gap-4 md:mt-16 md:grid-cols-2 lg:grid-cols-3">

@@ -67,7 +67,7 @@ const Blog = () => {
       <section className="bg-white pb-24 pt-10 md:pt-14">
         <div className="mx-auto max-w-[1216px] px-5 md:px-6">
         <div className="flex flex-col gap-4 pb-8 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex flex-wrap gap-2">
+          <div className="flex flex-wrap gap-x-6 gap-y-1">
             {['', ...categories].map((name) => {
               const active = category === name;
               return (
@@ -77,8 +77,8 @@ const Blog = () => {
                   aria-pressed={active}
                   onClick={() => update({ categoria: name, pagina: '' })}
                   className={cn(
-                    'rounded-full border px-4 py-2 text-sm transition-colors',
-                    active ? 'border-[#00CC6A] bg-[#00CC6A]/10 text-black' : 'border-black/10 text-ink-600 hover:border-black/30 hover:text-black',
+                    'border-b-2 px-1 py-2 text-base transition-colors',
+                    active ? 'border-[#00CC6A] font-semibold text-black' : 'border-transparent text-ink-500 hover:text-black',
                   )}
                 >
                   {name || 'Todos'}
@@ -92,7 +92,7 @@ const Blog = () => {
             placeholder="Buscar artigos"
             value={query}
             onChange={(event) => update({ q: event.target.value, pagina: '' })}
-            className="h-11 w-full rounded-full border border-black/10 bg-white px-5 text-sm text-black outline-none placeholder:text-ink-400 focus:border-black/40 lg:w-64"
+            className="h-11 w-full rounded-lg border border-black/10 bg-white px-4 text-sm text-black outline-none placeholder:text-ink-400 focus:border-black/40 lg:w-64"
           />
         </div>
 

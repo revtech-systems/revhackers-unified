@@ -160,9 +160,9 @@ export const JourneyBlock: React.FC<{ afterCadence?: React.ReactNode }> = ({ aft
             <section className="relative overflow-clip bg-black py-16 text-white md:py-24">
                 <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 45% at 50% 35%, rgba(0,204,106,0.12) 0%, transparent 70%)' }} />
                 <Container>
-                    <Reveal className="relative mx-auto max-w-[760px] text-center">
+                    <Reveal className="relative max-w-[760px]">
                         <Eyebrow>Cadência de automação</Eyebrow>
-                        <Heading level="section" as="h2" className="mt-4 text-inherit">Uma cadência que conversa por todos os canais.</Heading>
+                        <Heading level="section" as="h2" className="text-left text-inherit">Uma cadência que conversa por todos os canais.</Heading>
                     </Reveal>
                     <div className="relative mt-12"><Cadence /></div>
                 </Container>
@@ -171,17 +171,16 @@ export const JourneyBlock: React.FC<{ afterCadence?: React.ReactNode }> = ({ aft
 
             <Section tone="light">
                 <Container>
-                    <div>
-                        <Reveal className="mx-auto max-w-[760px] text-center">
-                            <Eyebrow>O que entregamos</Eyebrow>
-                            <Heading level="section" as="h2" className="mt-4 text-inherit">Cuidamos da jornada até a reunião. Você fecha.</Heading>
+                    <div className="grid gap-10 md:grid-cols-[5fr_7fr] md:gap-20">
+                        <Reveal className="md:sticky md:top-32 md:self-start">
+                            <Heading level="section" as="h2" className="text-left text-inherit">Cuidamos da jornada até a reunião. Você fecha.</Heading>
                         </Reveal>
-                        <ul className="mx-auto mt-10 max-w-[860px]">
+                        <ul className="space-y-10">
                             {DELIVER.map((x) => (
                                 <li key={x.t}>
-                                    <Link to={x.to} className="group flex items-start justify-between gap-4 border-t border-ink-200 py-6 transition-colors hover:text-[#00A858]">
-                                        <span><span className="block text-xl font-semibold text-ink-900 group-hover:text-inherit">{x.t}</span><span className="mt-1 block text-base text-ink-500">{x.d}</span></span>
-                                        <ArrowRight className="mt-1 h-4 w-4 shrink-0 text-ink-400 transition-transform group-hover:translate-x-1" strokeWidth={1.75} />
+                                    <Link to={x.to} className="group block">
+                                        <span className="block text-2xl font-semibold tracking-tight text-ink-900 underline decoration-transparent decoration-2 underline-offset-8 transition-colors group-hover:decoration-[#00CC6A] md:text-3xl">{x.t}</span>
+                                        <span className="mt-3 block max-w-[520px] text-base leading-relaxed text-ink-500">{x.d}</span>
                                     </Link>
                                 </li>
                             ))}
@@ -193,9 +192,9 @@ export const JourneyBlock: React.FC<{ afterCadence?: React.ReactNode }> = ({ aft
             <section ref={jref} className="bg-[#f3f3f0] py-16 md:h-[340vh] md:py-0">
                 <div className="md:sticky md:top-[88px] md:flex md:h-[calc(100vh-88px)] md:items-center">
                 <Container>
-                    <Reveal className="mx-auto max-w-[760px] text-center">
+                    <Reveal className="max-w-[760px]">
                         <Eyebrow>Jornada até a reunião</Eyebrow>
-                        <Heading level="section" as="h2" className="mt-4 text-inherit">Do primeiro contato à reunião com o decisor.</Heading>
+                        <Heading level="section" as="h2" className="text-left text-inherit">Do primeiro contato à reunião com o decisor.</Heading>
                     </Reveal>
                     <div className="mt-10 grid gap-10 md:grid-cols-2 md:gap-14">
                         <div className="flex flex-col gap-3">

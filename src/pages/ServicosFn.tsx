@@ -67,9 +67,9 @@ const ServicosFn = () => (
 
             <Section tone="light">
                 <Container>
-                    <Reveal className="mx-auto max-w-[760px] text-center">
+                    <Reveal className="max-w-[760px]">
                         <Eyebrow>O que fazemos</Eyebrow>
-                        <Heading level="section" as="h2" className="mt-4 text-inherit">Cada frente com passos claros.</Heading>
+                        <Heading level="section" as="h2" className="text-left mt-4 text-inherit">Cada frente com passos claros.</Heading>
                     </Reveal>
                     <div className="mt-12 grid gap-5 md:mt-16 md:grid-cols-2 md:gap-6">
                         {FRENTES.map((f, n) => (

@@ -88,7 +88,7 @@ export const IntegrationsFlowV2 = () => {
                                             )}
                                             <div className="rounded-md border border-ink-100 bg-canvas p-5 transition-colors hover:border-ink-900">
                                                 <div className="mb-2 flex items-center justify-between gap-3">
-                                                    <span className="rounded-[4px] bg-ink-50 px-2 py-0.5 font-mono text-xs font-semibold text-ink-600">
+                                                    <span className="text-xs font-semibold text-ink-500">
                                                         {item.cat}
                                                     </span>
                                                     <CheckCircle2 className="h-4 w-4 shrink-0 text-[#00853F]" strokeWidth={1.75} aria-hidden="true" />

@@ -78,14 +78,14 @@ const Materiais = () => {
       <section className="bg-white pb-20 pt-10 md:pt-14">
         <div className="mx-auto max-w-[1216px] px-5 md:px-6">
           <div className="flex flex-col gap-4 pb-8 lg:flex-row lg:items-center lg:justify-between">
-            <div className="flex flex-wrap gap-2">
+            <div className="flex flex-wrap gap-x-6 gap-y-1">
               {categories.map((c) => (
                 <button
                   key={c}
                   type="button"
                   aria-pressed={activeCategory === c}
                   onClick={() => setActiveCategory(c)}
-                  className={`rounded-full border px-4 py-2 text-sm transition-colors ${activeCategory === c ? 'border-[#00CC6A] bg-[#00CC6A]/10 text-black' : 'border-black/10 text-ink-600 hover:border-black/30 hover:text-black'}`}
+                  className={`border-b-2 px-1 py-2 text-base transition-colors ${activeCategory === c ? 'border-[#00CC6A] font-semibold text-black' : 'border-transparent text-ink-500 hover:text-black'}`}
                 >
                   {c}
                 </button>
@@ -97,7 +97,7 @@ const Materiais = () => {
               placeholder="Buscar materiais"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              className="h-11 w-full rounded-full border border-black/10 bg-white px-5 text-sm text-black outline-none placeholder:text-ink-400 focus:border-black/40 lg:w-64"
+              className="h-11 w-full rounded-lg border border-black/10 bg-white px-4 text-sm text-black outline-none placeholder:text-ink-400 focus:border-black/40 lg:w-64"
             />
           </div>
 
@@ -120,7 +120,7 @@ const Materiais = () => {
                     className="group flex h-full flex-col rounded-3xl border border-black/10 bg-white p-6 transition-colors hover:border-black/30 md:p-7"
                     aria-label={`${title}: acessar material`}
                   >
-                    <p className="text-sm font-medium text-[#00995a]">{material.type || 'Material'}</p>
+                    <p className="text-sm font-medium text-ink-500">{material.type || 'Material'}</p>
                     <h3
                       className="mt-3 text-[21px] font-bold leading-snug tracking-tight text-black"
                       dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(removeEmojis(title)) }}

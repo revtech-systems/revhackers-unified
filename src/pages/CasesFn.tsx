@@ -29,10 +29,10 @@ const CasesFn = () => {
                 />
                 <Section tone="light">
                     <Container>
-                        <div role="tablist" aria-label="Filtrar por categoria" className="flex gap-2 overflow-x-auto pb-1">
+                        <div role="tablist" aria-label="Filtrar por categoria" className="flex gap-6 overflow-x-auto pb-1">
                             {cats.map((c) => (
                                 <button key={c} role="tab" aria-selected={c === cat} onClick={() => setCat(c)}
-                                    className={`shrink-0 rounded-full border px-4 py-2 text-sm transition-colors ${c === cat ? 'border-[#00CC6A] text-ink-900 font-semibold' : 'border-ink-200 text-ink-600 hover:text-ink-900'}`}>{c}</button>
+                                    className={`shrink-0 border-b-2 px-1 py-2 text-base transition-colors ${c === cat ? 'border-[#00CC6A] text-ink-900 font-semibold' : 'border-transparent text-ink-500 hover:text-ink-900'}`}>{c}</button>
                             ))}
                         </div>
                         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

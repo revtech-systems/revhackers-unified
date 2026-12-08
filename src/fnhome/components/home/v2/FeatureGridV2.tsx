@@ -9,9 +9,9 @@ import { FEATURE_GRID } from './FeatureGridV2.data';
 export const FeatureGridV2: React.FC = () => (
   <Section tone="muted" id="features-grid">
     <Container>
-      <Reveal className="mx-auto max-w-[760px] text-center">
+      <Reveal className="max-w-[760px]">
         <Eyebrow>O que instalamos para você</Eyebrow>
-        <Heading level="section" as="h2" className="mt-4">
+        <Heading level="section" as="h2" className="text-left">
           A engenharia de receita, peça por peça.
         </Heading>
       </Reveal>

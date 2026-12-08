@@ -20,7 +20,7 @@ export const FinalCtaV2 = () => {
     const cases = casesData as Record<string, { title: string; logo: string }>;
 
     return (
-        <Section tone="dark" className="py-24 md:py-32" style={{ backgroundImage: 'radial-gradient(60% 70% at 85% 0%, rgba(0,204,106,0.16), transparent 70%)' }}>
+        <Section tone="dark" className="keep-glow py-24 md:py-32" style={{ backgroundImage: 'radial-gradient(60% 70% at 85% 0%, rgba(0,204,106,0.16), transparent 70%)' }}>
             <Container>
                 <Reveal>
                     <div className="grid items-center gap-12 lg:grid-cols-2">

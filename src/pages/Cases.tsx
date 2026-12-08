@@ -84,7 +84,7 @@ const Cases = () => {
           </>
         }
         subtitle="Projetos de empresas B2B que escalaram operações com nossas arquiteturas de IA e ABM."
-        searchPlaceholder="BUSCAR CASES..."
+        searchPlaceholder="Buscar cases"
         searchQuery={searchQuery}
         onSearchChange={setSearchQuery}
         categories={categories}

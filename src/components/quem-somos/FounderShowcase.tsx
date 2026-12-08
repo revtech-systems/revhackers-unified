@@ -7,9 +7,8 @@ export const FounderShowcase = () => (
   <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
     <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(50% 60% at 0% 100%, rgba(0,204,106,0.12), transparent 70%)' }} />
     <div className="relative mx-auto max-w-[1216px] px-5 md:px-6">
-      <div className="mx-auto max-w-[760px] text-center">
-        <span className="block text-sm font-semibold text-[#00CC6A]">Quem conduz</span>
-        <h2 className={`mt-4 ${SEC_H}`}>Giulliano Alves, fundador, com agentes de IA.</h2>
+      <div className="max-w-[760px]">
+        <h2 className={SEC_H}>Giulliano Alves, fundador, com agentes de IA.</h2>
         <p className="mt-5 text-lg leading-relaxed text-ink-300">A operação é conduzida pelo fundador, com agentes de IA executando a rotina.</p>
       </div>
       <div className="mt-12 grid items-center gap-8 rounded-3xl border border-white/10 bg-white/[0.03] p-5 md:mt-16 md:p-8 lg:grid-cols-[5fr_7fr] lg:gap-12">
