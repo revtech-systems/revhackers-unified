@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const distDir = path.resolve(__dirname, '../dist');
+const root = path.resolve(__dirname, '..');
 
 const pages = [
   {
@@ -75,6 +76,75 @@ function renderHtml(baseHtml, { title, description, canonical, image }) {
   return html;
 }
 
+
+// Pré-render do corpo do artigo e do JSON-LD no HTML estático (para crawlers sem JS).
+// O React substitui #root ao montar; os scripts estáticos são removidos no mount (data-prerender).
+const inline = (t) =>
+  esc(t)
+    .replace(/!\[([^\]]*)\]\(([^)]+)\)/g, '<img alt="$1" src="$2" />')
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+function mdToHtml(md) {
+  const lines = md.split('\n');
+  const out = [];
+  let list = null, table = null, para = [];
+  const flushPara = () => { if (para.length) { out.push(`<p>${inline(para.join(' '))}</p>`); para = []; } };
+  const flushList = () => { if (list) { out.push(`<${list.tag}>${list.items.map((i) => `<li>${inline(i)}</li>`).join('')}</${list.tag}>`); list = null; } };
+  const flushTable = () => {
+    if (table) {
+      const [head, ...rows] = table;
+      out.push(`<table><thead><tr>${head.map((c) => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`);
+      table = null;
+    }
+  };
+  for (const raw of lines) {
+    const line = raw.trimEnd();
+    if (/^\[\[(material|video):/.test(line.trim())) continue;
+    if (/^\|/.test(line)) {
+      flushPara(); flushList();
+      if (/^\|\s*:?-{2,}/.test(line)) continue;
+      (table ||= []).push(line.replace(/^\||\|$/g, '').split('|').map((c) => c.trim()));
+      continue;
+    }
+    flushTable();
+    let m;
+    if ((m = line.match(/^(#{2,3})\s+(.*)$/))) { flushPara(); flushList(); out.push(`<h${m[1].length}>${inline(m[2])}</h${m[1].length}>`); continue; }
+    if ((m = line.match(/^\s*[-*]\s+(.*)$/))) { flushPara(); if (!list || list.tag !== 'ul') { flushList(); list = { tag: 'ul', items: [] }; } list.items.push(m[1]); continue; }
+    if ((m = line.match(/^\s*\d+\.\s+(.*)$/))) { flushPara(); if (!list || list.tag !== 'ol') { flushList(); list = { tag: 'ol', items: [] }; } list.items.push(m[1]); continue; }
+    if (!line.trim()) { flushPara(); flushList(); continue; }
+    flushList(); para.push(line.trim());
+  }
+  flushPara(); flushList(); flushTable();
+  return out.join('\n');
+}
+const plain = (t) => t.replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '').trim();
+function faqFrom(md) {
+  const sec = md.split(/^## Perguntas frequentes\s*$/m)[1];
+  if (!sec) return [];
+  const body = sec.split(/^## /m)[0];
+  return [...body.matchAll(/^### (.+)\n+([\s\S]*?)(?=^### |$(?![\s\S]))/gm)].map((m) => ({ q: plain(m[1]), a: plain(m[2].trim().replace(/\n+/g, ' ')) })).filter((x) => x.q && x.a);
+}
+function prerenderPost(html, post, md) {
+  const body = md.replace(/^---[\s\S]*?---\s*/, '');
+  const url = `${SITE}/blog/${post.slug}`;
+  const isG = (post.author || '').toLowerCase().includes('giulliano');
+  const article = {
+    '@context': 'https://schema.org', '@type': 'BlogPosting', headline: post.title, description: post.description,
+    datePublished: post.date, dateModified: (md.match(/^updated:\s*"?([\d-]+)/m) || [])[1] || post.updated || post.date, mainEntityOfPage: url, inLanguage: 'pt-BR',
+    author: isG ? { '@type': 'Person', '@id': `${SITE}/#giulliano`, name: 'Giulliano Alves' } : { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'RevHackers' },
+    publisher: { '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'RevHackers' },
+  };
+  const ld = [article];
+  const faq = faqFrom(body);
+  if (faq.length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) });
+  const scripts = ld.map((o) => `<script type="application/ld+json" data-prerender="1">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`).join('\n');
+  const visuallyHidden = 'position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap';
+  const content = `<div id="prerender" style="${visuallyHidden}"><article><h1>${esc(post.title)}</h1>\n${mdToHtml(body)}</article></div>`;
+  let out = html.replace('</head>', () => `${scripts}\n</head>`);
+  out = out.replace('<div id="root"></div>', () => `<div id="root">${content}</div>`);
+  return out;
+}
+
 function generatePageHtml() {
   const indexPath = path.join(distDir, 'index.html');
   if (!fs.existsSync(indexPath)) {
@@ -122,7 +192,9 @@ function generatePageHtml() {
       canonical: `${SITE}/blog/${post.slug}`,
       image: post.cover ? SITE + post.cover : `${SITE}/og/home.png`,
     });
-    fs.writeFileSync(path.join(blogDir, `${post.slug}.html`), html, 'utf-8');
+    const mdPath = path.join(root, 'src', 'content', 'blog', `${post.slug}.md`);
+    const finalHtml = fs.existsSync(mdPath) ? prerenderPost(html, post, fs.readFileSync(mdPath, 'utf-8')) : html;
+    fs.writeFileSync(path.join(blogDir, `${post.slug}.html`), finalHtml, 'utf-8');
   }
   console.log(`✅ Generated pre-rendered OG HTML for ${posts.length} blog posts`);
 

@@ -36,6 +36,7 @@ function mountApp() {
     if (!rootElement) return;
 
     try {
+        document.querySelectorAll('script[data-prerender]').forEach((el) => el.remove());
         const root = createRoot(rootElement);
         root.render(
             <SEOProvider>
