@@ -1,82 +1,86 @@
 ---
-title: "Health Score Framework: Como Medir a Saúde do Cliente em Tempo Real"
-description: "Health Score é o GPS do Customer Success. Sem ele, você dirige às cegas. Com ele, sabe exatamente quais clientes precisam de atenção e quais estão prontos para upsell."
+title: "Health score por segmento: o que medir em cada tipo de cliente"
+description: "Um health score único não funciona para todos. Veja as categorias de métricas, como segmentar por estágio e como ligar alertas e playbooks, segundo a Gainsight."
 category: "Customer Success"
 author: "giulliano-alves"
-date: "2026-02-16"
+date: "2026-01-12"
+updated: "2026-12-07"
 ---
 
-Você sabe quais dos seus clientes estão prestes a cancelar? E quais estão prontos para expandir? Sem Health Score, a resposta é feeling. Com Health Score, é dado.
+**Em resumo**
 
-Este framework combina 6 dimensões de saúde do cliente para criar um score que prevê churn e identifica oportunidades de expansão, em tempo real.
+- A Gainsight recomenda de 4 a 6 sinais que se correlacionam com sucesso ou risco, e refinar o modelo conforme ele prevê renovação e churn.
+- Um score único não funciona: a definição de "saudável" muda por estágio e por modelo de atendimento.
+- O score só ajuda se disparar uma ação: alertas e playbooks ligados a cada mudança de faixa.
 
----
+Este guia é para você se:
 
-## As 6 Dimensões do Health Score
+- já tem um health score e ele trata clientes pequenos e grandes do mesmo jeito;
+- quer ligar a nota a alertas e rotinas de CS;
+- precisa decidir que métricas entram em cada segmento.
 
-### 1. Product Usage (Peso: 30%)
+Se ainda não tem um score, comece por [como montar um health score](/blog/customer-health-score-prever-churn). Este guia aprofunda segmentação e operação.
 
-| Indicador | Cálculo | Score |
+## Que categorias de métrica entram no score?
+
+A Gainsight organiza assim:
+
+| Categoria | Exemplos | Por que importa |
 |---|---|---|
-| Login frequency | Logins/semana vs baseline | 0-100 |
-| Feature adoption | Features core usadas/total | 0-100 |
-| Data volume | Registros criados/mês | 0-100 |
-| Session duration | Tempo médio por sessão | 0-100 |
+| Comportamento | Adoção de recursos, frequência de login | Mostra se o cliente percebe valor |
+| Suporte | Volume de tickets, tempo de resolução | Sinaliza fricção ou satisfação |
+| Relacionamento | Engajamento de executivos, interações com CS | Revela a força da conta |
+| Financeiro | Renovações, histórico de faturas, upsells | Liga ao valor de longo prazo |
+| Feedback | NPS, CSAT, atividade em comunidade | Reflete sentimento e lealdade |
 
-### 2. Engagement (Peso: 20%)
+## Como segmentar o score?
 
-| Indicador | Cálculo | Score |
-|---|---|---|
-| Emails abertos | Open rate últimos 30 dias | 0-100 |
-| Calls atendidas | Calls com CSM realizadas | 0-100 |
-| Events participados | Webinars, treinamentos | 0-100 |
-| NPS/CSAT responses | Respondeu pesquisa? | 0-100 |
+Segundo a Gainsight, um modelo único não captura o que "saudável" significa em cada fase. Ela sugere ênfases diferentes:
 
-### 3. Support (Peso: 15%)
+| Segmento | Métricas a enfatizar |
+|---|---|
+| Em onboarding | Marcos de onboarding, ativação de logins, volume de suporte |
+| Contas maduras | Retorno entregue, profundidade de uso, NPS/CSAT, upsell |
+| Atendimento próximo (high-touch) | Sentimento do CSM, engajamento executivo, cadência de revisões, alinhamento de roadmap |
+| Atendimento digital | Atividade no produto, uso da base de conhecimento, tendência de adoção de recursos |
 
-| Indicador | Cálculo | Score |
-|---|---|---|
-| Ticket volume | Tickets/mês (invertido) | 0-100 |
-| Ticket severity | % críticos (invertido) | 0-100 |
-| Resolution time | Tempo médio resolução | 0-100 |
-| CSAT suporte | Satisfação com suporte | 0-100 |
+![Pesos de exemplo de um health score, segundo a Gainsight](/images/blog/health-score.svg)
 
-### 4. Satisfaction (Peso: 15%)
+## Como transformar o score em ação?
 
-| Indicador | Cálculo | Score |
-|---|---|---|
-| NPS | Último NPS do contato | 0-100 |
-| CSAT | Último CSAT | 0-100 |
-| Feedback qualitativo | Sentimento nas calls | 0-100 |
+1. **Alertas.** Notifique quando a nota cair ou surgir um sinal de risco, como queda de uso ou feedback negativo, com limites por segmento.
+2. **Playbooks.** Defina o que fazer em cada mudança: tarefa, e-mail ou plano de contato.
+3. **Expansão.** A mesma nota mostra quando o cliente está pronto para crescer.
+4. **Revisão.** Compare a nota com quem de fato renovou ou cancelou e ajuste.
 
-### 5. Contract (Peso: 10%)
+**Atenção:** o exemplo de pesos da imagem é ilustrativo. Não existe distribuição universal. O peso certo é o que explica renovação e cancelamento na sua base.
 
-| Indicador | Cálculo | Score |
-|---|---|---|
-| Renewal proximity | Dias até renovação | 0-100 |
-| Expansion history | Upgrades anteriores | 0-100 |
-| Contract value trend | Valor crescendo ou caindo | 0-100 |
+## O que ler e fazer a seguir?
 
-### 6. Payment (Peso: 10%)
+Para continuar: veja [como montar um health score](/blog/customer-health-score-prever-churn), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [as métricas de Customer Success](/blog/metricas-cs-12-kpis-customer-success-profissional). Se preferir um material para aplicar, baixe o [Playbook de Handoff Vendas → Customer Success](/materiais/playbook-handoff-vendas-cs) ou veja todos os [materiais gratuitos](/materiais).
 
-| Indicador | Cálculo | Score |
-|---|---|---|
-| Payment history | Pagamentos em dia? | 0-100 |
-| Outstanding invoices | Faturas pendentes | 0-100 |
+[[material:playbook-handoff-vendas-cs]]
 
----
+[[video:hkOv0l6bwgE|Aprenda Como Reter os Clientes da sua Agência de Marketing]]
 
-## Classificação e Ações
+Mais vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 
-| Score | Status | Cor | Ação |
-|---|---|---|---|
-| 80-100 | Healthy | Verde | Upsell/referral |
-| 60-79 | Neutral | Amarelo | Monitorar, check-in |
-| 40-59 | At Risk | Laranja | CSM ativo, plano de ação |
-| 0-39 | Critical | Vermelho | Escalation imediata |
+Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
----
+## Perguntas frequentes
 
-## Implementação
+### Quantas métricas usar?
 
-No [Funnels](https://usefunnels.io), Health Score pode ser implementado via tags e custom fields, com automações que alertam o CSM quando o score muda de classificação.
+A Gainsight sugere de 4 a 6 sinais que se correlacionam com sucesso ou risco.
+
+### Com que frequência atualizar a nota?
+
+É uma decisão de projeto. A Gainsight lista a frequência (diária, semanal ou mensal) entre as perguntas a definir no início.
+
+### Preciso de plataforma de CS?
+
+Não para começar. Uma planilha ou campos no CRM e uma revisão semanal já criam o hábito.
+
+## Fontes
+
+- Gainsight, [Customer Health Score Explained: Metrics, Models & Tools](https://www.gainsight.com/blog/customer-health-scores/)

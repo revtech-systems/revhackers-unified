@@ -1,71 +1,79 @@
 ---
-title: "Playbook de Renovação: 8 Etapas para Elevar o NRR"
-description: "Renovação não começa 30 dias antes do contrato vencer. Começa no dia 1."
+title: "Playbook de renovação: cronograma, dono e estágios"
+description: "Como organizar a renovação de contratos como um negócio com prazo: o cronograma de 120 dias da ORM, um dono único e estágios baseados em evidência do cliente."
 category: "Customer Success"
 author: "giulliano-alves"
 date: "2026-02-14"
+updated: "2026-12-07"
 ---
 
-"Quando começa o processo de renovação?" A maioria responde: "30 dias antes do vencimento." Resposta errada. A renovação começa no dia 1 do contrato. Se você só pensa em renovação quando faltam 30 dias, já perdeu.
+**Em resumo**
 
+- A ORM propõe tratar a renovação como um negócio previsível, com datas e critérios de saída, e não como tarefa administrativa.
+- O cronograma começa 120 dias antes do vencimento, para contrato anual enterprise, e pode ser encurtado para mid-market e planos mensais.
+- Cada renovação tem um dono único, com a receita na meta dele.
 
----
+Este guia é para você se:
 
-## As 8 Etapas da Renovação
+- só olha a renovação 30 dias antes do vencimento;
+- tem contas que somem quando chega a hora de renovar;
+- quer incluir renovações na previsão de receita.
 
-| Etapa | Quando | Ação |
+## Como é um processo de renovação que funciona?
+
+Segundo a ORM, é uma sequência datada com critérios de saída em cada passo, conduzida como um negócio previsível. A fonte avisa: um calendário de lembretes funciona enquanto o cliente está satisfeito e falha justamente quando ele não está.
+
+![Cronograma de renovação em dias, exemplo da ORM](/images/blog/renovacao-cronograma.svg)
+
+| Dias antes | Passo | Critério de saída |
 |---|---|---|
-| 1. Sucesso contínuo | D+1 até fim | Garantir valor constante |
-| 2. Health check | D-180 | Revisar Health Score |
-| 3. EBR | D-120 | Apresentar ROI |
-| 4. Expansion discovery | D-90 | Identificar oportunidades |
-| 5. Proposta de renovação | D-60 | Enviar proposta formal |
-| 6. Negociação | D-45 | Ajustar termos se necessário |
-| 7. Assinatura | D-30 | Fechar renovação |
-| 8. Re-onboarding | D+0 | Iniciar novo ciclo com metas |
+| 120 | Revisão interna da conta | Risco classificado, histórico de uso e suporte levantado, dono definido |
+| 90 | Revisão de valor com o cliente | Resultados entregues documentados e aceitos pelo comprador |
+| 75 | Atualização do mapa de decisores | Decisor econômico e defensor confirmados por nome e cargo |
+| 60 | Proposta comercial | Preço, prazo e eventual expansão por escrito |
+| 30 | Negociação fechada | Ajustes resolvidos e caminho de assinatura confirmado |
+| 0 | Assinado | Contrato assinado antes do fim da vigência |
 
----
+## Quem é o dono da renovação?
 
-## Tipos de Renovação
+Uma pessoa, com a receita da renovação na meta. A ORM argumenta que responsabilidade dividida entre CS e comercial produz renovação que ninguém perseguiu. O dono não faz tudo, mas é o nome na previsão semanal.
 
-| Tipo | Score | Abordagem | Timeline |
-|---|---|---|---|
-| Auto-renewal | Health > 80, NPS > 8 | Automática com email | D-30 |
-| Easy renewal | Health 60-80 | CSM + proposta simples | D-60 |
-| At-risk renewal | Health 40-60 | CSM sênior + save plan | D-120 |
-| Critical renewal | Health < 40 | Manager + executive sponsor | D-180 |
+## Que estágios usar?
 
----
+A ORM sugere quatro, baseados no que o cliente fez, e não no que o seu lado fez: valor confirmado, decisores confirmados, proposta entregue e termos acordados. Assim a renovação entra na mesma previsão de vendas dos negócios novos.
 
-## Cálculo de NRR
+## E se a renovação ficar em silêncio?
 
-| Componente | Fórmula |
-|---|---|
-| Starting MRR | MRR início do período |
-| + Expansion | Upsell + cross-sell |
-| - Contraction | Downgrades |
-| - Churn | Cancelamentos |
-| = Ending MRR | MRR final |
-| NRR | (Ending MRR / Starting MRR) × 100% |
+A recomendação da fonte é escalar o silêncio sem esperar uma objeção: duas tentativas sem resposta em 10 dias acionam outro canal e outro remetente, como de executivo para executivo.
 
-| NRR | Classificação |
-|---|---|
-| < 90% | Problema grave de retenção |
-| 90-100% | Estável mas sem growth |
-| 100-110% | Bom, expansão cobrindo churn |
-| > 110% | Excelente, growth por retenção |
-| > 130% | Best-in-class (ex: Snowflake) |
+## Como evitar descontos?
 
----
+Separe a conversa de valor da conversa comercial por cerca de 60 dias. Faça a revisão de valor aos 90 dias com números que o próprio cliente confirme.
 
-## Automação de Renovação
+## O que ler e fazer a seguir?
 
-No [Funnels](https://usefunnels.io), crie um pipeline de renovação com automações por estágio:
+Para continuar: veja [as métricas de Customer Success](/blog/metricas-cs-12-kpis-customer-success-profissional), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [o health score do cliente](/blog/customer-health-score-prever-churn). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/plano-acao-90-dias) ou veja todos os [materiais gratuitos](/materiais).
 
-| Trigger | Automação |
-|---|---|
-| D-180 | Email automático: health check |
-| D-120 | Task: agendar EBR |
-| D-60 | Gerar proposta de renovação |
-| D-30 | Alerta: contrato vence em 30 dias |
-| D-7 | Escalation se não renovado |
+[[material:plano-acao-90-dias]]
+
+A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
+
+Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
+
+## Perguntas frequentes
+
+### Quando começar a renovação?
+
+No modelo da ORM, 120 dias antes do vencimento de um contrato anual enterprise. Para ciclos mais curtos, encurte mantendo a sequência.
+
+### Quem deve ser o dono?
+
+Uma pessoa só, com a receita da renovação na meta.
+
+### Renovação entra na previsão de vendas?
+
+A ORM recomenda que sim, com o mesmo padrão de evidência para avançar de estágio.
+
+## Fontes
+
+- ORM Technologies, [The SaaS Renewal Process: A 120-Day Operating Plan](https://orm-tech.com/blog/saas-renewal-process/)

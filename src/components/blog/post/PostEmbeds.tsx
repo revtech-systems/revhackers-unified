@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { materialsData } from '@/data/materialsData';
 
 /** Vídeo do YouTube: miniatura real e o player só carrega no clique. */
-export const PostVideo = ({ id, title }: { id: string; title: string }) => {
+export const PostVideo = ({ id, title, channel }: { id: string; title: string; channel?: string }) => {
   const [on, setOn] = useState(false);
   return (
     <figure className="post-video">
@@ -27,7 +27,7 @@ export const PostVideo = ({ id, title }: { id: string; title: string }) => {
         )}
       </div>
       <figcaption>
-        Vídeo no canal RevHackers TV: {title}
+        Vídeo no canal {channel ?? 'RevHackers TV'}: {title}
       </figcaption>
     </figure>
   );

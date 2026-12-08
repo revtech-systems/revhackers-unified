@@ -101,8 +101,8 @@ const mdComponents = (headings: PostHeading[]) => ({
   ),
   p: ({ children }: { children?: ReactNode }) => {
     const t = textOf(children).trim();
-    const v = /^\[\[video:([\w-]{11})\|(.+)\]\]$/.exec(t);
-    if (v) return <PostVideo id={v[1]} title={v[2]} />;
+    const v = /^\[\[video:([\w-]{11})\|(.+?)(?:\|(funnels))?\]\]$/.exec(t);
+    if (v) return <PostVideo id={v[1]} title={v[2]} channel={v[3] ? 'Funnels' : undefined} />;
     const m = /^\[\[material:([\w-]+)\]\]$/.exec(t);
     if (m) return <PostMaterial slug={m[1]} />;
     return <p>{children}</p>;

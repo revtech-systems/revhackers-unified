@@ -1,123 +1,84 @@
 ---
-title: "Lead Scoring no CRM: Guia Prático para Priorizar os Leads Certos"
-description: "Nem todo lead merece a mesma atenção. Lead Scoring separa os quentes dos frios de forma automática. Veja como construir um modelo que funciona."
+title: "Lead scoring: como pontuar e priorizar leads no CRM"
+description: "Lead scoring combina sinais de fit e de engajamento para dizer quais leads atender primeiro. Veja os critérios, a matriz de priorização e como montar o modelo."
 category: "CRM e ferramentas"
 author: "giulliano-alves"
-date: "2026-03-06"
+date: "2025-12-10"
+updated: "2026-12-07"
 ---
 
-Sem Lead Scoring, vendedores tratam todos os leads como iguais.
+**Em resumo**
 
-Lead Scoring é o sistema que atribui pontuação a cada lead com base em perfil e comportamento, permitindo que o time de vendas foque nos leads com maior probabilidade de conversão.
+- Lead scoring atribui pontos a cada lead com base em quem ele é (fit) e no que ele faz (engajamento).
+- Segundo a ZoomInfo, os melhores modelos usam as duas dimensões. Um lead pode ter bom fit e pouco engajamento, ou o contrário.
+- Pontuar serve para criar uma definição comum de "qualificado" entre marketing e vendas.
 
-Este artigo mostra como construir um modelo de Lead Scoring no CRM, sem complexidade desnecessária.
+Este guia é para você se:
 
----
+- vendas reclama que os leads de marketing não estão prontos para comprar;
+- os leads esfriam porque ninguém sabe quem atender primeiro;
+- você quer configurar uma pontuação no CRM.
 
-## Os Dois Tipos de Score
+## Que sinais entram no score?
 
-| Tipo | O que Mede | Exemplos |
+A ZoomInfo divide em dois tipos de dado:
+
+![Os dois tipos de sinal de um score: fit e engajamento](/images/blog/lead-scoring.svg)
+
+- **Explícitos (fit):** cargo, senioridade, departamento, porte da empresa, setor, tecnologias que usa e localização.
+- **Implícitos (engajamento):** visitas ao site, abertura e clique em e-mails, downloads, presença em webinars, pedidos de demonstração e envio de formulários.
+
+Dentro do engajamento, a fonte classifica a intenção: baixa (visitas ao blog), média (downloads e webinars) e alta (página de preço, página de produto, pedido de demonstração).
+
+## Como combinar fit e engajamento?
+
+A ZoomInfo propõe uma matriz de priorização:
+
+| Fit | Engajamento | O que fazer |
 |---|---|---|
-| **Fit Score** (perfil) | Quanto o lead se parece com o ICP | Cargo, tamanho da empresa, setor, localização |
-| **Engagement Score** (comportamento) | Quanto o lead interage com a marca | Visitas ao site, emails abertos, downloads, reuniões |
+| Alto | Alto | Pronto para vendas: contato imediato |
+| Alto | Baixo | Perfil certo, momento errado: nutrir até mostrar intenção |
+| Baixo | Alto | Ativo, mas não é comprador: desqualificar ou levar a outra abordagem |
+| Baixo | Baixo | Ignorar |
 
-A combinação dos dois gera o **Lead Score total**.
+Algumas equipes usam duas notas separadas e outras uma nota composta. A fonte diz que as duas formas funcionam, desde que as duas dimensões sejam avaliadas. Ela também distingue o grading (letras A a D, baseado em fit) do scoring (0 a 100, baseado em comportamento).
 
----
+## Como montar o modelo?
 
-## Construindo o Fit Score
+1. **Defina o ICP.** O fit depende de saber quem é o cliente ideal. Veja [como definir o ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar).
+2. **Liste os sinais de fit e de engajamento** e dê mais peso aos de maior intenção.
+3. **Combine com vendas** o que significa um lead pronto e em que nota ele passa para o comercial.
+4. **Configure no CRM** e acompanhe por quanto tempo leads de cada faixa levam para virar oportunidade.
+5. **Revise** com base nos negócios ganhos e perdidos.
 
-| Critério | Pontuação Sugerida | Justificativa |
-|---|---|---|
-| Cargo: C-Level/VP | +30 | Decision maker |
-| Cargo: Manager | +20 | Influenciador forte |
-| Cargo: Analista | +10 | Pesquisador |
-| Empresa: 50 a 500 funcionários | +25 | Segmento ideal |
-| Empresa: 10 a 50 | +15 | Potencial |
-| Empresa: > 500 | +10 | Ciclo mais longo |
-| Setor: SaaS/Tech | +20 | ICP primário |
-| Setor: outros B2B | +10 | ICP secundário |
-| Localização: Brasil | +10 | Mercado-alvo |
+**Atenção:** a ZoomInfo alerta que se o modelo depende de dados desatualizados ou incompletos, a pontuação sai errada. Cuide da qualidade do cadastro antes dos pesos.
 
-### Score Negativo (Desqualificação)
+## O que ler e fazer a seguir?
 
-| Critério | Pontuação |
-|---|---|
-| Email pessoal (gmail/hotmail) | -20 |
-| Estudante/estagiário | -30 |
-| Empresa < 5 pessoas | -15 |
-| Setor: governo/educação (se não for ICP) | -20 |
-| Concorrente | -50 |
+Para continuar: veja [como definir o ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar), [o framework SPICED](/blog/spiced-framework-discovery-winning-by-design) e [pipeline velocity](/blog/pipeline-velocity-acelerar-ciclo-vendas). Se preferir um material para aplicar, baixe o [Guia Completo: CRM Estratégico que Realmente Converte](/materiais/crm-estrategico) ou veja todos os [materiais gratuitos](/materiais).
 
----
+[[material:crm-estrategico]]
 
-## Construindo o Engagement Score
+[[video:FTYhY3AfXDs|Como configurar a pontuação de contatos no Funnels|funnels]]
 
-| Comportamento | Pontuação | Decay |
-|---|---|---|
-| Visitou página de pricing | +25 | Reseta após 30 dias |
-| Abriu 3+ emails na semana | +15 | Reseta após 14 dias |
-| Baixou material (ebook, guia) | +20 | Reseta após 30 dias |
-| Assistiu webinar/vídeo | +15 | Reseta após 30 dias |
-| Pediu demo/contato | +40 | Não decai |
-| Visitou 5+ páginas | +10 | Reseta após 14 dias |
-| Abriu proposta | +30 | Não decai |
-| Sem interação > 30 dias | -20 | N/A |
+Para entender o CRM por trás da pontuação, leia [o que é um CRM](https://usefunnels.io/blog/o-que-e-crm-guia-definitivo-para-iniciantes/). A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 
-O **decay** (decaimento) é essencial. Um lead que visitou o site há 6 meses não é mais "quente".
+Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
----
+## Perguntas frequentes
 
-## Classificação dos Leads
+### Preciso de muitos dados para pontuar?
 
-| Score Total | Classificação | Ação |
-|---|---|---|
-| 80+ | Hot (MQL) | Transferir para vendas imediatamente |
-| 50 a 79 | Warm | Nurturing intensivo + SDR qualifica |
-| 20 a 49 | Cool | Nurturing automático |
-| < 20 | Cold | Manter em lista, não investir tempo |
+Não. Dá para começar com poucos sinais de fit e de intenção e refinar com os resultados.
 
----
+### Score e MQL são a mesma coisa?
 
-## Implementação no CRM
+Não. O score é a nota. O MQL é a decisão de que a nota basta para passar o lead ao comercial, definida entre marketing e vendas.
 
-| Passo | Ação | Ferramenta |
-|---|---|---|
-| 1 | Definir ICP (fit criteria) | Workshop com vendas + marketing |
-| 2 | Mapear comportamentos (engagement criteria) | Analytics + CRM |
-| 3 | Atribuir pontuações | Configuração no CRM |
-| 4 | Definir thresholds (MQL, SQL) | Acordo marketing + vendas |
-| 5 | Configurar automações de routing | CRM workflow |
-| 6 | Calibrar mensalmente | Review de conversão |
+### Com que frequência revisar?
 
-No [Funnels CRM](https://usefunnels.io), o Lead Scoring é configurado com regras visuais, onde cada critério de fit e comportamento recebe uma pontuação. O score é atualizado automaticamente e alimenta workflows de routing.
+A cada ciclo de vendas, comparando a nota dos leads com o que virou negócio.
 
----
+## Fontes
 
-## Erros Comuns no Lead Scoring
-
-1. **Scoring baseado apenas em perfil**: Um VP que nunca interagiu não é mais valioso que um Manager que pediu demo
-2. **Sem decaimento**: Scores que só sobem criam falsos positivos
-3. **Thresholds fixos demais**: Calibre trimestralmente com base em dados de conversão real
-4. **Scoring sem SLA**: Se marketing gera MQLs e vendas não aborda em 24h, o scoring perde o valor
-5. **Complexidade demais**: 5 a 8 critérios de fit + 5 a 8 de engagement são suficientes para 80% das empresas
-
----
-
-## Métricas de Sucesso do Lead Scoring
-
-| Métrica | Benchmark |
-|---|---|
-| MQL to SQL rate | > 40% |
-| SQL to Won rate | > 15% |
-| Tempo MQL → primeiro contato | < 24 horas |
-| False positive rate (MQL que nunca converte) | < 30% |
-| Score accuracy (revisão trimestral) | Ajustar critérios com base em dados |
-
----
-
-## Conclusão
-
-Lead Scoring é a ponte entre marketing e vendas. Sem ele, marketing entrega leads de baixa qualidade e vendas reclama. Com ele, os leads certos chegam aos vendedores certos no momento certo.
-
-Comece simples: 5 critérios de fit, 5 de engagement, 4 classificações. Calibre mensalmente. O modelo nunca estará perfeito, mas estará melhor que "tratar todo lead igual".
+- ZoomInfo, [What Is Lead Scoring? A Complete Guide](https://pipeline.zoominfo.com/marketing/lead-scoring)
