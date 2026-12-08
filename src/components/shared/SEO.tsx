@@ -94,7 +94,7 @@ const SEO = ({
             { "@id": "https://revhackers.com.br/#giulliano" }
         ],
         "sameAs": [
-            "https://www.linkedin.com/company/revhackers",
+            "https://www.linkedin.com/company/revhacker/",
             "https://www.linkedin.com/in/giullianoalves/",
             "https://www.youtube.com/@RevHackersTV"
         ],

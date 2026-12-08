@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Mail, Linkedin, Instagram, Youtube } from 'lucide-react';
+import { Mail, Linkedin, Youtube } from 'lucide-react';
 import NewsletterForm from '../shared/NewsletterForm';
 import { APP_CONFIG } from '@/config/constants';
 import { APP_ROUTES } from '@/config/routes';
@@ -8,7 +8,6 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { icon: Instagram, href: APP_CONFIG.URLS.INSTAGRAM, label: 'Instagram' },
     { icon: Linkedin, href: APP_CONFIG.URLS.LINKEDIN, label: 'LinkedIn' },
     { icon: Youtube, href: APP_CONFIG.URLS.YOUTUBE, label: 'YouTube' },
     { icon: Mail, href: `mailto:${APP_CONFIG.EMAILS.CONTACT}`, label: 'Email' }

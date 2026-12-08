@@ -6,9 +6,8 @@ export const APP_CONFIG = {
         LANDING_PAGE: 'https://revhackers.com.br',
         MAIN_SITE: 'https://revhackers.com',
         ACADEMY: 'https://academy.revhackers.com.br/',
-        INSTAGRAM: 'https://www.instagram.com/revhackers',
-        LINKEDIN: 'https://www.linkedin.com/company/revhackers',
-        YOUTUBE: 'https://www.youtube.com/@revhackers',
+        LINKEDIN: 'https://www.linkedin.com/company/revhacker/',
+        YOUTUBE: 'https://www.youtube.com/@RevHackersTV',
     },
     EMAILS: {
         CONTACT: 'contato@revhackers.com.br',
