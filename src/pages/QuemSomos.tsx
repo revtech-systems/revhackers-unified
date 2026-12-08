@@ -19,7 +19,7 @@ const QuemSomos = () => {
     <PageLayout>
       <SEO
         title="Quem Somos - Consultoria de Revenue Operations"
-        description="Conheça a RevHackers: a primeira consultoria de Revenue Operations do Brasil. Fundada em São Paulo por Giulliano Alves, integramos IA, CRM e automações B2B."
+        description="Conheça a RevHackers: consultoria de Revenue Operations e Growth B2B. Fundada em São Paulo por Giulliano Alves, integramos IA, CRM e automações B2B."
         canonical="https://revhackers.com.br/quem-somos"
         breadcrumbs={[
           { name: "Home", url: "https://revhackers.com.br/" },

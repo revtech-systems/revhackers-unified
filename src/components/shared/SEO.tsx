@@ -86,9 +86,8 @@ const SEO = ({
             "height": 256
         },
         "image": "https://revhackers.com.br/uploads/giulliano-founder-square.png",
-        "description": "Consultoria líder de Revenue Operations e GTM Engineering no Brasil. Arquitetura de CRM, Agentes de IA e Geração de Demanda B2B.",
+        "description": "Consultoria de Revenue Operations e GTM Engineering para empresas B2B. Arquitetura de CRM, Agentes de IA e Geração de Demanda B2B.",
         "slogan": "Revenue Architecture for B2B Growth",
-        "foundingDate": "2023",
         "founder": { "@id": "https://revhackers.com.br/#giulliano" },
         "founders": [
             { "@id": "https://revhackers.com.br/#giulliano" }
@@ -99,23 +98,9 @@ const SEO = ({
             "https://www.linkedin.com/in/giullianoalves/",
             "https://www.youtube.com/@RevHackersTV"
         ],
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "Av. Brig. Faria Lima",
-            "addressLocality": "São Paulo",
-            "addressRegion": "SP",
-            "addressCountry": "BR",
-            "postalCode": "01452-000"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": -23.55052,
-            "longitude": -46.633308
-        },
         "areaServed": [
             { "@type": "City", "name": "São Paulo" },
             { "@type": "City", "name": "Itaim Bibi" },
-            { "@type": "City", "name": "Faria Lima" },
             { "@type": "City", "name": "Rio de Janeiro" },
             { "@type": "City", "name": "Curitiba" },
             { "@type": "City", "name": "Belo Horizonte" },
@@ -190,7 +175,7 @@ const SEO = ({
         "@id": "https://revhackers.com.br/#website",
         "url": "https://revhackers.com.br",
         "name": "RevHackers",
-        "description": "A primeira consultoria de Revenue Operations do Brasil.",
+        "description": "Consultoria de Revenue Operations e Growth B2B.",
         "publisher": { "@id": "https://revhackers.com.br/#organization" },
         "inLanguage": "pt-BR",
         "potentialAction": {

@@ -20,7 +20,7 @@ const IndexFn = () => {
     <div className="min-h-screen bg-white">
       <SEO
         title="Home"
-        description="A primeira consultoria de Revenue Operations do Brasil. Integramos IA, CRM e automações para escalar operações B2B em São Paulo e todo o Brasil."
+        description="Consultoria de Revenue Operations e Growth B2B. Integramos IA, CRM e automações para escalar operações B2B em São Paulo e todo o Brasil."
         canonical="https://revhackers.com.br/"
         faq={[
           { question: "O que faz a RevHackers?", answer: "A RevHackers é uma consultoria de Revenue Operations que integra marketing, vendas e customer success por meio de IA, CRM e automações, dentro da operação de empresas B2B." },

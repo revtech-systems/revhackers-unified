@@ -38,7 +38,7 @@ const pages = [
   {
     route: 'quem-somos',
     title: 'Quem Somos | RevHackers Consultoria RevOps',
-    description: 'A primeira consultoria de Revenue Operations do Brasil. Conheça nossa história, o fundador e a metodologia de arquitetura de receita.',
+    description: 'Consultoria de Revenue Operations e Growth B2B. Conheça nossa história, o fundador e a metodologia de arquitetura de receita.',
     defaultImage: '/uploads/oftw/67f7fc91b95d208445a1317a.jpeg',
     canonical: 'https://revhackers.com.br/quem-somos'
   },
