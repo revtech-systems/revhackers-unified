@@ -64,8 +64,35 @@ function useChatAutoOpen() {
     }, []);
 }
 
+/** Mobile estreito: o painel do chat tem 340px fixos e estoura em telas de 320px. So largura/margem, sem tocar na logica. */
+function useChatFitNarrow() {
+    useEffect(() => {
+        let tries = 0;
+        let timer: number | undefined;
+        const apply = () => {
+            tries += 1;
+            const root = (document.querySelector('chat-widget') as (Element & { shadowRoot: ShadowRoot | null }) | null)?.shadowRoot;
+            if (root) {
+                if (!root.querySelector('#rh-chat-fit')) {
+                    const st = document.createElement('style');
+                    st.id = 'rh-chat-fit';
+                    st.textContent = '@media (max-width: 400px){.lc_text-widget{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important;min-width:0!important;right:12px!important;left:auto!important}.lc_text-widget--box,.lc_text-widget--header-wrapper{width:100%!important;max-width:100%!important;min-width:0!important}}';
+                    root.appendChild(st);
+                }
+                return;
+            }
+            if (tries < 40) timer = window.setTimeout(apply, 1000);
+        };
+        timer = window.setTimeout(apply, 1000);
+        return () => {
+            if (timer) window.clearTimeout(timer);
+        };
+    }, []);
+}
+
 const ChatbotManager = () => {
     useChatAutoOpen();
+    useChatFitNarrow();
     const { pathname } = useLocation();
     const area = areaFor(pathname);
 
