@@ -95,6 +95,7 @@ const SEO = ({
         ],
         "sameAs": [
             "https://www.linkedin.com/company/revhacker/",
+            "https://www.instagram.com/revhackers.com.br/",
             "https://www.linkedin.com/in/giullianoalves/",
             "https://www.youtube.com/@RevHackersTV"
         ],
