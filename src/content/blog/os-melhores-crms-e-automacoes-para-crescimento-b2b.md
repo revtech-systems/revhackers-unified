@@ -1,5 +1,5 @@
 ---
-title: "Os Melhores CRMs: e automações para crescimento B2B"
+title: "Os melhores CRMs e automações para crescimento B2B"
 description: "Uma análise comparativa das principais ferramentas para gestão de relacionamento com clientes B2B."
 category: "CRM e ferramentas"
 author: "giulliano-alves"

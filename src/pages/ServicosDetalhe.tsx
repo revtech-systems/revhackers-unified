@@ -205,7 +205,7 @@ const ServicosDetalhe = () => {
   return (
     <PageLayout>
       <SEO
-        title={`${service.title} - Consultoria RevHackers`}
+        title={service.title}
         description={service.subtitle}
         canonical={`https://revhackers.com.br/servicos/${slug}`}
         breadcrumbs={[

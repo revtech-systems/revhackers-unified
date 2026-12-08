@@ -152,7 +152,7 @@ const FounderScore = () => {
       <SEO
         title="Diagnóstico Founder - Avalie sua Autoridade Digital B2B"
         description="Descubra se você é um CEO Estrategista ou um Gargalo Operacional. Diagnóstico gratuito com análise sobre autoridade e liderança."
-        canonical="https://revhackers.com.br/score-founder"
+        canonical="https://revhackers.com.br/"
         breadcrumbs={[
           { name: "Home", url: "https://revhackers.com.br/" },
           { name: "Diagnósticos", url: "https://revhackers.com.br/diagnostico" },

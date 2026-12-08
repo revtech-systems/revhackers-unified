@@ -136,7 +136,7 @@ const RevenueScore = () => {
  <SEO
  title="Score de Revenue - Diagnóstico de Operação Comercial"
  description="Avalie a maturidade da sua operação de revenue B2B em 5 perguntas. Diagnóstico gratuito com análise de IA sobre pipeline, CRM e processos comerciais."
- canonical="https://revhackers.com.br/score-revenue"
+ canonical="https://revhackers.com.br/"
  breadcrumbs={[
  { name: "Home", url: "https://revhackers.com.br/" },
  { name: "Diagnósticos", url: "https://revhackers.com.br/diagnostico" },

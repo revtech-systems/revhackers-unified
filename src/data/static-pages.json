@@ -1,0 +1,3342 @@
+{
+ "/": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Mais reuniões com as contas que importam, em 90 dias."
+   },
+   {
+    "t": "p",
+    "x": "Implementamos a máquina de vendas: automações e outreach hiper personalizado com IA, dentro do seu CRM, para colocar seus executivos na mesa das maiores contas do seu setor."
+   },
+   {
+    "t": "p",
+    "x": "Empresas que confiam na RevHackers"
+   },
+   {
+    "t": "h2",
+    "x": "Uma cadência que conversa por todos os canais."
+   },
+   {
+    "t": "p",
+    "x": "E-mail"
+   },
+   {
+    "t": "p",
+    "x": "Primeira abordagem"
+   },
+   {
+    "t": "p",
+    "x": "Espera"
+   },
+   {
+    "t": "p",
+    "x": "Intervalo por conta"
+   },
+   {
+    "t": "p",
+    "x": "LinkedIn"
+   },
+   {
+    "t": "p",
+    "x": "Conexão e mensagem"
+   },
+   {
+    "t": "p",
+    "x": "WhatsApp"
+   },
+   {
+    "t": "p",
+    "x": "Follow-up"
+   },
+   {
+    "t": "p",
+    "x": "Respondeu?"
+   },
+   {
+    "t": "p",
+    "x": "Condição"
+   },
+   {
+    "t": "p",
+    "x": "Sim"
+   },
+   {
+    "t": "p",
+    "x": "IA qualifica"
+   },
+   {
+    "t": "p",
+    "x": "Atendimento inicial"
+   },
+   {
+    "t": "p",
+    "x": "Não"
+   },
+   {
+    "t": "p",
+    "x": "Ligação"
+   },
+   {
+    "t": "p",
+    "x": "Contato direto"
+   },
+   {
+    "t": "p",
+    "x": "Reunião marcada"
+   },
+   {
+    "t": "p",
+    "x": "Na agenda do time"
+   },
+   {
+    "t": "p",
+    "x": "Fluxo ilustrativo. Canais, ordem e intervalos são ajustados a cada conta, com a sua aprovação antes de sair."
+   },
+   {
+    "t": "h2",
+    "x": "Cuidamos da jornada até a reunião. Você fecha."
+   },
+   {
+    "t": "li",
+    "x": "GTM e ABM Lista de contas, mensagens e canais desenhados para os decisores certos."
+   },
+   {
+    "t": "li",
+    "x": "CRM e pipeline Funil, dados e rastreio organizados dentro do seu CRM."
+   },
+   {
+    "t": "li",
+    "x": "Automação e IA Agentes de IA cuidam de cadência, resposta e follow-up."
+   },
+   {
+    "t": "li",
+    "x": "Tração e mídia paga Mídia conectada ao pipeline, medida até a reunião."
+   },
+   {
+    "t": "h2",
+    "x": "Do primeiro contato à reunião com o decisor."
+   },
+   {
+    "t": "p",
+    "x": "Contas"
+   },
+   {
+    "t": "p",
+    "x": "Respostas"
+   },
+   {
+    "t": "p",
+    "x": "Reuniões com decisores"
+   },
+   {
+    "t": "p",
+    "x": "Negócios"
+   },
+   {
+    "t": "h2",
+    "x": "O que você pode nos confiar."
+   },
+   {
+    "t": "p",
+    "x": "01"
+   },
+   {
+    "t": "h3",
+    "x": "GTM e ABM"
+   },
+   {
+    "t": "p",
+    "x": "Estratégia de go-to-market focada nas contas com maior potencial de receita do seu setor."
+   },
+   {
+    "t": "p",
+    "x": "02"
+   },
+   {
+    "t": "h3",
+    "x": "CRM e pipeline"
+   },
+   {
+    "t": "p",
+    "x": "Arquitetura e implementação em HubSpot, Salesforce ou Pipedrive, desenhada para o funil real da operação."
+   },
+   {
+    "t": "p",
+    "x": "03"
+   },
+   {
+    "t": "h3",
+    "x": "Mídia paga de tração"
+   },
+   {
+    "t": "p",
+    "x": "Campanhas em Meta e Google Ads conectadas ao CRM, com a origem de cada contrato rastreada."
+   },
+   {
+    "t": "p",
+    "x": "04"
+   },
+   {
+    "t": "h3",
+    "x": "Automação de processos"
+   },
+   {
+    "t": "p",
+    "x": "Follow-ups, distribuição de leads e tarefas executadas por automação, com registro completo."
+   },
+   {
+    "t": "p",
+    "x": "05"
+   },
+   {
+    "t": "h3",
+    "x": "Agentes de IA"
+   },
+   {
+    "t": "p",
+    "x": "Agentes treinados com seus scripts qualificam contas, enriquecem dados e preparam o próximo passo."
+   },
+   {
+    "t": "p",
+    "x": "06"
+   },
+   {
+    "t": "h3",
+    "x": "Dados e dashboards"
+   },
+   {
+    "t": "p",
+    "x": "Marketing, vendas e CS unificados em dashboards de receita que a diretoria consegue auditar."
+   },
+   {
+    "t": "h2",
+    "x": "O que nos diferencia."
+   },
+   {
+    "t": "p",
+    "x": "A RevHackers implementa dentro do seu CRM em vez de entregar relatório. É isso que muda o resultado:"
+   },
+   {
+    "t": "h3",
+    "x": "Estratégia desenhada para cada conta"
+   },
+   {
+    "t": "p",
+    "x": "A abordagem nasce da sua lista de contas e dos canais onde seus decisores respondem, não de um modelo pronto."
+   },
+   {
+    "t": "h3",
+    "x": "Agentes de IA por função na sua operação"
+   },
+   {
+    "t": "p",
+    "x": "Contas, abordagem, atendimento e CRM e dados trabalhando juntos na mesma operação, com o fundador no comando."
+   },
+   {
+    "t": "p",
+    "x": "Agenda do seu time (ilustração)"
+   },
+   {
+    "t": "h3",
+    "x": "Reuniões direto na agenda do seu time"
+   },
+   {
+    "t": "p",
+    "x": "Leads quentes são agendados. Seu time entra só nas conversas com intenção real de compra."
+   },
+   {
+    "t": "h3",
+    "x": "Você aprova antes de sair"
+   },
+   {
+    "t": "p",
+    "x": "Cada mensagem é preparada por agentes de IA e aprovada por você antes de sair."
+   },
+   {
+    "t": "h2",
+    "x": "Três marcos em 90 dias, com o Giulliano ao seu lado."
+   },
+   {
+    "t": "li",
+    "x": "1 Marco 1 Diagnóstico Mapeamos funil, dados, ferramentas e o ponto onde a receita vaza, junto com o seu time. Diagnóstico e plano de 90 dias"
+   },
+   {
+    "t": "p",
+    "x": "Marco 1"
+   },
+   {
+    "t": "h3",
+    "x": "Diagnóstico"
+   },
+   {
+    "t": "p",
+    "x": "Mapeamos funil, dados, ferramentas e o ponto onde a receita vaza, junto com o seu time."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico e plano de 90 dias"
+   },
+   {
+    "t": "li",
+    "x": "2 Marco 2 Fundação Desenhamos e instalamos CRM, rastreio e automações dentro do seu ambiente. Ecossistema de receita funcionando"
+   },
+   {
+    "t": "p",
+    "x": "Marco 2"
+   },
+   {
+    "t": "h3",
+    "x": "Fundação"
+   },
+   {
+    "t": "p",
+    "x": "Desenhamos e instalamos CRM, rastreio e automações dentro do seu ambiente."
+   },
+   {
+    "t": "p",
+    "x": "Ecossistema de receita funcionando"
+   },
+   {
+    "t": "li",
+    "x": "3 Marco 3 Escala Operamos ao lado do seu time, ajustamos toda semana e passamos a rotina quando ela anda sozinha. Operação rodando e time treinado"
+   },
+   {
+    "t": "p",
+    "x": "Marco 3"
+   },
+   {
+    "t": "h3",
+    "x": "Escala"
+   },
+   {
+    "t": "p",
+    "x": "Operamos ao lado do seu time, ajustamos toda semana e passamos a rotina quando ela anda sozinha."
+   },
+   {
+    "t": "p",
+    "x": "Operação rodando e time treinado"
+   },
+   {
+    "t": "h2",
+    "x": "Como empresas conduzem ABM com a RevHackers ."
+   },
+   {
+    "t": "p",
+    "x": "Heineken"
+   },
+   {
+    "t": "p",
+    "x": "Agência"
+   },
+   {
+    "t": "p",
+    "x": "FMU: Recorde de Matrículas com Growth Operacional"
+   },
+   {
+    "t": "p",
+    "x": "Educação"
+   },
+   {
+    "t": "p",
+    "x": "Cruzeiro do Sul Virtual"
+   },
+   {
+    "t": "p",
+    "x": "Lindoya Thermal"
+   },
+   {
+    "t": "p",
+    "x": "Ecommerce"
+   },
+   {
+    "t": "p",
+    "x": "Anhembi Morumbi"
+   },
+   {
+    "t": "h2",
+    "x": "O que dizem sobre a RevHackers. O que dizem sobre a"
+   },
+   {
+    "t": "h2",
+    "x": "Conteúdo para quem decide receita."
+   },
+   {
+    "t": "p",
+    "x": "Blog"
+   },
+   {
+    "t": "p",
+    "x": "Materiais"
+   },
+   {
+    "t": "h2",
+    "x": "Integramos as ferramentas que você já usa."
+   },
+   {
+    "t": "p",
+    "x": "Nada de trocar de stack à força: conectamos CRM, mídia, WhatsApp e sistemas internos em uma operação só, com dados auditáveis."
+   },
+   {
+    "t": "li",
+    "x": "CRM HubSpot, Salesforce e Pipedrive Implementação e migração alinhadas ao processo real de vendas."
+   },
+   {
+    "t": "h3",
+    "x": "HubSpot, Salesforce e Pipedrive"
+   },
+   {
+    "t": "p",
+    "x": "Implementação e migração alinhadas ao processo real de vendas."
+   },
+   {
+    "t": "li",
+    "x": "Mídia Meta & Google Ads Campanhas com atribuição de receita de ponta a ponta."
+   },
+   {
+    "t": "h3",
+    "x": "Meta & Google Ads"
+   },
+   {
+    "t": "p",
+    "x": "Campanhas com atribuição de receita de ponta a ponta."
+   },
+   {
+    "t": "li",
+    "x": "Canais WhatsApp e E-mail Conversas e cadências registradas na timeline do contato."
+   },
+   {
+    "t": "h3",
+    "x": "WhatsApp e E-mail"
+   },
+   {
+    "t": "p",
+    "x": "Conversas e cadências registradas na timeline do contato."
+   },
+   {
+    "t": "li",
+    "x": "Dados Dashboards de receita CAC, LTV, churn e velocidade de pipeline na mesma tela."
+   },
+   {
+    "t": "h3",
+    "x": "Dashboards de receita"
+   },
+   {
+    "t": "p",
+    "x": "CAC, LTV, churn e velocidade de pipeline na mesma tela."
+   },
+   {
+    "t": "li",
+    "x": "Desenvolvimento Webhooks & API Sistemas internos e legados conectados sem fricção."
+   },
+   {
+    "t": "h3",
+    "x": "Webhooks & API"
+   },
+   {
+    "t": "p",
+    "x": "Sistemas internos e legados conectados sem fricção."
+   },
+   {
+    "t": "li",
+    "x": "IA Agentes de IA Qualificação, enriquecimento e follow-up automatizados."
+   },
+   {
+    "t": "p",
+    "x": "Qualificação, enriquecimento e follow-up automatizados."
+   },
+   {
+    "t": "h2",
+    "x": "Você não tem um problema de ferramenta."
+   },
+   {
+    "t": "p",
+    "x": "Você tem um problema de vazamento de receita."
+   },
+   {
+    "t": "h3",
+    "x": "Ferramentas que não conversam"
+   },
+   {
+    "t": "p",
+    "x": "CRM, mídia e WhatsApp em silos. Ninguém sabe a origem real da receita."
+   },
+   {
+    "t": "h3",
+    "x": "Follow-up na memória do vendedor"
+   },
+   {
+    "t": "p",
+    "x": "Sem automação, o próximo passo depende de lembrete humano. Lead esquecido é receita perdida."
+   },
+   {
+    "t": "h3",
+    "x": "Pipeline inflado e dados sujos"
+   },
+   {
+    "t": "p",
+    "x": "Relatórios que ninguém audita e uma base que mistura curioso com comprador."
+   },
+   {
+    "t": "h3",
+    "x": "Time preso em tarefa manual"
+   },
+   {
+    "t": "p",
+    "x": "Vendedores gastam horas em trabalho repetitivo que uma automação executa em segundos."
+   },
+   {
+    "t": "h2",
+    "x": "Tudo o que você precisa saber."
+   },
+   {
+    "t": "h3",
+    "x": "O que faz a RevHackers?"
+   },
+   {
+    "t": "h3",
+    "x": "O que é um vazamento de receita?"
+   },
+   {
+    "t": "h3",
+    "x": "Como é o diagnóstico de 30 minutos?"
+   },
+   {
+    "t": "h3",
+    "x": "Quanto tempo dura uma implementação?"
+   },
+   {
+    "t": "h3",
+    "x": "Vocês trabalham com qual CRM?"
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   },
+   {
+    "t": "p",
+    "x": "Tecnologias e parceiros"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/servicos",
+    "x": "GTM e ABM Lista de contas, mensagens e canais desenhados para os decisores certos."
+   },
+   {
+    "h": "/servicos/crm",
+    "x": "CRM e pipeline Funil, dados e rastreio organizados dentro do seu CRM."
+   },
+   {
+    "h": "/servicos/automacao",
+    "x": "Automação e IA Agentes de IA cuidam de cadência, resposta e follow-up."
+   },
+   {
+    "h": "/servicos/tracao",
+    "x": "Tração e mídia paga Mídia conectada ao pipeline, medida até a reunião."
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico"
+   },
+   {
+    "h": "/cases",
+    "x": "Ver todos os cases"
+   },
+   {
+    "h": "/cases/heineken",
+    "x": "Heineken Agência Ler o case"
+   },
+   {
+    "h": "/cases/fmu-virtual",
+    "x": "FMU: Recorde de Matrículas com Growth Operacional Educação Ler o case"
+   },
+   {
+    "h": "/cases/cruzeiro-sul",
+    "x": "Cruzeiro do Sul Virtual Educação Ler o case"
+   },
+   {
+    "h": "/cases/lindoya",
+    "x": "Lindoya Thermal Ecommerce Ler o case"
+   },
+   {
+    "h": "/cases/anhembi-morumbi",
+    "x": "Anhembi Morumbi Educação Ler o case"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog Ler artigos"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais Ver materiais"
+   }
+  ]
+ },
+ "/servicos": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Quatro frentes, uma operação de ABM rodando junto."
+   },
+   {
+    "t": "p",
+    "x": "Implementamos a máquina de vendas: automações e outreach hiper personalizado com IA, conduzidos pela RevHackers , dentro do seu CRM e com a sua aprovação."
+   },
+   {
+    "t": "p",
+    "x": "Empresas que confiam na RevHackers"
+   },
+   {
+    "t": "h2",
+    "x": "Cada frente com passos claros."
+   },
+   {
+    "t": "p",
+    "x": "Frente 1"
+   },
+   {
+    "t": "h3",
+    "x": "IA no atendimento"
+   },
+   {
+    "t": "p",
+    "x": "Agentes treinados com o seu playbook qualificam leads, respondem dúvidas e agendam direto na agenda do seu time."
+   },
+   {
+    "t": "li",
+    "x": "Treinamento da IA"
+   },
+   {
+    "t": "li",
+    "x": "Setup de fluxos"
+   },
+   {
+    "t": "li",
+    "x": "Ativação"
+   },
+   {
+    "t": "li",
+    "x": "Passagem ou venda"
+   },
+   {
+    "t": "p",
+    "x": "Frente 2"
+   },
+   {
+    "t": "h3",
+    "x": "CRM e operação comercial"
+   },
+   {
+    "t": "p",
+    "x": "Seu CRM (HubSpot, Salesforce ou Pipedrive) estruturado com estágios, automações de follow-up e dashboards."
+   },
+   {
+    "t": "li",
+    "x": "Mapeamento de processos"
+   },
+   {
+    "t": "li",
+    "x": "Limpeza de dados"
+   },
+   {
+    "t": "li",
+    "x": "Implementação técnica"
+   },
+   {
+    "t": "li",
+    "x": "Playbook de vendas"
+   },
+   {
+    "t": "p",
+    "x": "Frente 3"
+   },
+   {
+    "t": "h3",
+    "x": "Tração e mídia paga"
+   },
+   {
+    "t": "p",
+    "x": "Campanhas B2B para as contas que você quer fechar, com rastreamento da origem de cada contrato."
+   },
+   {
+    "t": "li",
+    "x": "Auditoria de contas"
+   },
+   {
+    "t": "li",
+    "x": "Setup de rastreamento"
+   },
+   {
+    "t": "li",
+    "x": "Lançamento de campanhas"
+   },
+   {
+    "t": "li",
+    "x": "Otimização diária"
+   },
+   {
+    "t": "p",
+    "x": "Frente 4"
+   },
+   {
+    "t": "h3",
+    "x": "Founder-led growth"
+   },
+   {
+    "t": "p",
+    "x": "A autoridade do fundador e o site da empresa como canais de aquisição B2B."
+   },
+   {
+    "t": "li",
+    "x": "Diagnóstico de perfil"
+   },
+   {
+    "t": "li",
+    "x": "Linha editorial"
+   },
+   {
+    "t": "li",
+    "x": "Produção e distribuição"
+   },
+   {
+    "t": "li",
+    "x": "Conversão"
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico de 30 minutos"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "Ver detalhes"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ver detalhes"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Ver detalhes"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Ver detalhes"
+   }
+  ]
+ },
+ "/servicos/ecossistema-crm": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Ecossistema & CRM"
+   },
+   {
+    "t": "p",
+    "x": "A verdade sobre sua receita está nos dados. Centralize sua operação e elimine os 'pontos cegos' do funil."
+   },
+   {
+    "t": "h2",
+    "x": "As entregas deste serviço."
+   },
+   {
+    "t": "li",
+    "x": "Implementação de CRM Configuração profissional (HubSpot, Salesforce, Pipedrive) alinhada ao seu processo de vendas real."
+   },
+   {
+    "t": "h3",
+    "x": "Implementação de CRM"
+   },
+   {
+    "t": "p",
+    "x": "Configuração profissional (HubSpot, Salesforce, Pipedrive) alinhada ao seu processo de vendas real."
+   },
+   {
+    "t": "li",
+    "x": "Integração Total Conectamos Marketing, Vendas e CS. Chega de planilhas soltas e dados desencontrados."
+   },
+   {
+    "t": "h3",
+    "x": "Integração Total"
+   },
+   {
+    "t": "p",
+    "x": "Conectamos Marketing, Vendas e CS. Chega de planilhas soltas e dados desencontrados."
+   },
+   {
+    "t": "li",
+    "x": "Dashboards de Revenue Tenha visão em tempo real de CAC, LTV, Churn e Pipeline Velocity."
+   },
+   {
+    "t": "h3",
+    "x": "Dashboards de Revenue"
+   },
+   {
+    "t": "p",
+    "x": "Tenha visão em tempo real de CAC, LTV, Churn e Pipeline Velocity."
+   },
+   {
+    "t": "li",
+    "x": "Gestão de Pipeline Processos claros de passagem de bastão (Handoff) para garantir que nenhum lead se perca."
+   },
+   {
+    "t": "h3",
+    "x": "Gestão de Pipeline"
+   },
+   {
+    "t": "p",
+    "x": "Processos claros de passagem de bastão (Handoff) para garantir que nenhum lead se perca."
+   },
+   {
+    "t": "h2",
+    "x": "Do primeiro passo à operação rodando."
+   },
+   {
+    "t": "li",
+    "x": "1 Mapeamento de Processos Desenhamos o fluxo ideal da sua operação comercial."
+   },
+   {
+    "t": "h3",
+    "x": "Mapeamento de Processos"
+   },
+   {
+    "t": "p",
+    "x": "Desenhamos o fluxo ideal da sua operação comercial."
+   },
+   {
+    "t": "li",
+    "x": "2 Limpeza de Dados Higienização da base e padronização de campos."
+   },
+   {
+    "t": "h3",
+    "x": "Limpeza de Dados"
+   },
+   {
+    "t": "p",
+    "x": "Higienização da base e padronização de campos."
+   },
+   {
+    "t": "li",
+    "x": "3 Implementação Técnica Setup de ferramentas e integrações via API/Webhook."
+   },
+   {
+    "t": "h3",
+    "x": "Implementação Técnica"
+   },
+   {
+    "t": "p",
+    "x": "Setup de ferramentas e integrações via API/Webhook."
+   },
+   {
+    "t": "li",
+    "x": "4 Playbook de Vendas Treinamento do time para garantir a adoção do CRM."
+   },
+   {
+    "t": "h3",
+    "x": "Playbook de Vendas"
+   },
+   {
+    "t": "p",
+    "x": "Treinamento do time para garantir a adoção do CRM."
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico de 30 minutos"
+   }
+  ]
+ },
+ "/servicos/automacao-inteligente": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Automação Inteligente + IA"
+   },
+   {
+    "t": "p",
+    "x": "Implementamos agentes de IA que qualificam e conduzem o lead pelo funil até o momento de compra, para o seu time focar em quem quer comprar."
+   },
+   {
+    "t": "h2",
+    "x": "As entregas deste serviço."
+   },
+   {
+    "t": "li",
+    "x": "Agentes SDR via IA Desenvolvemos 'funcionários digitais' treinados com metodologias de vendas (Spin Selling, BANT) para atender e qualificar leads."
+   },
+   {
+    "t": "h3",
+    "x": "Agentes SDR via IA"
+   },
+   {
+    "t": "p",
+    "x": "Desenvolvemos 'funcionários digitais' treinados com metodologias de vendas (Spin Selling, BANT) para atender e qualificar leads."
+   },
+   {
+    "t": "li",
+    "x": "Filtro de Curiosos O agente identifica quem é apenas 'curioso' e quem é comprador. Seu time humano só fala com quem tem real intenção de compra."
+   },
+   {
+    "t": "h3",
+    "x": "Filtro de Curiosos"
+   },
+   {
+    "t": "p",
+    "x": "O agente identifica quem é apenas 'curioso' e quem é comprador. Seu time humano só fala com quem tem real intenção de compra."
+   },
+   {
+    "t": "li",
+    "x": "Jornada Automatizada Conduzimos o lead do primeiro clique até o agendamento da reunião ou checkout, resolvendo dúvidas e quebrando objeções no caminho."
+   },
+   {
+    "t": "h3",
+    "x": "Jornada Automatizada"
+   },
+   {
+    "t": "p",
+    "x": "Conduzimos o lead do primeiro clique até o agendamento da reunião ou checkout, resolvendo dúvidas e quebrando objeções no caminho."
+   },
+   {
+    "t": "li",
+    "x": "Eficiência Energética Pare de gastar energia com leads frios. Automatize o topo de funil e foque seus closers no fechamento."
+   },
+   {
+    "t": "h3",
+    "x": "Eficiência Energética"
+   },
+   {
+    "t": "p",
+    "x": "Pare de gastar energia com leads frios. Automatize o topo de funil e foque seus closers no fechamento."
+   },
+   {
+    "t": "h2",
+    "x": "Do primeiro passo à operação rodando."
+   },
+   {
+    "t": "li",
+    "x": "1 Treinamento do Agente Alimentamos a IA com seus melhores scripts, objeções e dados do produto."
+   },
+   {
+    "t": "h3",
+    "x": "Treinamento do Agente"
+   },
+   {
+    "t": "p",
+    "x": "Alimentamos a IA com seus melhores scripts, objeções e dados do produto."
+   },
+   {
+    "t": "li",
+    "x": "2 Setup de Fluxos Desenhamos o caminho que o lead vai percorrer (WhatsApp/Email)."
+   },
+   {
+    "t": "h3",
+    "x": "Setup de Fluxos"
+   },
+   {
+    "t": "p",
+    "x": "Desenhamos o caminho que o lead vai percorrer (WhatsApp/Email)."
+   },
+   {
+    "t": "li",
+    "x": "3 Ativação O agente assume o atendimento inicial instantaneamente."
+   },
+   {
+    "t": "h3",
+    "x": "Ativação"
+   },
+   {
+    "t": "p",
+    "x": "O agente assume o atendimento inicial instantaneamente."
+   },
+   {
+    "t": "li",
+    "x": "4 Handoff ou Venda Leads quentes são agendados; curiosos são nutridos automaticamente."
+   },
+   {
+    "t": "h3",
+    "x": "Handoff ou Venda"
+   },
+   {
+    "t": "p",
+    "x": "Leads quentes são agendados; curiosos são nutridos automaticamente."
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico de 30 minutos"
+   }
+  ]
+ },
+ "/servicos/founder-led-growth": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Founder-Led Growth"
+   },
+   {
+    "t": "p",
+    "x": "Transforme a marca pessoal do fundador em um canal de aquisição da empresa."
+   },
+   {
+    "t": "h2",
+    "x": "As entregas deste serviço."
+   },
+   {
+    "t": "li",
+    "x": "Posicionamento de Autoridade Definimos sua narrativa única para se destacar no ruído do LinkedIn."
+   },
+   {
+    "t": "h3",
+    "x": "Posicionamento de Autoridade"
+   },
+   {
+    "t": "p",
+    "x": "Definimos sua narrativa única para se destacar no ruído do LinkedIn."
+   },
+   {
+    "t": "li",
+    "x": "Content Engine Produção de conteúdo estratégico que gera demanda, não apenas likes."
+   },
+   {
+    "t": "h3",
+    "x": "Content Engine"
+   },
+   {
+    "t": "p",
+    "x": "Produção de conteúdo estratégico que gera demanda, não apenas likes."
+   },
+   {
+    "t": "li",
+    "x": "Social Selling Estratégias para transformar conexões e engajamento em reuniões de vendas."
+   },
+   {
+    "t": "h3",
+    "x": "Social Selling"
+   },
+   {
+    "t": "p",
+    "x": "Estratégias para transformar conexões e engajamento em reuniões de vendas."
+   },
+   {
+    "t": "li",
+    "x": "Escala de Rede Crescimento acelerado de conexões com o ICP (Perfil de Cliente Ideal) exato."
+   },
+   {
+    "t": "h3",
+    "x": "Escala de Rede"
+   },
+   {
+    "t": "p",
+    "x": "Crescimento acelerado de conexões com o ICP (Perfil de Cliente Ideal) exato."
+   },
+   {
+    "t": "h2",
+    "x": "Do primeiro passo à operação rodando."
+   },
+   {
+    "t": "li",
+    "x": "1 Diagnóstico de Perfil Análise da sua presença digital atual e benchmarks."
+   },
+   {
+    "t": "h3",
+    "x": "Diagnóstico de Perfil"
+   },
+   {
+    "t": "p",
+    "x": "Análise da sua presença digital atual e benchmarks."
+   },
+   {
+    "t": "li",
+    "x": "2 Linha Editorial Definição de temas proprietários e tom de voz."
+   },
+   {
+    "t": "h3",
+    "x": "Linha Editorial"
+   },
+   {
+    "t": "p",
+    "x": "Definição de temas proprietários e tom de voz."
+   },
+   {
+    "t": "li",
+    "x": "3 Produção e Distribuição Rotina de publicação consistente e otimizada."
+   },
+   {
+    "t": "h3",
+    "x": "Produção e Distribuição"
+   },
+   {
+    "t": "p",
+    "x": "Rotina de publicação consistente e otimizada."
+   },
+   {
+    "t": "li",
+    "x": "4 Conversão Scripts e abordagens para levar o engajamento para o CRM."
+   },
+   {
+    "t": "h3",
+    "x": "Conversão"
+   },
+   {
+    "t": "p",
+    "x": "Scripts e abordagens para levar o engajamento para o CRM."
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico de 30 minutos"
+   }
+  ]
+ },
+ "/servicos/tracao-midia-paga": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Tração & Mídia Paga"
+   },
+   {
+    "t": "p",
+    "x": "Chega de métricas de vaidade. Transformamos budget de mídia em pipeline de vendas previsível e qualificado."
+   },
+   {
+    "t": "h2",
+    "x": "As entregas deste serviço."
+   },
+   {
+    "t": "li",
+    "x": "Arquitetura de Tráfego B2B Não compramos cliques, compramos intenção. Campanhas desenhadas para atingir decisores no momento de compra."
+   },
+   {
+    "t": "h3",
+    "x": "Arquitetura de Tráfego B2B"
+   },
+   {
+    "t": "p",
+    "x": "Não compramos cliques, compramos intenção. Campanhas desenhadas para atingir decisores no momento de compra."
+   },
+   {
+    "t": "li",
+    "x": "Account-Based Ads Mire nos logotipos que você quer fechar. Campanhas hiper-segmentadas para listas de contas alvo."
+   },
+   {
+    "t": "h3",
+    "x": "Account-Based Ads"
+   },
+   {
+    "t": "p",
+    "x": "Mire nos logotipos que você quer fechar. Campanhas hiper-segmentadas para listas de contas alvo."
+   },
+   {
+    "t": "li",
+    "x": "Criativos de Alta Conversão Ads que não parecem ads. Formatos nativos e copywriting direto que geram curiosidade e clique."
+   },
+   {
+    "t": "h3",
+    "x": "Criativos de Alta Conversão"
+   },
+   {
+    "t": "p",
+    "x": "Ads que não parecem ads. Formatos nativos e copywriting direto que geram curiosidade e clique."
+   },
+   {
+    "t": "li",
+    "x": "Tracking & Atribuição Saiba exatamente qual campanha, anúncio e palavra-chave gerou o contrato fechado."
+   },
+   {
+    "t": "h3",
+    "x": "Tracking & Atribuição"
+   },
+   {
+    "t": "p",
+    "x": "Saiba exatamente qual campanha, anúncio e palavra-chave gerou o contrato fechado."
+   },
+   {
+    "t": "h2",
+    "x": "Do primeiro passo à operação rodando."
+   },
+   {
+    "t": "li",
+    "x": "1 Auditoria de Contas Identificamos onde você está queimando dinheiro hoje."
+   },
+   {
+    "t": "h3",
+    "x": "Auditoria de Contas"
+   },
+   {
+    "t": "p",
+    "x": "Identificamos onde você está queimando dinheiro hoje."
+   },
+   {
+    "t": "li",
+    "x": "2 Setup de Rastreamento Configuramos o tracking server-side para dados confiáveis."
+   },
+   {
+    "t": "h3",
+    "x": "Setup de Rastreamento"
+   },
+   {
+    "t": "p",
+    "x": "Configuramos o tracking server-side para dados confiáveis."
+   },
+   {
+    "t": "li",
+    "x": "3 Lançamento de Campanhas Estruturamos campanhas segregadas por nível de consciência do lead."
+   },
+   {
+    "t": "h3",
+    "x": "Lançamento de Campanhas"
+   },
+   {
+    "t": "p",
+    "x": "Estruturamos campanhas segregadas por nível de consciência do lead."
+   },
+   {
+    "t": "li",
+    "x": "4 Otimização Diária Ajustes de lances, negativação e testes A/B constantes."
+   },
+   {
+    "t": "h3",
+    "x": "Otimização Diária"
+   },
+   {
+    "t": "p",
+    "x": "Ajustes de lances, negativação e testes A/B constantes."
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico de 30 minutos"
+   }
+  ]
+ },
+ "/servicos/web-conversion": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Web & Conversion"
+   },
+   {
+    "t": "p",
+    "x": "Transforme seu site em uma máquina de vendas. Design, velocidade e arquitetura focada em conversão B2B."
+   },
+   {
+    "t": "h2",
+    "x": "As entregas deste serviço."
+   },
+   {
+    "t": "li",
+    "x": "High-Performance Dev Sites ultra-rápidos (Score 90+) que ranqueiam melhor no Google."
+   },
+   {
+    "t": "h3",
+    "x": "High-Performance Dev"
+   },
+   {
+    "t": "p",
+    "x": "Sites ultra-rápidos (Score 90+) que ranqueiam melhor no Google."
+   },
+   {
+    "t": "li",
+    "x": "Conversion Design Layouts que guiam o olhar do decisor para o botão de 'Agendar Demo'."
+   },
+   {
+    "t": "h3",
+    "x": "Conversion Design"
+   },
+   {
+    "t": "p",
+    "x": "Layouts que guiam o olhar do decisor para o botão de 'Agendar Demo'."
+   },
+   {
+    "t": "li",
+    "x": "SEO Técnico Estrutura semântica perfeita para dominar as keywords do seu nicho."
+   },
+   {
+    "t": "h3",
+    "x": "SEO Técnico"
+   },
+   {
+    "t": "p",
+    "x": "Estrutura semântica perfeita para dominar as keywords do seu nicho."
+   },
+   {
+    "t": "li",
+    "x": "CMS Headless Gestão de conteúdo flexível para seu time de marketing voar sem depender de TI."
+   },
+   {
+    "t": "h3",
+    "x": "CMS Headless"
+   },
+   {
+    "t": "p",
+    "x": "Gestão de conteúdo flexível para seu time de marketing voar sem depender de TI."
+   },
+   {
+    "t": "h2",
+    "x": "Do primeiro passo à operação rodando."
+   },
+   {
+    "t": "li",
+    "x": "1 UX/UI Audit Análise de fricção e oportunidades de melhoria no fluxo atual."
+   },
+   {
+    "t": "h3",
+    "x": "UX/UI Audit"
+   },
+   {
+    "t": "p",
+    "x": "Análise de fricção e oportunidades de melhoria no fluxo atual."
+   },
+   {
+    "t": "li",
+    "x": "2 Wireframe & Copy Estrutura de persuasão antes de qualquer linha de código."
+   },
+   {
+    "t": "h3",
+    "x": "Wireframe & Copy"
+   },
+   {
+    "t": "p",
+    "x": "Estrutura de persuasão antes de qualquer linha de código."
+   },
+   {
+    "t": "li",
+    "x": "3 Desenvolvimento Stack moderna (Next.js/React) para performance de elite."
+   },
+   {
+    "t": "h3",
+    "x": "Desenvolvimento"
+   },
+   {
+    "t": "p",
+    "x": "Stack moderna (Next.js/React) para performance de elite."
+   },
+   {
+    "t": "li",
+    "x": "4 Analytics Setup Tagueamento avançado para medir cada clique e scroll."
+   },
+   {
+    "t": "h3",
+    "x": "Analytics Setup"
+   },
+   {
+    "t": "p",
+    "x": "Tagueamento avançado para medir cada clique e scroll."
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico de 30 minutos"
+   }
+  ]
+ },
+ "/servicos/ai-operations": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Operações com IA"
+   },
+   {
+    "t": "p",
+    "x": "Agentes de IA que assumem tarefas cognitivas complexas."
+   },
+   {
+    "t": "h2",
+    "x": "As entregas deste serviço."
+   },
+   {
+    "t": "li",
+    "x": "Agentes de suporte Atendimento de primeiro nível feito por agentes de IA, com supervisão humana."
+   },
+   {
+    "t": "h3",
+    "x": "Agentes de suporte"
+   },
+   {
+    "t": "p",
+    "x": "Atendimento de primeiro nível feito por agentes de IA, com supervisão humana."
+   },
+   {
+    "t": "li",
+    "x": "IA de pré-vendas Qualificação de leads inbound e agendamento automático de reuniões."
+   },
+   {
+    "t": "h3",
+    "x": "IA de pré-vendas"
+   },
+   {
+    "t": "p",
+    "x": "Qualificação de leads inbound e agendamento automático de reuniões."
+   },
+   {
+    "t": "li",
+    "x": "IA de conteúdo Geração de briefings, posts e artigos baseados na voz da sua marca."
+   },
+   {
+    "t": "h3",
+    "x": "IA de conteúdo"
+   },
+   {
+    "t": "p",
+    "x": "Geração de briefings, posts e artigos baseados na voz da sua marca."
+   },
+   {
+    "t": "li",
+    "x": "Operações internas Automação de onboarding, contratos e relatórios financeiros."
+   },
+   {
+    "t": "h3",
+    "x": "Operações internas"
+   },
+   {
+    "t": "p",
+    "x": "Automação de onboarding, contratos e relatórios financeiros."
+   },
+   {
+    "t": "h2",
+    "x": "Do primeiro passo à operação rodando."
+   },
+   {
+    "t": "li",
+    "x": "1 Mapeamento Onde seu time gasta mais tempo com tarefas repetitivas?"
+   },
+   {
+    "t": "h3",
+    "x": "Mapeamento"
+   },
+   {
+    "t": "p",
+    "x": "Onde seu time gasta mais tempo com tarefas repetitivas?"
+   },
+   {
+    "t": "li",
+    "x": "2 Treinamento sob medida Treinamos o modelo com seus dados proprietários (RAG)."
+   },
+   {
+    "t": "h3",
+    "x": "Treinamento sob medida"
+   },
+   {
+    "t": "p",
+    "x": "Treinamos o modelo com seus dados proprietários (RAG)."
+   },
+   {
+    "t": "li",
+    "x": "3 Integração Conectamos o agente ao seu Slack, CRM e Email."
+   },
+   {
+    "t": "h3",
+    "x": "Integração"
+   },
+   {
+    "t": "p",
+    "x": "Conectamos o agente ao seu Slack, CRM e Email."
+   },
+   {
+    "t": "li",
+    "x": "4 Supervisão Supervisão humana para garantir qualidade e evolução contínua."
+   },
+   {
+    "t": "h3",
+    "x": "Supervisão"
+   },
+   {
+    "t": "p",
+    "x": "Supervisão humana para garantir qualidade e evolução contínua."
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico de 30 minutos"
+   }
+  ]
+ },
+ "/quem-somos": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Não entregamos apresentações de slides. Instalamos sistemas de engenharia de receita."
+   },
+   {
+    "t": "p",
+    "x": "Combinamos engenharia de dados, IA e estratégia Go-To-Market para transformar vendas B2B. Claude Partner Network e Google for Startups."
+   },
+   {
+    "t": "h2",
+    "x": "Giulliano Alves, fundador, com agentes de IA."
+   },
+   {
+    "t": "p",
+    "x": "A operação é conduzida pelo fundador, com agentes de IA executando a rotina."
+   },
+   {
+    "t": "p",
+    "x": "Na RevHackers, nós eliminamos o \"achismo\" e a vaidade corporativa das operações de vendas B2B."
+   },
+   {
+    "t": "p",
+    "x": "Nossa missão é instalar uma arquitetura de receita previsível baseada em dados, automações de CRM e inteligência artificial."
+   },
+   {
+    "t": "p",
+    "x": "Giulliano Alves, fundador da RevHackers"
+   },
+   {
+    "t": "h2",
+    "x": "Arquitetura de receita no lugar do achismo."
+   },
+   {
+    "t": "p",
+    "x": "Substituímos o \"achismo\" por uma estrutura de vendas previsível e automatizada."
+   },
+   {
+    "t": "h3",
+    "x": "Origem"
+   },
+   {
+    "t": "p",
+    "x": "Nascemos como GrowthAG. Percebemos cedo que vaidade e métrica de fachada não sustentam operações sérias. Onde o mercado via criatividade, instalamos processos."
+   },
+   {
+    "t": "h3",
+    "x": "Evolução"
+   },
+   {
+    "t": "p",
+    "x": "Evoluímos para a RevHackers. Deixamos de ser agência para ser laboratório. Hoje, instalamos a arquitetura de receita que suporta o próximo nível de escala B2B."
+   },
+   {
+    "t": "h2",
+    "x": "O que guia a nossa atuação."
+   },
+   {
+    "t": "h3",
+    "x": "Orientação por dados"
+   },
+   {
+    "t": "p",
+    "x": "Todas as decisões e estratégias são fundamentadas em dados concretos, análises aprofundadas e evidências mensuráveis, não em suposições ou tendências passageiras."
+   },
+   {
+    "t": "h3",
+    "x": "Inovação constante"
+   },
+   {
+    "t": "p",
+    "x": "Buscamos continuamente novas tecnologias, metodologias e abordagens para garantir que nossos clientes estejam sempre à frente em suas estratégias de crescimento."
+   },
+   {
+    "t": "h3",
+    "x": "Transparência"
+   },
+   {
+    "t": "p",
+    "x": "Mantemos comunicação clara e honesta sobre resultados, desafios e oportunidades, construindo relações de confiança duradouras com nossos clientes e parceiros."
+   },
+   {
+    "t": "h3",
+    "x": "Resultados mensuráveis"
+   },
+   {
+    "t": "p",
+    "x": "Focamos em KPIs claros e resultados tangíveis que impactam diretamente o crescimento e a lucratividade dos negócios que atendemos."
+   },
+   {
+    "t": "h3",
+    "x": "Transferência de conhecimento"
+   },
+   {
+    "t": "p",
+    "x": "Não apenas implementamos soluções, mas capacitamos equipes para que possam continuar evoluindo e executando estratégias de crescimento com autonomia."
+   },
+   {
+    "t": "h3",
+    "x": "Excelência técnica"
+   },
+   {
+    "t": "p",
+    "x": "Mantemos o mais alto padrão de qualidade técnica em nossas implementações, estratégias e recomendações, com atualização constante das práticas e das ferramentas."
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico de 30 minutos"
+   }
+  ]
+ },
+ "/metodologia": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Receita previsível em 90 dias, com IA e CRM trabalhando por você."
+   },
+   {
+    "t": "p",
+    "x": "Integramos GTM, RevOps e IA em quatro motores, instalados na ordem certa."
+   },
+   {
+    "t": "h2",
+    "x": "Quatro regras que guiam toda implementação."
+   },
+   {
+    "t": "h3",
+    "x": "Dados antes de campanha"
+   },
+   {
+    "t": "p",
+    "x": "Primeiro mapeamos funil, dados e ferramentas. Só depois investimos em aquisição."
+   },
+   {
+    "t": "h3",
+    "x": "Fundação antes de escala"
+   },
+   {
+    "t": "p",
+    "x": "CRM, rastreio e automações entram primeiro. Escalar sobre dado sujo só aumenta o vazamento."
+   },
+   {
+    "t": "h3",
+    "x": "Dentro do seu ambiente"
+   },
+   {
+    "t": "p",
+    "x": "Instalamos tudo nas suas ferramentas, com acesso e visão para o seu time."
+   },
+   {
+    "t": "h3",
+    "x": "Medido até o contrato"
+   },
+   {
+    "t": "p",
+    "x": "Cada campanha é rastreada até a receita, para saber o que realmente gerou fechamento."
+   },
+   {
+    "t": "h2",
+    "x": "A engenharia da venda."
+   },
+   {
+    "t": "p",
+    "x": "Não vendemos horas de consultoria. Montamos estes quatro motores na sua operação."
+   },
+   {
+    "t": "h3",
+    "x": "Aquisição previsível"
+   },
+   {
+    "t": "p",
+    "x": "Campanhas B2B, inbound e outbound, com teto de CAC calculado antes de investir."
+   },
+   {
+    "t": "li",
+    "x": "Campanhas separadas por nível de consciência do lead"
+   },
+   {
+    "t": "li",
+    "x": "Anúncios por conta alvo, mirando as empresas que você quer fechar"
+   },
+   {
+    "t": "li",
+    "x": "Testes A/B e ajustes constantes de lances e públicos"
+   },
+   {
+    "t": "h3",
+    "x": "IA que filtra curiosos"
+   },
+   {
+    "t": "p",
+    "x": "A qualificação corta quem não tem verba e agenda só quem tem dor real. Seu vendedor fala com quem importa."
+   },
+   {
+    "t": "li",
+    "x": "Qualificação automática dos leads que entram"
+   },
+   {
+    "t": "li",
+    "x": "Agendamento de reunião direto na agenda do vendedor"
+   },
+   {
+    "t": "h3",
+    "x": "Follow-up automático"
+   },
+   {
+    "t": "p",
+    "x": "O sistema acompanha o lead com consistência até ele marcar na agenda, sem depender de memória."
+   },
+   {
+    "t": "li",
+    "x": "Réguas de nutrição por etapa do funil"
+   },
+   {
+    "t": "li",
+    "x": "Nenhum lead fica sem próximo passo definido"
+   },
+   {
+    "t": "h3",
+    "x": "CRM como fonte da verdade"
+   },
+   {
+    "t": "p",
+    "x": "Pipeline limpo, etapas claras e motivo registrado em toda oportunidade perdida."
+   },
+   {
+    "t": "li",
+    "x": "Higienização da base e padronização de campos"
+   },
+   {
+    "t": "li",
+    "x": "Passagem de bastão clara entre marketing, vendas e pós-venda"
+   },
+   {
+    "t": "li",
+    "x": "Painéis de receita com visão do funil de ponta a ponta"
+   },
+   {
+    "t": "h2",
+    "x": "O que fazemos e o que você recebe em cada etapa."
+   },
+   {
+    "t": "p",
+    "x": "O ciclo inicial dura 90 dias, em quatro etapas."
+   },
+   {
+    "t": "li",
+    "x": "1 Diagnóstico profundo Mergulho nos dados atuais, auditoria do CRM e conversa com quem opera, para achar os gargalos reais de receita. Você recebe Diagnóstico da operação Plano de 90 dias"
+   },
+   {
+    "t": "h3",
+    "x": "Diagnóstico profundo"
+   },
+   {
+    "t": "p",
+    "x": "Mergulho nos dados atuais, auditoria do CRM e conversa com quem opera, para achar os gargalos reais de receita."
+   },
+   {
+    "t": "p",
+    "x": "Você recebe"
+   },
+   {
+    "t": "li",
+    "x": "Diagnóstico da operação"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias"
+   },
+   {
+    "t": "li",
+    "x": "2 Fundação de receita Limpeza de dados, tracking correto, definição de ICP e a arquitetura de CRM certa. Você recebe CRM configurado Rastreio instalado Automações no ar"
+   },
+   {
+    "t": "h3",
+    "x": "Fundação de receita"
+   },
+   {
+    "t": "p",
+    "x": "Limpeza de dados, tracking correto, definição de ICP e a arquitetura de CRM certa."
+   },
+   {
+    "t": "li",
+    "x": "CRM configurado"
+   },
+   {
+    "t": "li",
+    "x": "Rastreio instalado"
+   },
+   {
+    "t": "li",
+    "x": "Automações no ar"
+   },
+   {
+    "t": "li",
+    "x": "3 Ciclos de crescimento Campanhas de aquisição, réguas de nutrição e testes A/B de conversão nos canais pagos. Você recebe Campanhas rodando Réguas de nutrição Testes de conversão"
+   },
+   {
+    "t": "h3",
+    "x": "Ciclos de crescimento"
+   },
+   {
+    "t": "p",
+    "x": "Campanhas de aquisição, réguas de nutrição e testes A/B de conversão nos canais pagos."
+   },
+   {
+    "t": "li",
+    "x": "Campanhas rodando"
+   },
+   {
+    "t": "li",
+    "x": "Réguas de nutrição"
+   },
+   {
+    "t": "li",
+    "x": "Testes de conversão"
+   },
+   {
+    "t": "li",
+    "x": "4 Escala e otimização Ajustes toda semana, dados de coorte, novos canais e automação de retenção. A rotina passa ao seu time quando anda sozinha. Você recebe Operação rodando Time treinado"
+   },
+   {
+    "t": "h3",
+    "x": "Escala e otimização"
+   },
+   {
+    "t": "p",
+    "x": "Ajustes toda semana, dados de coorte, novos canais e automação de retenção. A rotina passa ao seu time quando anda sozinha."
+   },
+   {
+    "t": "li",
+    "x": "Operação rodando"
+   },
+   {
+    "t": "li",
+    "x": "Time treinado"
+   },
+   {
+    "t": "h2",
+    "x": "Agentes de IA executam. O fundador conduz."
+   },
+   {
+    "t": "p",
+    "x": "A operação é conduzida pelo Giulliano Alves, fundador, com agentes de IA cuidando da rotina."
+   },
+   {
+    "t": "h3",
+    "x": "O que os agentes fazem"
+   },
+   {
+    "t": "li",
+    "x": "Qualificam os leads que chegam e marcam a reunião."
+   },
+   {
+    "t": "li",
+    "x": "Fazem o follow-up até o lead responder ou decidir."
+   },
+   {
+    "t": "li",
+    "x": "Atualizam o CRM e mantêm o pipeline em ordem."
+   },
+   {
+    "t": "li",
+    "x": "Montam os relatórios para a revisão semanal."
+   },
+   {
+    "t": "h3",
+    "x": "Com o que trabalhamos"
+   },
+   {
+    "t": "li",
+    "x": "CRM HubSpot, Salesforce e Pipedrive, conforme o seu processo."
+   },
+   {
+    "t": "li",
+    "x": "Integrações Marketing, vendas e pós-venda conectados por API e webhook."
+   },
+   {
+    "t": "li",
+    "x": "Rastreio Tracking server-side para dados confiáveis."
+   },
+   {
+    "t": "li",
+    "x": "IA Agentes de IA sobre a sua base e as suas regras."
+   },
+   {
+    "t": "h2",
+    "x": "Da operação no improviso à receita com processo."
+   },
+   {
+    "t": "p",
+    "x": "Antes"
+   },
+   {
+    "t": "li",
+    "x": "Leads se perdem sem ninguém perceber"
+   },
+   {
+    "t": "li",
+    "x": "Dados espalhados em planilhas"
+   },
+   {
+    "t": "li",
+    "x": "Vendedor gasta tempo com quem não compra"
+   },
+   {
+    "t": "li",
+    "x": "Não se sabe qual campanha gerou o contrato"
+   },
+   {
+    "t": "p",
+    "x": "Depois"
+   },
+   {
+    "t": "li",
+    "x": "Todo lead tem dono e próximo passo"
+   },
+   {
+    "t": "li",
+    "x": "Dados conectados em um único CRM"
+   },
+   {
+    "t": "li",
+    "x": "Vendedor fala só com lead qualificado"
+   },
+   {
+    "t": "li",
+    "x": "Cada fechamento rastreado até a origem"
+   },
+   {
+    "t": "h2",
+    "x": "Respostas diretas antes de você decidir."
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/booking",
+    "x": "Agendar diagnóstico de 30 minutos"
+   }
+  ]
+ },
+ "/materiais": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Frameworks e playbooks para rodar a sua operação de receita."
+   },
+   {
+    "t": "p",
+    "x": "Guias, frameworks e templates de GTM prontos para aplicar no seu CRM."
+   },
+   {
+    "t": "p",
+    "x": "Guia"
+   },
+   {
+    "t": "h3",
+    "x": "Do post ao contrato: o painel que falta para medir cada etapa"
+   },
+   {
+    "t": "p",
+    "x": "Um guia para ligar o pedido de material ao contato no CRM, separar o que está medido do que não está e montar um painel de impressões até…"
+   },
+   {
+    "t": "h3",
+    "x": "Revisão diária de Google Ads: ler tudo, propor com identificador e executar só o aprovado"
+   },
+   {
+    "t": "p",
+    "x": "Um método para ler a conta todos os dias, propor alterações com identificador completo, executar só o que uma pessoa aprovou pelo nome e…"
+   },
+   {
+    "t": "h3",
+    "x": "Consentimento e medição: como o aceite muda o que o anúncio aprende"
+   },
+   {
+    "t": "p",
+    "x": "Um guia para montar a medição que começa negada, grava a origem só após o aceite, separa eventos de análise de conversões no Google Ads e…"
+   },
+   {
+    "t": "h3",
+    "x": "Origem perdida no redirecionamento: como manter o rastreio do clique até o CRM"
+   },
+   {
+    "t": "p",
+    "x": "Um guia para localizar onde a origem do clique se perde no redirecionamento até o CRM, com cookie de primeiro clique após consentimento,…"
+   },
+   {
+    "t": "h3",
+    "x": "Vaga é sinal: quando uma contratação vira motivo de abordagem"
+   },
+   {
+    "t": "p",
+    "x": "Um método para triar vagas de receita, confirmar fonte e data e separar hipótese de fato antes de citar uma contratação em mensagem, com…"
+   },
+   {
+    "t": "h3",
+    "x": "Quem revisa o revisor: dupla checagem antes de cada convite com IA"
+   },
+   {
+    "t": "p",
+    "x": "Um método para separar redação e conferência de mensagens de prospecção com IA, com conferência fato a fato, revisão independente do lead,…"
+   },
+   {
+    "t": "h3",
+    "x": "Limites e ritmo seguro para cadências de LinkedIn"
+   },
+   {
+    "t": "p",
+    "x": "Um método prático para registrar tetos, distribuir o ritmo de envios e definir regras de parada em cadências de LinkedIn. Inclui tabela de…"
+   },
+   {
+    "t": "h3",
+    "x": "Oferta por lead: uma oferta por lead, não um PDF para todos"
+   },
+   {
+    "t": "p",
+    "x": "Um guia prático para montar uma oferta por lead em cadência: tipos de oferta, regra de pronto antes do lote, agenda para conversas, página…"
+   },
+   {
+    "t": "h3",
+    "x": "Robô que não comentou: o que uma passada sem resultado ensina sobre a régua"
+   },
+   {
+    "t": "p",
+    "x": "Um guia prático para ler uma passada de comentários sem resultado: funil completo, motivos de descarte, busca antes da régua, regra da…"
+   },
+   {
+    "t": "h3",
+    "x": "Comentário que vira conversa: a rotina diária de comentários que leem o post"
+   },
+   {
+    "t": "p",
+    "x": "Um guia prático para comentar em posts do público certo: fila com filtros e descartes registrados, triagem pela tese, quatro peças por…"
+   },
+   {
+    "t": "h3",
+    "x": "O que o feed do LinkedIn lê no seu post: identidade, isca e frequência"
+   },
+   {
+    "t": "p",
+    "x": "Um guia prático sobre os sinais que o feed do LinkedIn lê em cada post, com revisão de isca, texto genérico e hashtags, cadência semanal e…"
+   },
+   {
+    "t": "h3",
+    "x": "Pareto do alcance nos posts do LinkedIn: como achar os poucos que carregam o resultado"
+   },
+   {
+    "t": "p",
+    "x": "Um método para separar, em uma janela fechada de posts do LinkedIn, os poucos que concentram o alcance, com fórmulas simples, revisão por…"
+   },
+   {
+    "t": "h3",
+    "x": "ICP que diz não: filtros de empresa e de cargo na triagem"
+   },
+   {
+    "t": "p",
+    "x": "Uma triagem em duas camadas, empresa e pessoa, com exclusões permanentes, árvore de decisão para dúvidas e regra de que, na dúvida, a conta…"
+   },
+   {
+    "t": "h3",
+    "x": "Peso dos sinais na prospecção B2B: como ordenar a fila"
+   },
+   {
+    "t": "p",
+    "x": "Um método para classificar sinais de compra por fonte e peso, exigir fatos datados antes de montar a ficha e ordenar a fila de prospecção…"
+   },
+   {
+    "t": "h3",
+    "x": "Descarte antes do toque: filtro de prospecção, guia prático"
+   },
+   {
+    "t": "p",
+    "x": "Um filtro em três etapas para descartar candidatos antes do primeiro toque: motivos de descarte com critério, ficha só com fatos datados e…"
+   },
+   {
+    "t": "h3",
+    "x": "Ferramentas soltas × máquina: peças conectadas, guia prático"
+   },
+   {
+    "t": "p",
+    "x": "Como ligar LinkedIn, WhatsApp, e-mail, agenda, anúncios e CRM em uma operação com registro único, regras de parada e métricas por etapa."
+   },
+   {
+    "t": "h3",
+    "x": "Do sim ao CRM: aprovação que não esfria o lead, guia prático"
+   },
+   {
+    "t": "p",
+    "x": "Como tratar o sim de um lead em mensagem direta: classificar a resposta, entregar o material, registrar o contato no CRM e encaminhar a uma…"
+   },
+   {
+    "t": "h3",
+    "x": "Venda -> anúncio: ciclo fechado no Google Ads, guia prático"
+   },
+   {
+    "t": "p",
+    "x": "Um guia prático para fechar o ciclo entre anúncio e venda ganha no Google Ads, com origem gravada no CRM, identificador do clique,…"
+   },
+   {
+    "t": "h3",
+    "x": "CRM no centro: aprovação humana e envio com IA, guia prático"
+   },
+   {
+    "t": "p",
+    "x": "Um guia prático para aprovar rascunhos gerados por IA antes do envio, com congelamento do texto, tags de erro e estados da conversa, a…"
+   },
+   {
+    "t": "h3",
+    "x": "Captura de demanda: do post ao CRM, guia prático"
+   },
+   {
+    "t": "p",
+    "x": "Um método prático para transformar a atenção de uma publicação em pedido explícito, registrar o pedido no CRM com origem e conduzir o…"
+   },
+   {
+    "t": "h3",
+    "x": "Máquina de vendas como serviço: guia prático da captura à medição"
+   },
+   {
+    "t": "p",
+    "x": "Um guia prático para organizar a máquina de vendas em sete camadas, da demanda à medição, com entradas, saídas, papéis, métricas e um…"
+   },
+   {
+    "t": "h3",
+    "x": "Da Nota à Call: Guia Prático para Convites no LinkedIn"
+   },
+   {
+    "t": "p",
+    "x": "Como usar uma nota curta com fato público em convites de LinkedIn e esperar o pedido antes de apresentar a oferta."
+   },
+   {
+    "t": "h3",
+    "x": "Onde Sua Mensagem Cai: Guia Prático para Validar Fatos"
+   },
+   {
+    "t": "p",
+    "x": "Como classificar mensagens por precisão e personalização e aplicar cinco perguntas de checagem de fatos antes de qualquer envio."
+   },
+   {
+    "t": "h3",
+    "x": "Persistência ou Perseguição: Guia Prático para Follow-up"
+   },
+   {
+    "t": "p",
+    "x": "Como decidir quando insistir, quando mudar de abordagem e quando parar um follow-up automatizado sem virar perseguição."
+   },
+   {
+    "t": "h3",
+    "x": "Mala Direta ou Prospecção por Sinal: Guia Prático"
+   },
+   {
+    "t": "p",
+    "x": "Como separar mala direta de prospecção por sinal e escrever a primeira mensagem apenas a partir de um fato verificável com fonte."
+   },
+   {
+    "t": "h3",
+    "x": "A Cadência, Dia a Dia: Guia Prático"
+   },
+   {
+    "t": "p",
+    "x": "Como transformar a cadência de prospecção em agenda com dia, hora, teto e saída definidos, sem insistência."
+   },
+   {
+    "t": "h3",
+    "x": "Mensagem de Prospecção em 4 Peças: Guia Prático"
+   },
+   {
+    "t": "p",
+    "x": "Como estruturar uma mensagem de prospecção B2B em quatro peças, com fato datado, leitura, prova opcional e pergunta final."
+   },
+   {
+    "t": "h3",
+    "x": "Prospecção por Sinais e Validação de ICP: Guia Prático"
+   },
+   {
+    "t": "p",
+    "x": "Como validar ICP com sinais públicos e montar uma ficha com fatos datados antes de escrever qualquer mensagem de prospecção."
+   },
+   {
+    "t": "h3",
+    "x": "Conferência de fatos antes da prospecção com IA"
+   },
+   {
+    "t": "p",
+    "x": "Um método prático para conferir fatos, registrar evidências e revisar mensagens de prospecção com IA antes do envio. Inclui matriz de…"
+   },
+   {
+    "t": "p",
+    "x": "Framework"
+   },
+   {
+    "t": "h3",
+    "x": "Framework de Prospecção Ultra-Segmentada: 7 Campos de Filtro e Cadência Multicanal"
+   },
+   {
+    "t": "p",
+    "x": "Material oficial. Conteúdo prático e validado para sua operação."
+   },
+   {
+    "t": "h3",
+    "x": "Matriz de Roteamento de IA: Qual Modelo Usar em Cada Tarefa"
+   },
+   {
+    "t": "p",
+    "x": "Playbook"
+   },
+   {
+    "t": "h3",
+    "x": "Framework Prime: O Playbook Definitivo de Comentários de Autoridade no LinkedIn B2B"
+   },
+   {
+    "t": "h3",
+    "x": "Framework de Territórios e Segmentação de Contas B2B"
+   },
+   {
+    "t": "h3",
+    "x": "Guia de Precificação para Serviços/SaaS B2B"
+   },
+   {
+    "t": "h3",
+    "x": "Matriz de Compensação e Metas de Vendas B2B"
+   },
+   {
+    "t": "h3",
+    "x": "Playbook de passagem de Vendas para Customer Success"
+   },
+   {
+    "t": "h3",
+    "x": "Guia de Ação: Revenue Score"
+   },
+   {
+    "t": "h3",
+    "x": "Guia de Ação: Founder Score"
+   },
+   {
+    "t": "h3",
+    "x": "Guia de Ação: Site Score"
+   },
+   {
+    "t": "h3",
+    "x": "Guia de Ação: Growth Score"
+   },
+   {
+    "t": "h3",
+    "x": "Servidor de IA Local & Cluster de LLMs"
+   },
+   {
+    "t": "h3",
+    "x": "Como Estruturar Operação de Projetos no ClickUp para Times de Growth"
+   },
+   {
+    "t": "h3",
+    "x": "Como Conseguir Contato Direto de Decisores B2B"
+   },
+   {
+    "t": "h3",
+    "x": "Vendas por timing: quando abordar cada prospect"
+   },
+   {
+    "t": "h3",
+    "x": "Guia de Outreach Personalizado no LinkedIn"
+   },
+   {
+    "t": "h3",
+    "x": "Guia prático de estratégia de entrada no mercado e operação de vendas B2B"
+   },
+   {
+    "t": "h3",
+    "x": "Transforme Seu LinkedIn em uma Máquina de Reuniões"
+   },
+   {
+    "t": "h3",
+    "x": "Guia Completo: CRM Estratégico que Realmente Converte"
+   },
+   {
+    "t": "h3",
+    "x": "Guia Definitivo Agent Builder da OpenAI"
+   },
+   {
+    "t": "p",
+    "x": "Template"
+   },
+   {
+    "t": "h3",
+    "x": "Plano de Ação 90 Dias"
+   },
+   {
+    "t": "h3",
+    "x": "Framework Completo: Agente de IA para Meta Ads"
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   },
+   {
+    "h": "/materiais/painel-do-post-a-venda-guia-pratico",
+    "x": "Guia Do post ao contrato: o painel que falta para medir cada etapa Um guia para ligar o pedido de material ao contato no CRM, separar o que está medido do que não está e montar um painel de impressões até… Acessar material"
+   },
+   {
+    "h": "/materiais/revisao-diaria-google-ads-guia-pratico",
+    "x": "Guia Revisão diária de Google Ads: ler tudo, propor com identificador e executar só o aprovado Um método para ler a conta todos os dias, propor alterações com identificador completo, executar só o que uma pessoa aprovou pelo nome e… Acessar material"
+   },
+   {
+    "h": "/materiais/consentimento-medicao-google-ads-guia-pratico",
+    "x": "Guia Consentimento e medição: como o aceite muda o que o anúncio aprende Um guia para montar a medição que começa negada, grava a origem só após o aceite, separa eventos de análise de conversões no Google Ads e… Acessar material"
+   },
+   {
+    "h": "/materiais/origem-perdida-redirecionamento-rastreio-guia-pratico",
+    "x": "Guia Origem perdida no redirecionamento: como manter o rastreio do clique até o CRM Um guia para localizar onde a origem do clique se perde no redirecionamento até o CRM, com cookie de primeiro clique após consentimento,… Acessar material"
+   },
+   {
+    "h": "/materiais/vaga-sinal-compra-fonte-guia-pratico",
+    "x": "Guia Vaga é sinal: quando uma contratação vira motivo de abordagem Um método para triar vagas de receita, confirmar fonte e data e separar hipótese de fato antes de citar uma contratação em mensagem, com… Acessar material"
+   },
+   {
+    "h": "/materiais/dupla-revisao-fatos-mensagens-guia-pratico",
+    "x": "Guia Quem revisa o revisor: dupla checagem antes de cada convite com IA Um método para separar redação e conferência de mensagens de prospecção com IA, com conferência fato a fato, revisão independente do lead,… Acessar material"
+   },
+   {
+    "h": "/materiais/limites-ritmo-seguro-cadencia-linkedin-guia-pratico",
+    "x": "Guia Limites e ritmo seguro para cadências de LinkedIn Um método prático para registrar tetos, distribuir o ritmo de envios e definir regras de parada em cadências de LinkedIn. Inclui tabela de… Acessar material"
+   },
+   {
+    "h": "/materiais/oferta-por-lead-cadencia-guia-pratico",
+    "x": "Guia Oferta por lead: uma oferta por lead, não um PDF para todos Um guia prático para montar uma oferta por lead em cadência: tipos de oferta, regra de pronto antes do lote, agenda para conversas, página… Acessar material"
+   },
+   {
+    "h": "/materiais/filtro-comentarios-descarte-guia-pratico",
+    "x": "Guia Robô que não comentou: o que uma passada sem resultado ensina sobre a régua Um guia prático para ler uma passada de comentários sem resultado: funil completo, motivos de descarte, busca antes da régua, regra da… Acessar material"
+   },
+   {
+    "h": "/materiais/comentario-que-vira-conversa-guia-pratico",
+    "x": "Guia Comentário que vira conversa: a rotina diária de comentários que leem o post Um guia prático para comentar em posts do público certo: fila com filtros e descartes registrados, triagem pela tese, quatro peças por… Acessar material"
+   },
+   {
+    "h": "/materiais/feed-linkedin-o-que-le-guia-pratico",
+    "x": "Guia O que o feed do LinkedIn lê no seu post: identidade, isca e frequência Um guia prático sobre os sinais que o feed do LinkedIn lê em cada post, com revisão de isca, texto genérico e hashtags, cadência semanal e… Acessar material"
+   },
+   {
+    "h": "/materiais/pareto-alcance-linkedin-guia-pratico",
+    "x": "Guia Pareto do alcance nos posts do LinkedIn: como achar os poucos que carregam o resultado Um método para separar, em uma janela fechada de posts do LinkedIn, os poucos que concentram o alcance, com fórmulas simples, revisão por… Acessar material"
+   },
+   {
+    "h": "/materiais/icp-exclusoes-triagem-guia-pratico",
+    "x": "Guia ICP que diz não: filtros de empresa e de cargo na triagem Uma triagem em duas camadas, empresa e pessoa, com exclusões permanentes, árvore de decisão para dúvidas e regra de que, na dúvida, a conta… Acessar material"
+   },
+   {
+    "h": "/materiais/pesos-sinais-prospeccao-guia-pratico",
+    "x": "Guia Peso dos sinais na prospecção B2B: como ordenar a fila Um método para classificar sinais de compra por fonte e peso, exigir fatos datados antes de montar a ficha e ordenar a fila de prospecção… Acessar material"
+   },
+   {
+    "h": "/materiais/descarte-antes-do-toque-guia-pratico",
+    "x": "Guia Descarte antes do toque: filtro de prospecção, guia prático Um filtro em três etapas para descartar candidatos antes do primeiro toque: motivos de descarte com critério, ficha só com fatos datados e… Acessar material"
+   },
+   {
+    "h": "/materiais/ferramentas-soltas-maquina-conectada-guia-pratico",
+    "x": "Guia Ferramentas soltas × máquina: peças conectadas, guia prático Como ligar LinkedIn, WhatsApp, e-mail, agenda, anúncios e CRM em uma operação com registro único, regras de parada e métricas por etapa. Acessar material"
+   },
+   {
+    "h": "/materiais/do-sim-ao-crm-aprovacao-pronta-guia-pratico",
+    "x": "Guia Do sim ao CRM: aprovação que não esfria o lead, guia prático Como tratar o sim de um lead em mensagem direta: classificar a resposta, entregar o material, registrar o contato no CRM e encaminhar a uma… Acessar material"
+   },
+   {
+    "h": "/materiais/venda-anuncio-google-ads-ciclo-fechado-guia-pratico",
+    "x": "Guia Venda -> anúncio: ciclo fechado no Google Ads, guia prático Um guia prático para fechar o ciclo entre anúncio e venda ganha no Google Ads, com origem gravada no CRM, identificador do clique,… Acessar material"
+   },
+   {
+    "h": "/materiais/crm-no-centro-aprovacao-ia-guia-pratico",
+    "x": "Guia CRM no centro: aprovação humana e envio com IA, guia prático Um guia prático para aprovar rascunhos gerados por IA antes do envio, com congelamento do texto, tags de erro e estados da conversa, a… Acessar material"
+   },
+   {
+    "h": "/materiais/captura-demanda-post-crm-guia-pratico",
+    "x": "Guia Captura de demanda: do post ao CRM, guia prático Um método prático para transformar a atenção de uma publicação em pedido explícito, registrar o pedido no CRM com origem e conduzir o… Acessar material"
+   },
+   {
+    "h": "/materiais/maquina-de-vendas-como-servico-guia-pratico",
+    "x": "Guia Máquina de vendas como serviço: guia prático da captura à medição Um guia prático para organizar a máquina de vendas em sete camadas, da demanda à medição, com entradas, saídas, papéis, métricas e um… Acessar material"
+   },
+   {
+    "h": "/materiais/da-nota-a-call-convite-linkedin-guia-pratico",
+    "x": "Guia Da Nota à Call: Guia Prático para Convites no LinkedIn Como usar uma nota curta com fato público em convites de LinkedIn e esperar o pedido antes de apresentar a oferta. Acessar material"
+   },
+   {
+    "h": "/materiais/precisao-de-fatos-antes-do-envio-guia-pratico",
+    "x": "Guia Onde Sua Mensagem Cai: Guia Prático para Validar Fatos Como classificar mensagens por precisão e personalização e aplicar cinco perguntas de checagem de fatos antes de qualquer envio. Acessar material"
+   },
+   {
+    "h": "/materiais/persistencia-follow-up-sem-perseguicao-guia-pratico",
+    "x": "Guia Persistência ou Perseguição: Guia Prático para Follow-up Como decidir quando insistir, quando mudar de abordagem e quando parar um follow-up automatizado sem virar perseguição. Acessar material"
+   },
+   {
+    "h": "/materiais/mala-direta-prospeccao-por-sinal-guia-pratico",
+    "x": "Guia Mala Direta ou Prospecção por Sinal: Guia Prático Como separar mala direta de prospecção por sinal e escrever a primeira mensagem apenas a partir de um fato verificável com fonte. Acessar material"
+   },
+   {
+    "h": "/materiais/cadencia-linkedin-guia-pratico",
+    "x": "Guia A Cadência, Dia a Dia: Guia Prático Como transformar a cadência de prospecção em agenda com dia, hora, teto e saída definidos, sem insistência. Acessar material"
+   },
+   {
+    "h": "/materiais/mensagem-4-pecas-guia-pratico",
+    "x": "Guia Mensagem de Prospecção em 4 Peças: Guia Prático Como estruturar uma mensagem de prospecção B2B em quatro peças, com fato datado, leitura, prova opcional e pergunta final. Acessar material"
+   },
+   {
+    "h": "/materiais/prospeccao-sinais-icp-guia-pratico",
+    "x": "Guia Prospecção por Sinais e Validação de ICP: Guia Prático Como validar ICP com sinais públicos e montar uma ficha com fatos datados antes de escrever qualquer mensagem de prospecção. Acessar material"
+   },
+   {
+    "h": "/materiais/conferencia-fatos-prospeccao-ia-guia-pratico",
+    "x": "Guia Conferência de fatos antes da prospecção com IA Um método prático para conferir fatos, registrar evidências e revisar mensagens de prospecção com IA antes do envio. Inclui matriz de… Acessar material"
+   },
+   {
+    "h": "/materiais/prospeccao-ultra-segmentada-7-dados",
+    "x": "Framework Framework de Prospecção Ultra-Segmentada: 7 Campos de Filtro e Cadência Multicanal Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/matriz-roteamento-ia-qual-modelo-usar-em-cada-tarefa",
+    "x": "Framework Matriz de Roteamento de IA: Qual Modelo Usar em Cada Tarefa Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/framework-prime-o-playbook-definitivo-de-comentarios-de-autoridade-no-linkedin-b2b",
+    "x": "Playbook Framework Prime: O Playbook Definitivo de Comentários de Autoridade no LinkedIn B2B Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/framework-territorios-contas-b2b",
+    "x": "Framework Framework de Territórios e Segmentação de Contas B2B Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/guia-precificacao-saas-b2b",
+    "x": "Guia Guia de Precificação para Serviços/SaaS B2B Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/matriz-compensacao-vendas-b2b",
+    "x": "Guia Matriz de Compensação e Metas de Vendas B2B Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/playbook-handoff-vendas-cs",
+    "x": "Playbook Playbook de passagem de Vendas para Customer Success Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/revenue-score-guia-acao",
+    "x": "Guia Guia de Ação: Revenue Score Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/founder-score-guia-acao",
+    "x": "Guia Guia de Ação: Founder Score Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/site-score-guia-acao",
+    "x": "Guia Guia de Ação: Site Score Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/growth-score-guia-acao",
+    "x": "Guia Guia de Ação: Growth Score Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/servidor-ia-local",
+    "x": "Guia Servidor de IA Local & Cluster de LLMs Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/framework-clickup",
+    "x": "Framework Como Estruturar Operação de Projetos no ClickUp para Times de Growth Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/contato-decisores",
+    "x": "Guia Como Conseguir Contato Direto de Decisores B2B Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/timing-sales-playbook",
+    "x": "Playbook Vendas por timing: quando abordar cada prospect Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/linkedin-outreach",
+    "x": "Guia Guia de Outreach Personalizado no LinkedIn Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/guia-gtm",
+    "x": "Guia Guia prático de estratégia de entrada no mercado e operação de vendas B2B Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/transforme-linkedin",
+    "x": "Guia Transforme Seu LinkedIn em uma Máquina de Reuniões Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/crm-estrategico",
+    "x": "Guia Guia Completo: CRM Estratégico que Realmente Converte Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/guia-agent-builder",
+    "x": "Guia Guia Definitivo Agent Builder da OpenAI Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/plano-acao-90-dias",
+    "x": "Template Plano de Ação 90 Dias Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   },
+   {
+    "h": "/materiais/framework-ia-meta-ads",
+    "x": "Framework Framework Completo: Agente de IA para Meta Ads Material oficial. Conteúdo prático e validado para sua operação. Acessar material"
+   }
+  ]
+ },
+ "/diagnostico": {
+  "items": [
+   {
+    "t": "h1",
+    "x": "Descubra onde sua operação comercial perde receita."
+   },
+   {
+    "t": "p",
+    "x": "Escolha o diagnóstico da área que você quer avaliar."
+   },
+   {
+    "t": "h3",
+    "x": "Diagnóstico 360º de Growth"
+   },
+   {
+    "t": "p",
+    "x": "Avaliação dos canais de aquisição, retenção, tração e métricas de receita."
+   },
+   {
+    "t": "h3",
+    "x": "Diagnóstico CRM & Revenue Ops"
+   },
+   {
+    "t": "p",
+    "x": "Mapeamento de gargalos no pipeline comercial, SLA de vendas e automações."
+   },
+   {
+    "t": "h3",
+    "x": "Diagnóstico de Autoridade do Fundador"
+   },
+   {
+    "t": "p",
+    "x": "Análise da presença digital, do Social Selling e da autoridade no LinkedIn."
+   },
+   {
+    "t": "h3",
+    "x": "Diagnóstico de Site & Landing Page"
+   },
+   {
+    "t": "p",
+    "x": "Auditoria de taxa de conversão (CRO), velocidade, SEO e infraestrutura digital."
+   },
+   {
+    "t": "h2",
+    "x": "Sua máquina de prospecção com IA, gerando reuniões com as contas certas."
+   },
+   {
+    "t": "p",
+    "x": "Diagnóstico gratuito de 30 minutos: olhamos a sua operação e apontamos onde a receita está vazando."
+   },
+   {
+    "t": "p",
+    "x": "Eu mesmo conduzo seu diagnóstico. Giulliano Alves, fundador, com agentes de IA na operação."
+   },
+   {
+    "t": "p",
+    "x": "O que você leva da sessão"
+   },
+   {
+    "t": "li",
+    "x": "As 3 maiores perdas entre lead, reunião e venda"
+   },
+   {
+    "t": "li",
+    "x": "O que consertar primeiro, em ordem de impacto"
+   },
+   {
+    "t": "li",
+    "x": "Plano de 90 dias com meta de receita"
+   }
+  ],
+  "links": [
+   {
+    "h": "/",
+    "x": "Home"
+   },
+   {
+    "h": "/servicos/tracao-midia-paga",
+    "x": "Tração & Mídia PagaMídia que vira pipeline"
+   },
+   {
+    "h": "/servicos/ecossistema-crm",
+    "x": "Ecossistema & CRMDados no centro da operação"
+   },
+   {
+    "h": "/servicos/automacao-inteligente",
+    "x": "Automação Inteligente + IAAgentes que qualificam 24/7"
+   },
+   {
+    "h": "/servicos/founder-led-growth",
+    "x": "Founder-Led GrowthMarca pessoal que gera demanda"
+   },
+   {
+    "h": "/servicos/web-conversion",
+    "x": "Web & ConversionSites que convertem"
+   },
+   {
+    "h": "/servicos/ai-operations",
+    "x": "AI OperationsIA em tarefas cognitivas"
+   },
+   {
+    "h": "/metodologia",
+    "x": "Metodologia"
+   },
+   {
+    "h": "/cases",
+    "x": "Cases"
+   },
+   {
+    "h": "/materiais",
+    "x": "Materiais"
+   },
+   {
+    "h": "/blog",
+    "x": "Blog"
+   }
+  ]
+ }
+}

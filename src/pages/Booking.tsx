@@ -55,6 +55,7 @@ const BookingPage = () => {
         title={leadContext.company ? `Diagnóstico Comercial RevHackers para ${leadContext.company}` : "Diagnóstico Comercial RevHackers"}
         description="Agende um diagnóstico de 30 minutos com o fundador da RevHackers para mapear vazamentos na sua operação B2B."
         canonical="https://revhackers.com.br/booking"
+        noindex
       />
       <section className="relative overflow-hidden bg-black pb-12 pt-28 text-white md:pb-16 md:pt-32">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(60% 70% at 50% 0%, rgba(0,204,106,0.14), rgba(0,0,0,0) 70%)' }} />

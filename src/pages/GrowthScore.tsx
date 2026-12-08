@@ -164,7 +164,7 @@ const GrowthScore = () => {
  <SEO
  title="Score 360° - Diagnóstico de Growth B2B Gratuito"
  description="Faça o diagnóstico gratuito de Growth e descubra onde sua operação B2B está vazando receita. Análise com IA em 5 perguntas estratégicas."
- canonical="https://revhackers.com.br/score"
+ canonical="https://revhackers.com.br/"
  breadcrumbs={[
  { name: "Home", url: "https://revhackers.com.br/" },
  { name: "Diagnósticos", url: "https://revhackers.com.br/diagnostico" },

@@ -59,7 +59,7 @@ const SiteScore = () => {
     <SEO
       title="Auditoria de Site B2B - Diagnóstico de Performance Gratuito"
       description="Analise gratuitamente a performance, SEO e conformidade do seu site B2B com nossa auditoria técnica."
-      canonical="https://revhackers.com.br/score-site"
+      canonical="https://revhackers.com.br/"
       breadcrumbs={[
         { name: "Home", url: "https://revhackers.com.br/" },
         { name: "Diagnósticos", url: "https://revhackers.com.br/diagnostico" },
