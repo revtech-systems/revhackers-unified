@@ -145,6 +145,21 @@ function prerenderPost(html, post, md) {
   return out;
 }
 
+// Lista estática de cases (só nome e categoria, sem métricas) para crawlers sem JS.
+function casesStaticList() {
+  const dir = path.join(root, 'src', 'data', 'cases');
+  const items = [];
+  for (const f of fs.readdirSync(dir)) {
+    if (f === 'index.ts') continue;
+    const src = fs.readFileSync(path.join(dir, f), 'utf-8');
+    const title = (src.match(/^\s*title:\s*"([^"]+)"/m) || [])[1];
+    const category = (src.match(/^\s*category:\s*"([^"]+)"/m) || [])[1];
+    if (title) items.push({ slug: f.replace(/\.ts$/, ''), title, category });
+  }
+  items.sort((a, b) => a.title.localeCompare(b.title, 'pt-BR'));
+  return items;
+}
+
 function generatePageHtml() {
   const indexPath = path.join(distDir, 'index.html');
   if (!fs.existsSync(indexPath)) {
@@ -161,7 +176,12 @@ function generatePageHtml() {
       ? `${SITE}/og/${page.route}.png`
       : page.defaultImage;
 
-    const customHtml = renderHtml(baseHtml, { ...page, image: pageImage });
+    let customHtml = renderHtml(baseHtml, { ...page, image: pageImage });
+    if (page.route === 'cases') {
+      const hidden = 'position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap';
+      const list = casesStaticList().map((c) => `<li><a href="/cases/${esc(c.slug)}">${esc(c.title)}</a>${c.category ? ' (' + esc(c.category) + ')' : ''}</li>`).join('');
+      customHtml = customHtml.replace('<div id="root"></div>', () => `<div id="root"><div id="prerender" style="${hidden}"><h1>Cases de Revenue Operations e Growth B2B</h1><p>Projetos da RevHackers em estratégia comercial, CRM, automação e mídia.</p><ul>${list}</ul></div></div>`);
+    }
 
     // Write directory structure: dist/<route>/index.html
     const routeDir = path.join(distDir, page.route);
