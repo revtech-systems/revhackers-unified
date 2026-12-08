@@ -23,6 +23,8 @@ Este guia é para você se:
 
 Segundo a Salesforce, um ICP é uma descrição detalhada do comprador que é uma combinação perfeita para os seus produtos ou serviços. Entre todos os prospects do mercado, o ICP aponta os que têm mais chance de virar clientes pagantes. É mais usado em B2B e combina características comportamentais, firmográficas e de ambiente, como tendências do setor, localização, economia e regulação.
 
+![Os quatro componentes de um ICP em B2B](/images/blog/icp-componentes.svg)
+
 ## Para que serve?
 
 A Salesforce lista quatro ganhos:
@@ -74,7 +76,13 @@ Não. O ICP descreve a empresa ideal. A persona descreve a pessoa dentro dela, c
 
 Para continuar: veja [o framework SPICED de discovery](/blog/spiced-framework-discovery-winning-by-design), [o SaaS Magic Number](/blog/magic-number-saas-eficiencia-vendas) e [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups). Se preferir um material para aplicar, baixe o [Guia Prático de Estratégia Go-To-Market](/materiais/guia-gtm) ou veja todos os [materiais gratuitos](/materiais).
 
-No canal [RevHackers TV](https://www.youtube.com/@RevHackersTV), veja também: [Estratégias de ABM com Outreach Clean: Como Gerar Demanda B2B no LinkedIn](https://www.youtube.com/watch?v=A0PboRMzZ9M) e [ABM Framework 6x: Como SDRs Consultivos Estão Dominando a Geração de Demanda B2B](https://www.youtube.com/watch?v=aeBxj1VkQPs).
+[[material:guia-gtm]]
+
+[[video:A0PboRMzZ9M|Estratégias de ABM com Outreach Clean: Como Gerar Demanda B2B no LinkedIn]]
+
+[[video:aeBxj1VkQPs|ABM Framework 6x: Como SDRs Consultivos Estão Dominando a Geração de Demanda B2B]]
+
+Mais vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 

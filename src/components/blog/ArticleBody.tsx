@@ -3,6 +3,7 @@ import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { Link } from 'react-router-dom';
 import { slugifyHeading, type PostHeading } from '@/lib/blog/parse';
+import { PostMaterial, PostVideo } from '@/components/blog/post/PostEmbeds';
 import '@/styles/article.css';
 
 /**
@@ -98,6 +99,14 @@ const mdComponents = (headings: PostHeading[]) => ({
       <figcaption>{alt}</figcaption>
     </figure>
   ),
+  p: ({ children }: { children?: ReactNode }) => {
+    const t = textOf(children).trim();
+    const v = /^\[\[video:([\w-]{11})\|(.+)\]\]$/.exec(t);
+    if (v) return <PostVideo id={v[1]} title={v[2]} />;
+    const m = /^\[\[material:([\w-]+)\]\]$/.exec(t);
+    if (m) return <PostMaterial slug={m[1]} />;
+    return <p>{children}</p>;
+  },
   table: ({ children }: { children?: ReactNode }) => (
     <div className="post-table">
       <table>{children}</table>

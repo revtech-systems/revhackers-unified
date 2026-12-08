@@ -25,6 +25,8 @@ Este texto é para você se:
 
 Foi criada pela Scale Venture Partners para permitir comparar empresas de capital aberto, que não divulgam o ARR novo líquido. O conceito é anterior: David Cummings já descrevia a conta em 2009, citando artigos de Lars Leckie.
 
+![Fórmula do SaaS Magic Number e como ler o resultado](/images/blog/magic-number.svg)
+
 ## Como calcular?
 
 **Definição:** Magic Number = [(receita do trimestre atual menos receita do trimestre anterior) × 4] ÷ gasto em vendas e marketing do trimestre anterior.
@@ -70,6 +72,8 @@ Para uso interno, a versão líquida é mais honesta, porque considera a perda.
 ## O que ler e fazer a seguir?
 
 Para continuar: veja [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [como definir o seu ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar). Se preferir um material para aplicar, baixe o [Guia de Ação: Revenue Score](/materiais/revenue-score-guia-acao) ou veja todos os [materiais gratuitos](/materiais).
+
+[[material:revenue-score-guia-acao]]
 
 A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

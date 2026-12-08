@@ -23,6 +23,8 @@ Se você investe em marketing e vendas e não sabe quando esse dinheiro volta, e
 
 CAC é o custo de aquisição de cliente. O CAC payback period (período de retorno do CAC) é o tempo que o negócio leva para recuperar esse custo. De acordo com a Stripe, ele mostra quanto tempo o cliente demora para gerar receita suficiente para cobrir o que foi gasto para conquistá-lo, e ajuda a avaliar a eficácia de marketing e vendas.
 
+![Três passos para calcular o CAC payback, segundo a Stripe](/images/blog/cac-payback.svg)
+
 ## Como calcular o CAC payback?
 
 A Stripe descreve o cálculo em três passos:
@@ -69,6 +71,8 @@ O LTV:CAC compara o valor total que o cliente gera ao longo da vida com o que cu
 ## O que ler e fazer a seguir?
 
 Para continuar: veja [o SaaS Magic Number](/blog/magic-number-saas-eficiencia-vendas), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [como definir o seu ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar). Se preferir um material para aplicar, baixe o [Guia Prático de Estratégia Go-To-Market](/materiais/guia-gtm) ou veja todos os [materiais gratuitos](/materiais).
+
+[[material:guia-gtm]]
 
 A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

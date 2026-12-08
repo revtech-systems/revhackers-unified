@@ -23,6 +23,8 @@ Este texto é para você se:
 
 RevOps (Revenue Operations, ou Operações de Receita) é uma estratégia que integra marketing, vendas e Customer Success em um modelo único, com metas, métricas e ferramentas compartilhadas. É a definição da [HubSpot Brasil](https://br.hubspot.com/blog/marketing/revops), que acrescenta o objetivo: eliminar a fragmentação entre esses times para melhorar conversões, reduzir churn e gerar receita de forma previsível, da atração ao pós-venda.
 
+![Sales Ops cobre vendas; RevOps cobre marketing, vendas e Customer Success](/images/blog/revops-escopo.svg)
+
 ## O que é Sales Ops?
 
 Sales Operations foca apenas na equipe de vendas. Segundo a HubSpot, ele busca otimizar os processos e as operações internas da área comercial, sem integrar outros setores. Pode ser um cargo ou um departamento inteiro.
@@ -71,6 +73,8 @@ A HubSpot sugere custo de aquisição de clientes, tempo médio de venda, retorn
 ## O que ler e fazer a seguir?
 
 Para continuar: veja [os 6 modelos da Revenue Architecture](/blog/6-modelos-revops-revenue-architecture-pratica), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [métodos de previsão de vendas](/blog/sales-forecasting-5-modelos-previsibilidade). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/plano-acao-90-dias) ou veja todos os [materiais gratuitos](/materiais).
+
+[[material:plano-acao-90-dias]]
 
 A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

@@ -25,6 +25,8 @@ Segundo a Atlassian, product-led growth é uma estratégia de go-to-market em qu
 
 O PLG gira em torno de testes grátis, planos freemium e cadastro self-service. O usuário avalia sem pressão de venda e faz upgrade quando as necessidades passam do que o plano gratuito oferece.
 
+![As cinco etapas da jornada do usuário em PLG](/images/blog/plg-etapas.svg)
+
 ## Como o PLG funciona, passo a passo?
 
 A Atlassian descreve cinco etapas:
@@ -65,6 +67,8 @@ Quando o produto exige implantação, customização ou integração pesada ante
 ## O que ler e fazer a seguir?
 
 Para continuar: veja [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups), [como definir o seu ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar) e [como montar um health score](/blog/customer-health-score-prever-churn). Se preferir um material para aplicar, baixe o [Guia Completo: CRM Estratégico que Realmente Converte](/materiais/crm-estrategico) ou veja todos os [materiais gratuitos](/materiais).
+
+[[material:crm-estrategico]]
 
 A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

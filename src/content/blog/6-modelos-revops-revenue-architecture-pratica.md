@@ -29,6 +29,8 @@ A ideia de fundo é que a receita recorrente mudou a conta do crescimento, mas a
 
 **Definição:** na Revenue Architecture, o sistema não é a soma das partes. É o produto das interações entre os seis modelos.
 
+![Os seis modelos da Revenue Architecture e a pergunta que cada um responde, segundo a Winning by Design](/images/blog/seis-modelos.svg)
+
 ## Quais são os 6 modelos e que pergunta cada um responde?
 
 | Modelo | Pergunta que responde | Na prática |
@@ -68,6 +70,8 @@ O primeiro "não sei" ou "mais ou menos" costuma ser o melhor ponto de partida.
 ## O que ler e fazer a seguir?
 
 Para continuar: veja [a diferença entre RevOps, Sales Ops e Marketing Ops](/blog/revops-vs-sales-ops-marketing-ops-diferenca), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/plano-acao-90-dias) ou veja todos os [materiais gratuitos](/materiais).
+
+[[material:plano-acao-90-dias]]
 
 A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

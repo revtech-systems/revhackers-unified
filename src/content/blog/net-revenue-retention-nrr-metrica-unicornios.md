@@ -25,6 +25,8 @@ NRR (Net Revenue Retention, ou retenção líquida de receita) é a métrica que
 
 Receita de clientes novos fica de fora. O NRR olha apenas para quem já era cliente no início do período.
 
+![Fórmula do NRR em quatro passos, segundo a Stripe](/images/blog/nrr-formula.svg)
+
 ## Como calcular o NRR?
 
 A fórmula, como descrita pela Stripe:
@@ -73,6 +75,8 @@ Os benchmarks variam por setor e por estágio. Uma empresa em crescimento muito 
 ## O que ler e fazer a seguir?
 
 Para continuar: veja [como montar um health score](/blog/customer-health-score-prever-churn), [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups) e [os 6 modelos da Revenue Architecture](/blog/6-modelos-revops-revenue-architecture-pratica). Se preferir um material para aplicar, baixe o [Playbook de Handoff Vendas e Customer Success](/materiais/playbook-handoff-vendas-cs) ou veja todos os [materiais gratuitos](/materiais).
+
+[[material:playbook-handoff-vendas-cs]]
 
 A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

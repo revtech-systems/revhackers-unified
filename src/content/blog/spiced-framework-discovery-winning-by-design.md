@@ -25,6 +25,8 @@ SPICED é o framework de discovery da Winning by Design. A empresa o descreve co
 
 A motivação, segundo a própria Winning by Design: o comportamento de compra mudou, mas muitos processos de receita ficaram para trás, apoiados em intuição, etapas desatualizadas e qualificação inconsistente. O resultado são pipelines imprevisíveis e problemas reais do cliente que nunca aparecem.
 
+![As cinco partes do SPICED: Situation, Pain, Impact, Critical Event e Decision](/images/blog/spiced.svg)
+
 ## O que significa cada letra do SPICED?
 
 | Letra | Nome | O que é | Pergunta guia |
@@ -58,6 +60,8 @@ Na prática, o gestor consegue perguntar a mesma coisa para todo vendedor ("qual
 ## O que ler e fazer a seguir?
 
 Para continuar: veja [como definir o seu ICP](/blog/icp-persona-b2b-framework-definir-quem-prospectar), [a diferença entre RevOps, Sales Ops e Marketing Ops](/blog/revops-vs-sales-ops-marketing-ops-diferenca) e [métodos de previsão de vendas](/blog/sales-forecasting-5-modelos-previsibilidade). Se preferir um material para aplicar, baixe o [Framework de Vendas por Timing](/materiais/timing-sales-playbook) ou veja todos os [materiais gratuitos](/materiais).
+
+[[material:timing-sales-playbook]]
 
 A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

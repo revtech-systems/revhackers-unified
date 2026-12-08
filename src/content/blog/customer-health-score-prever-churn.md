@@ -23,6 +23,8 @@ Este guia é para você se:
 
 Segundo a Gainsight, é uma métrica preditiva que ajuda o time de Customer Success a avaliar a chance de renovação, crescimento ou churn. Ele reúne várias entradas, como uso do produto, histórico de suporte, NPS e engajamento, em uma única nota, geralmente em vermelho, amarelo e verde ou em escala de 0 a 100.
 
+![Exemplo de pesos de um health score, segundo a Gainsight](/images/blog/health-score.svg)
+
 ## Para que serve?
 
 A Gainsight aponta cinco usos:
@@ -68,7 +70,13 @@ A Gainsight recomenda ajustar o score por segmento, estágio do ciclo de vida ou
 
 Para continuar: veja [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios), [o que é PLG](/blog/o-que-e-plg-e-como-aplicar-em-startups-brasileiras) e [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups). Se preferir um material para aplicar, baixe o [Playbook de Handoff Vendas e Customer Success](/materiais/playbook-handoff-vendas-cs) ou veja todos os [materiais gratuitos](/materiais).
 
-No canal [RevHackers TV](https://www.youtube.com/@RevHackersTV), veja também: [Aprenda Como Reter os Clientes da sua Agência de Marketing](https://www.youtube.com/watch?v=hkOv0l6bwgE) e [O Guia Definitivo para Escalar o Processo de Onboarding de Clientes](https://www.youtube.com/watch?v=dTGCxlPbAIA).
+[[material:playbook-handoff-vendas-cs]]
+
+[[video:hkOv0l6bwgE|Aprenda Como Reter os Clientes da sua Agência de Marketing]]
+
+[[video:dTGCxlPbAIA|O Guia Definitivo para Escalar o Processo de Onboarding de Clientes]]
+
+Mais vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 
 Para olhar a sua operação, conheça o [diagnóstico de 30 minutos](/diagnostico) ou a [metodologia da RevHackers](/metodologia).
 
