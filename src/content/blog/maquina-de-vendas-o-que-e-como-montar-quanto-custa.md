@@ -104,9 +104,9 @@ Preços de fabricantes variam. A AYY! Vending, por exemplo, anuncia modelos de R
 
 ## O que ler e fazer a seguir?
 
-Comece por [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo), depois [velocidade de vendas](/blog/pipeline-velocity-acelerar-ciclo-vendas) e [RevOps para startups](/blog/revops-para-startups-por-onde-comecar). Para aplicar, baixe o [Plano de Ação de 90 dias](/materiais/plano-acao-90-dias).
+Comece por [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo), depois [velocidade de vendas](/blog/pipeline-velocity-acelerar-ciclo-vendas) e [RevOps para startups](/blog/revops-para-startups-por-onde-comecar). Para aplicar, baixe o [Plano de Ação de 90 dias](/materiais/guia-gtm).
 
-[[material:plano-acao-90-dias]]
+[[material:guia-gtm]]
 
 Mais vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

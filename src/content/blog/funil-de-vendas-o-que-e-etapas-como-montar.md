@@ -70,9 +70,9 @@ O funil termina na venda e supõe uma jornada em linha reta. Para B2B recorrente
 
 ## O que ler e fazer a seguir?
 
-Leia [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo), [máquina de vendas](/blog/maquina-de-vendas-o-que-e-como-montar-quanto-custa) e [velocidade de vendas](/blog/pipeline-velocity-acelerar-ciclo-vendas). Para aplicar, baixe o [Plano de Ação de 90 dias](/materiais/plano-acao-90-dias).
+Leia [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo), [máquina de vendas](/blog/maquina-de-vendas-o-que-e-como-montar-quanto-custa) e [velocidade de vendas](/blog/pipeline-velocity-acelerar-ciclo-vendas). Para aplicar, baixe o [Plano de Ação de 90 dias](/materiais/crm-estrategico).
 
-[[material:plano-acao-90-dias]]
+[[material:crm-estrategico]]
 
 [[video:QmGVxAv3BYg|Funil de Vendas Poderoso: Construa um Caminho do Zero ao Sucesso para sua Equipe Comercial]]
 

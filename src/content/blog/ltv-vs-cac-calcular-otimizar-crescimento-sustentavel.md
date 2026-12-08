@@ -62,9 +62,9 @@ Para saber em quanto tempo o CAC volta, veja também o [CAC payback](/blog/cac-p
 
 ## O que ler e fazer a seguir?
 
-Para continuar: veja [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups), [o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [o SaaS Magic Number](/blog/magic-number-saas-eficiencia-vendas). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/plano-acao-90-dias) ou veja todos os [materiais gratuitos](/materiais).
+Para continuar: veja [como calcular o CAC payback](/blog/cac-payback-period-metrica-startups), [o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [o SaaS Magic Number](/blog/magic-number-saas-eficiencia-vendas). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/guia-precificacao-saas-b2b) ou veja todos os [materiais gratuitos](/materiais).
 
-[[material:plano-acao-90-dias]]
+[[material:guia-precificacao-saas-b2b]]
 
 Quem usa um CRM para acompanhar clientes e pipeline pode ler [o que é um CRM](https://usefunnels.io/blog/o-que-e-crm-guia-definitivo-para-iniciantes/). A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

@@ -52,9 +52,9 @@ Separe a conversa de valor da conversa comercial por cerca de 60 dias. Faça a r
 
 ## O que ler e fazer a seguir?
 
-Para continuar: veja [as métricas de Customer Success](/blog/metricas-cs-12-kpis-customer-success-profissional), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [o health score do cliente](/blog/customer-health-score-prever-churn). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/plano-acao-90-dias) ou veja todos os [materiais gratuitos](/materiais).
+Para continuar: veja [as métricas de Customer Success](/blog/metricas-cs-12-kpis-customer-success-profissional), [como calcular o NRR](/blog/net-revenue-retention-nrr-metrica-unicornios) e [o health score do cliente](/blog/customer-health-score-prever-churn). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/playbook-handoff-vendas-cs) ou veja todos os [materiais gratuitos](/materiais).
 
-[[material:plano-acao-90-dias]]
+[[material:playbook-handoff-vendas-cs]]
 
 A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

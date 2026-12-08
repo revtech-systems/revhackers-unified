@@ -104,7 +104,7 @@ export const Header = () => {
                 <Container>
                     <nav className="flex items-center justify-between relative">
                         <Link to="/" className="flex items-center gap-2 z-50 relative group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#00CC6A]/40 focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A0A0A]">
-                            <img src={ASSETS.logoWhite} alt="RevHackers" className="h-8 md:h-9 w-auto" />
+                            <img src={ASSETS.logoWhite} alt="RevHackers" className="h-6 md:h-7 w-auto" />
                         </Link>
 
                         <div className="hidden xl:flex items-center gap-6">

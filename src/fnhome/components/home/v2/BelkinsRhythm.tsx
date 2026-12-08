@@ -122,7 +122,22 @@ export const CasesRow: React.FC = () => (
 );
 
 /** Depoimentos dos clientes, texto literal como já publicado no site atual (revhackers.com.br). O de Daniel Lestinge foi ditado pelo fundador. */
-type Depo = { quote: string; author: string; role: string; image?: string; logo?: string; company: string };
+type Depo = { quote: string; author: string; role: string; image?: string; logo?: string; company: string; key?: string };
+/** Logos do seletor: arquivos recortados (sem margem) e tamanho por proporção, para o peso visual ser igual. w = largura, h = altura (px). */
+const CHIP: Record<string, { src?: string; w?: number; h?: number }> = {
+    'fmu-virtual': { src: '/uploads/wbd/chip/fmu.png', w: 104 },
+    'anhembi-morumbi': { src: '/uploads/wbd/chip/anhembi.png', w: 138 },
+    'cruzeiro-sul': { w: 128 },
+    bldn: { w: 92 },
+    heineken: { src: '/uploads/wbd/chip/heineken.png', h: 36 },
+    lindoya: { src: '/uploads/wbd/chip/lindoya.png', h: 40 },
+    emagrecentro: { src: '/uploads/wbd/chip/emagrecentro.png', w: 124 },
+    toefl: { src: '/uploads/wbd/chip/toefl.png', w: 112 },
+    'agence-mr': { src: '/uploads/wbd/chip/agence.png', w: 100 },
+    placlux: { src: '/uploads/wbd/chip/placlux.png', w: 104 },
+    idee: { src: '/uploads/wbd/chip/idee.png', h: 40 },
+    blueforecast: { src: '/uploads/wbd/chip/blueforecast.png', w: 128 },
+};
 const ORDER = ['fmu-virtual', 'anhembi-morumbi', 'cruzeiro-sul', 'bldn', 'heineken', 'lindoya', 'emagrecentro', 'toefl', 'agence-mr', 'placlux', 'idee'];
 const PHOTOS: Record<string, string> = { 'cruzeiro-sul': '/uploads/oftw/author-cruzeiro-sul.jpg' };
 const LESTINGE: Depo = {
@@ -131,13 +146,14 @@ const LESTINGE: Depo = {
     role: 'CEO, BlueForecast',
     image: '/uploads/daniel-lestinge.png',
     company: 'BlueForecast',
+    key: 'blueforecast',
 };
 const buildDepos = (): Depo[] => {
     const raw = rawCasesData as unknown as Record<string, { quote?: string; author?: string; role?: string; authorImage?: string }>;
     const list: Depo[] = [];
     ORDER.forEach((k) => {
         const c = raw[k];
-        if (c && c.quote && c.author) list.push({ quote: c.quote, author: c.author, role: c.role || '', image: PHOTOS[k] || c.authorImage, logo: (casesData as Record<string, { logo?: string }>)[k]?.logo, company: (casesData as Record<string, { title?: string }>)[k]?.title || '' });
+        if (c && c.quote && c.author) list.push({ quote: c.quote, author: c.author, role: c.role || '', image: PHOTOS[k] || c.authorImage, key: k, logo: (casesData as Record<string, { logo?: string }>)[k]?.logo, company: (casesData as Record<string, { title?: string }>)[k]?.title || '' });
     });
     list.push(LESTINGE);
     return list;
@@ -173,7 +189,7 @@ const Modal: React.FC<{ d: Depo | null; onClose: () => void }> = ({ d, onClose }
     ) : null;
 const Chip: React.FC<{ d: Depo; active?: boolean; onClick?: () => void }> = ({ d, active, onClick }) => (
     <button type="button" onClick={onClick} aria-label={`Depoimento de ${d.author}`} aria-pressed={!!active} className={`flex h-16 items-center justify-center rounded-2xl border bg-white px-3 transition ${active ? 'border-[#00CC6A] ring-2 ring-[#00CC6A]' : 'border-white/10 opacity-60 hover:opacity-100'}`}>
-        {d.logo ? <img src={d.logo} alt="" className="max-h-9 max-w-full object-contain" /> : <span className="text-sm font-semibold text-ink-900">{d.company}</span>}
+        {(() => { const c = (d.key && CHIP[d.key]) || {}; const src = c.src || d.logo; return src ? <img src={src} alt={d.company} draggable={false} style={{ width: c.w, height: c.h }} className={`object-contain ${c.w || c.h ? '' : 'max-h-9 max-w-full'} max-w-full`} /> : <span className="text-sm font-semibold text-ink-900">{d.company}</span>; })()}
     </button>
 );
 

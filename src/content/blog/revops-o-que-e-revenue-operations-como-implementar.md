@@ -66,9 +66,9 @@ Quando os times usam números diferentes para a mesma pergunta, quando o CRM nã
 
 ## O que ler e fazer a seguir?
 
-Leia [framework de RevOps](/blog/revops-framework-definitivo-revenue-operations), [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo) e [máquina de vendas](/blog/maquina-de-vendas-o-que-e-como-montar-quanto-custa). Para aplicar, baixe o [Plano de Ação de 90 dias](/materiais/plano-acao-90-dias).
+Leia [framework de RevOps](/blog/revops-framework-definitivo-revenue-operations), [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo) e [máquina de vendas](/blog/maquina-de-vendas-o-que-e-como-montar-quanto-custa). Para aplicar, baixe o [Plano de Ação de 90 dias](/materiais/revenue-score-guia-acao).
 
-[[material:plano-acao-90-dias]]
+[[material:revenue-score-guia-acao]]
 
 Mais vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

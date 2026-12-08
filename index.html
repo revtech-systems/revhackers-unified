@@ -2,6 +2,19 @@
 <html lang="pt-BR">
 
 <head>
+  <script>
+    /* Chat: o GTM injeta um segundo loader do GHL (beta, sem widget-id) que disputa a montagem com o loader por página (ChatbotManager). Bloqueia só esse script duplicado. */
+    (function () {
+      var bad = 'https://beta.leadconnectorhq.com/loader.js';
+      ['appendChild', 'insertBefore'].forEach(function (m) {
+        var o = Node.prototype[m];
+        Node.prototype[m] = function (n) {
+          try { if (n && n.tagName === 'SCRIPT' && (n.src || '').indexOf(bad) === 0) return n; } catch (e) {}
+          return o.apply(this, arguments);
+        };
+      });
+    })();
+  </script>
   <!-- Google Tag Manager -->
   <script>(function (w, d, s, l, i) {
       w[l] = w[l] || []; w[l].push({

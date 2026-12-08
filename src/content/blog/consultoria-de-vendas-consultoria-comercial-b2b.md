@@ -74,9 +74,9 @@ A HubSpot explica que o processo é um conjunto de passos único de cada organiz
 
 ## O que ler e fazer a seguir?
 
-Leia [máquina de vendas](/blog/maquina-de-vendas-o-que-e-como-montar-quanto-custa), [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo) e [RevOps para startups](/blog/revops-para-startups-por-onde-comecar). Para aplicar sozinho, baixe o [Plano de Ação de 90 dias](/materiais/plano-acao-90-dias).
+Leia [máquina de vendas](/blog/maquina-de-vendas-o-que-e-como-montar-quanto-custa), [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo) e [RevOps para startups](/blog/revops-para-startups-por-onde-comecar). Para aplicar sozinho, baixe o [Plano de Ação de 90 dias](/materiais/guia-gtm).
 
-[[material:plano-acao-90-dias]]
+[[material:guia-gtm]]
 
 Mais vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

@@ -40,7 +40,7 @@ const SEO = ({
     const siteTitle = "RevHackers | Consultoria RevOps & Growth B2B";
     const rawTitle = title === "Home" ? siteTitle : `${title} | RevHackers`;
     // Garante que o título nunca passe de 60 caracteres no Google (sem corte ...)
-    const fullTitle = rawTitle.length > 60 ? rawTitle.substring(0, 57) + "..." : rawTitle;
+    const fullTitle = rawTitle.length > 60 ? rawTitle.substring(0, 61).replace(/[\s,:;.|\-]*\S*$/, "").replace(/(\s+(a|à|o|e|de|da|do|das|dos|em|para|que|com|um|uma))+$/i, "") : rawTitle;
     const currentUrl = canonical || (typeof window !== 'undefined' ? `${window.location.origin}${window.location.pathname}` : '');
 
     // Schema.org: Person (Founder Authority - Giulliano Alves)

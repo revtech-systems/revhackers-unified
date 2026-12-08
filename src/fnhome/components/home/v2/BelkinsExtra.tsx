@@ -174,9 +174,10 @@ export const ContentRow: React.FC = () => (
 );
 
 /** Faixa de logos: fundo branco, cores originais, marquee contínuo (loop sem salto, pausa no hover, estática com prefers-reduced-motion). */
-const STRIP = [...CLIENT_LOGOS.slice(0, 7), { src: '/uploads/fn/blueforecast-logo.png', name: 'BlueForecast' }, ...CLIENT_LOGOS.slice(7)];
+const TRIMMED: Record<string, string> = { Heineken: '/uploads/wbd/chip/heineken.png', Lindoya: '/uploads/wbd/chip/lindoya.png', FMU: '/uploads/wbd/chip/fmu.png', Emagrecentro: '/uploads/wbd/chip/emagrecentro.png', BlueForecast: '/uploads/wbd/chip/blueforecast.png' };
+const STRIP = [...CLIENT_LOGOS.slice(0, 7), { src: '/uploads/fn/blueforecast-logo.png', name: 'BlueForecast' }, ...CLIENT_LOGOS.slice(7)].map((l) => ({ ...l, src: TRIMMED[l.name] || l.src }));
 /** Altura visual por logo (px) para equilibrar o peso entre marcas com proporções e margens diferentes. */
-const LOGO_H: Record<string, number> = { Heineken: 28, Lindoya: 42, FMU: 27, 'Anhembi Morumbi': 38, 'Cruzeiro do Sul': 30, Agence: 30, BLDN: 28, 'Idee Seguros': 40, Emagrecentro: 68, BT: 34, Tegra: 80, Tikpag: 42, Placlux: 38, ENICS: 42, BlueForecast: 22 };
+const LOGO_H: Record<string, number> = { Heineken: 44, Lindoya: 50, FMU: 34, 'Anhembi Morumbi': 38, 'Cruzeiro do Sul': 30, Agence: 30, BLDN: 28, 'Idee Seguros': 40, Emagrecentro: 28, BT: 34, Tegra: 80, Tikpag: 42, Placlux: 38, ENICS: 42, BlueForecast: 20 };
 export const LogoStrip: React.FC = () => (
     <section className="bg-black px-4 pb-10 pt-0 md:px-6 md:pb-14" aria-label="Empresas que confiam na RevHackers">
         <style>{`@keyframes lstrip{from{transform:translateX(0)}to{transform:translateX(-50%)}} .lstrip-track{animation:lstrip 55s linear infinite} .lstrip:hover .lstrip-track,.lstrip:focus-within .lstrip-track{animation-play-state:paused} @media (prefers-reduced-motion: reduce){.lstrip-track{animation:none}}`}</style>
@@ -186,7 +187,7 @@ export const LogoStrip: React.FC = () => (
                 <div className="lstrip-track flex w-max items-center">
                     {[0, 1].map((r) => STRIP.map((l) => (
                         <div key={`${r}-${l.name}`} className={`mx-3 flex h-[52px] w-[92px] shrink-0 items-center justify-center md:mx-9 md:h-[76px] md:w-[150px] ${r ? 'lstrip-dup' : ''}`} aria-hidden={r ? true : undefined}>
-                            <img src={l.src} alt={r ? '' : `Logo ${l.name}`} loading="lazy" draggable={false} style={{ height: LOGO_H[l.name] || 38 }} className="w-auto max-w-full origin-center scale-[0.7] object-contain md:scale-100" />
+                            <img src={l.src} alt={r ? '' : `Logo ${l.name}`} loading="lazy" draggable={false} style={{ height: LOGO_H[l.name] || 38 }} className="w-auto max-w-full mix-blend-multiply origin-center scale-[0.7] object-contain md:scale-100" />
                         </div>
                     )))}
                 </div>

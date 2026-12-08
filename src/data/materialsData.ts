@@ -54,7 +54,7 @@ export const materialsData: Material[] = [
     },
     {
         slug: 'guia-gtm',
-        title: 'Guia Prático de Estratégia Go-To-Market (GTM)',
+        title: 'Guia prático de estratégia de entrada no mercado e operação de vendas B2B',
         type: 'Guia',
         category: 'Estratégia',
         description: '<p>Material oficial. Conteúdo prático e validado para sua operação.</p>',
@@ -70,7 +70,7 @@ export const materialsData: Material[] = [
     },
     {
         slug: 'timing-sales-playbook',
-        title: 'Framework de Vendas por Timing',
+        title: 'Vendas por timing: quando abordar cada prospect',
         type: 'Playbook',
         category: 'Vendas',
         description: '<p>Material oficial. Conteúdo prático e validado para sua operação.</p>',
@@ -134,7 +134,7 @@ export const materialsData: Material[] = [
     },
     {
         slug: 'playbook-handoff-vendas-cs',
-        title: 'Playbook de Handoff Vendas → Customer Success',
+        title: 'Playbook de passagem de Vendas para Customer Success',
         type: 'Playbook',
         category: 'Vendas',
         description: '<p>Material oficial. Conteúdo prático e validado para sua operação.</p>',
@@ -254,7 +254,7 @@ export const materialsData: Material[] = [
     },
     {
         slug: 'maquina-de-vendas-como-servico-guia-pratico',
-        title: 'Sales Machine as a Service: guia prático de captura à medição',
+        title: 'Máquina de vendas como serviço: guia prático da captura à medição',
         type: 'Guia',
         category: 'Estratégia',
         description: '<p>Um guia prático para organizar a máquina de vendas em sete camadas, da demanda à medição, com entradas, saídas, papéis, métricas e um exemplo fictício. Inclui checklist, prompt de revisão e a arte original.</p>',

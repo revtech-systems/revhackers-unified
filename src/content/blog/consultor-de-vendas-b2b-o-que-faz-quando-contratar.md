@@ -91,9 +91,9 @@ Na avaliação, pergunte quem conduz as sessões, quais são os entregáveis, co
 
 ## O que ler e fazer a seguir?
 
-Para aprofundar, leia [o processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo), [o diagnóstico do funil comercial](/blog/diagnostico-comercial) e [lead scoring](/blog/lead-scoring-crm-guia-pratico). Se quiser um material para aplicar sozinho, baixe o [Plano de Ação de 90 dias](/materiais/plano-acao-90-dias).
+Para aprofundar, leia [o processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo), [o diagnóstico do funil comercial](/blog/diagnostico-comercial) e [lead scoring](/blog/lead-scoring-crm-guia-pratico). Se quiser um material para aplicar sozinho, baixe o [Plano de Ação de 90 dias](/materiais/guia-gtm).
 
-[[material:plano-acao-90-dias]]
+[[material:guia-gtm]]
 
 Mais vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

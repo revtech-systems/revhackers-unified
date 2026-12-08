@@ -49,9 +49,9 @@ Para entender o desenho completo da função, leia o [framework de RevOps](/blog
 
 ## O que ler e fazer a seguir?
 
-Para continuar: veja [o framework de RevOps](/blog/revops-framework-definitivo-revenue-operations), [RevOps, Sales Ops e Marketing Ops](/blog/revops-vs-sales-ops-marketing-ops-diferenca) e [Revenue Architecture](/blog/revenue-architecture-guia-definitivo). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/plano-acao-90-dias) ou veja todos os [materiais gratuitos](/materiais).
+Para continuar: veja [o framework de RevOps](/blog/revops-framework-definitivo-revenue-operations), [RevOps, Sales Ops e Marketing Ops](/blog/revops-vs-sales-ops-marketing-ops-diferenca) e [Revenue Architecture](/blog/revenue-architecture-guia-definitivo). Se preferir um material para aplicar, baixe o [Plano de Ação 90 Dias](/materiais/revenue-score-guia-acao) ou veja todos os [materiais gratuitos](/materiais).
 
-[[material:plano-acao-90-dias]]
+[[material:revenue-score-guia-acao]]
 
 A RevHackers também publica vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 

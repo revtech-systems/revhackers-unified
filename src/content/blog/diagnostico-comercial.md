@@ -79,9 +79,9 @@ Considere quando você já olhou os números e não encontrou a causa, quando o 
 
 ## O que ler e fazer a seguir?
 
-Continue com [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo), [lead scoring](/blog/lead-scoring-crm-guia-pratico) e [dashboard de RevOps](/blog/dashboard-revops-25-metricas-lider-receita). Para aplicar, baixe o [Plano de Ação de 90 dias](/materiais/plano-acao-90-dias).
+Continue com [processo de vendas B2B](/blog/processo-comercial-b2b-guia-completo), [lead scoring](/blog/lead-scoring-crm-guia-pratico) e [dashboard de RevOps](/blog/dashboard-revops-25-metricas-lider-receita). Para aplicar, baixe o [Plano de Ação de 90 dias](/materiais/revenue-score-guia-acao).
 
-[[material:plano-acao-90-dias]]
+[[material:revenue-score-guia-acao]]
 
 Mais vídeos no canal [RevHackers TV](https://www.youtube.com/@RevHackersTV).
 
