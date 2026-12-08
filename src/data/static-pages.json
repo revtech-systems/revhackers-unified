@@ -138,20 +138,12 @@
     "x": "O que você pode nos confiar."
    },
    {
-    "t": "p",
-    "x": "01"
-   },
-   {
     "t": "h3",
     "x": "GTM e ABM"
    },
    {
     "t": "p",
     "x": "Estratégia de go-to-market focada nas contas com maior potencial de receita do seu setor."
-   },
-   {
-    "t": "p",
-    "x": "02"
    },
    {
     "t": "h3",
@@ -162,20 +154,12 @@
     "x": "Arquitetura e implementação em HubSpot, Salesforce ou Pipedrive, desenhada para o funil real da operação."
    },
    {
-    "t": "p",
-    "x": "03"
-   },
-   {
     "t": "h3",
     "x": "Mídia paga de tração"
    },
    {
     "t": "p",
     "x": "Campanhas em Meta e Google Ads conectadas ao CRM, com a origem de cada contrato rastreada."
-   },
-   {
-    "t": "p",
-    "x": "04"
    },
    {
     "t": "h3",
@@ -186,20 +170,12 @@
     "x": "Follow-ups, distribuição de leads e tarefas executadas por automação, com registro completo."
    },
    {
-    "t": "p",
-    "x": "05"
-   },
-   {
     "t": "h3",
     "x": "Agentes de IA"
    },
    {
     "t": "p",
     "x": "Agentes treinados com seus scripts qualificam contas, enriquecem dados e preparam o próximo passo."
-   },
-   {
-    "t": "p",
-    "x": "06"
    },
    {
     "t": "h3",
