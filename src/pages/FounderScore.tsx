@@ -75,6 +75,7 @@ const FounderScore = () => {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const [linkedinUrl, setLinkedinUrl] = useState('');
+  const [emailBlocked, setEmailBlocked] = useState(false);
   const [analysisResult, setAnalysisResult] = useState<FounderAnalysisResult | null>(null);
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
@@ -123,11 +124,25 @@ const FounderScore = () => {
     }, 1200);
   };
 
-  const handleSubmitted = useCallback(() => {
+  const isCorporateEmail = (email?: string) => {
+    const domain = (email ?? '').split('@')[1]?.toLowerCase() ?? '';
+    if (!domain) return false;
+    const free = ['gmail.com', 'hotmail.com', 'outlook.com', 'live.com', 'yahoo.com', 'icloud.com', 'aol.com', 'proton.me', 'protonmail.com', 'uol.com.br', 'terra.com.br', 'bol.com.br', 'ig.com.br'];
+    return !free.includes(domain);
+  };
+  const isLinkedinUrl = (v: string) => /(^|\.)linkedin\.com\/in\//i.test(v.trim());
+
+  const handleSubmitted = useCallback((email?: string) => {
+    if (!isLinkedinUrl(linkedinUrl)) return;
+    if (!isCorporateEmail(email)) {
+      setEmailBlocked(true);
+      return;
+    }
+    setEmailBlocked(false);
     setHasSubmittedLead(true);
     setIsAnalyzing(true);
     setStep('results');
-    analyzeFounderProfileAI(linkedinUrl, answers, score)
+    analyzeFounderProfileAI(linkedinUrl.trim(), answers, score)
       .then(result => setAnalysisResult(result))
       .catch(err => console.error(err))
       .finally(() => setIsAnalyzing(false));
@@ -277,7 +292,23 @@ const FounderScore = () => {
             </div>
 
             {/* Coluna Direita: Formulário */}
-            <div className="flex-1 w-full max-w-md flex flex-col justify-center">
+            <div className="flex-1 w-full max-w-md flex flex-col justify-center gap-4">
+              <div>
+                <label className="text-[11px] font-mono font-bold text-zinc-400 block mb-1">SEU LINKEDIN</label>
+                <input
+                  type="url"
+                  value={linkedinUrl}
+                  onChange={e => setLinkedinUrl(e.target.value)}
+                  placeholder="https://linkedin.com/in/seu-nome"
+                  className="w-full h-11 px-4 bg-zinc-900 border border-zinc-800 rounded-xl text-white text-sm focus:border-[#00CC6A] outline-none"
+                />
+                <p className="text-[11px] text-zinc-500 mt-1">Usamos seu perfil público para gerar a análise de autoridade.</p>
+              </div>
+              {emailBlocked && (
+                <p className="text-xs font-bold text-amber-400 bg-amber-400/10 border border-amber-400/30 rounded-xl p-3">
+                  Use seu e-mail corporativo para liberar o relatório (gmail, hotmail e similares não valem).
+                </p>
+              )}
               <GhlFormEmbed
                 formId={GHL_FORMS.score}
                 title="Liberar Diagnóstico"
