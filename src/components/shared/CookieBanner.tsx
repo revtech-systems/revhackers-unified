@@ -42,26 +42,26 @@ const CookieBanner = () => {
       ref={boxRef}
       role="dialog"
       aria-label="Aviso de cookies"
-      className="fixed bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-auto z-[2147483647] sm:max-w-sm max-h-[40vh] overflow-auto rounded-2xl border border-zinc-200 bg-white p-3.5 sm:p-5 shadow-xl"
+      className="fixed bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-auto z-[2147483647] sm:max-w-[360px] max-h-[40vh] overflow-auto rounded-xl border border-zinc-200 bg-white px-3.5 py-3 shadow-lg flex items-center gap-3"
     >
-      <p className="text-xs sm:text-sm leading-snug sm:leading-relaxed text-zinc-700">
-        Usamos cookies para entender como o site é usado. Nada que você digita em formulários é gravado.{' '}
+      <p className="text-xs leading-snug text-zinc-700">
+        Usamos cookies para medir o uso do site. Nada do que você digita é gravado.{' '}
         <Link to="/privacidade" className="underline underline-offset-2 text-zinc-900">
           Privacidade
         </Link>
       </p>
-      <div className="mt-3 sm:mt-4 flex items-center gap-4">
+      <div className="flex shrink-0 items-center gap-3">
         <button
           type="button"
           onClick={() => choose('granted')}
-          className="h-9 sm:h-10 rounded-xl bg-zinc-900 px-5 text-sm font-semibold text-white hover:bg-zinc-800 transition-colors"
+          className="h-8 rounded-lg bg-zinc-900 px-4 text-xs font-semibold text-white hover:bg-zinc-800 transition-colors"
         >
           Aceitar
         </button>
         <button
           type="button"
           onClick={() => choose('denied')}
-          className="text-sm font-medium text-zinc-600 hover:text-zinc-900 transition-colors"
+          className="text-xs font-medium text-zinc-600 hover:text-zinc-900 transition-colors"
         >
           Recusar
         </button>

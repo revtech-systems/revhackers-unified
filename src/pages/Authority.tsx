@@ -50,7 +50,7 @@ export default function Authority() {
       <div className="min-h-screen bg-[#0A0A0A] text-white pt-32 md:pt-36 pb-20">
         <div className="mx-auto max-w-3xl px-5">
           <p className="text-sm font-bold text-[#00CC6A] mb-2 text-center">Authority no LinkedIn</p>
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3 text-center">Nota do seu post em 6 critérios</h1>
+          <h1 className="text-[32px] md:text-[50px] font-extrabold text-balance leading-[1.15] mb-3 text-center">Nota do seu post em 6 critérios</h1>
           <p className="text-sm text-zinc-400 mb-8 text-center">Nota do seu post em 6 critérios objetivos, sem conta e sem OAuth. A análise usa o texto que você colar abaixo.</p>
 
           {step === 'entry' && (

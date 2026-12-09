@@ -41,7 +41,7 @@ export const DiagnosticLayout = ({
            <p className="text-[#00CC6A] text-xs font-semibold">
              Diagnóstico Preditivo B2B
            </p>
-           <h1 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-white tracking-tight leading-tight">
+           <h1 className="text-[32px] md:text-[50px] font-extrabold text-white text-balance leading-[1.15]">
              {title}
            </h1>
            <p className="text-xs md:text-sm text-zinc-400 max-w-xl mx-auto leading-relaxed font-normal">

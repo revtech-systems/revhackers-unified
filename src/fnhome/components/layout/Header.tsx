@@ -78,6 +78,7 @@ export const Header = () => {
         { name: "Serviços", path: "/servicos", megaMenu: MEGA_MENU_COLUMNS },
         { name: "Metodologia", path: "/metodologia", megaMenu: null },
         { name: "Cases", path: "/cases", megaMenu: null },
+        { name: "Diagnósticos", path: "/diagnostico", megaMenu: null },
         { name: "Materiais", path: "/materiais", megaMenu: null },
         { name: "Blog", path: "/blog", megaMenu: null },
     ];

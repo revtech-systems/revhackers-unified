@@ -8,7 +8,7 @@ import { Container } from '../../ui/Container';
 import { Heading } from '../../ui/Heading';
 import { Reveal } from '../../ui/Reveal';
 import { casesData } from '../../../../data/cases';
-import { CLIENT_LOGOS } from '../../../constants/clients';
+import { STRIP_LOGOS } from '../../../../data/stripLogos';
 
 const GOOGLE = "M12.48 10.92v3.28h7.84c-.24 1.84-.853 3.187-1.787 4.133-1.147 1.147-2.933 2.4-6.053 2.4-4.827 0-8.6-3.893-8.6-8.72s3.773-8.72 8.6-8.72c2.6 0 4.507 1.027 5.907 2.347l2.307-2.307C18.747 1.44 16.133 0 12.48 0 5.867 0 .307 5.387.307 12s5.56 12 12.173 12c3.573 0 6.267-1.173 8.373-3.36 2.16-2.16 2.84-5.213 2.84-7.667 0-.76-.053-1.467-.173-2.053H12.48z";
 const _CF = "M16.5088 16.8447c.1475-.5068.0908-.9707-.1553-1.3154-.2246-.3164-.6045-.499-1.0615-.5205l-8.6592-.1123a.1559.1559 0 0 1-.1333-.0713c-.0283-.042-.0351-.0986-.021-.1553.0278-.084.1123-.1484.2036-.1562l8.7359-.1123c1.0351-.0489 2.1601-.8868 2.5537-1.9136l.499-1.3013c.0215-.0561.0293-.1128.0147-.168-.5625-2.5463-2.835-4.4453-5.5499-4.4453-2.5039 0-4.6284 1.6177-5.3876 3.8614-.4927-.3658-1.1187-.5625-1.794-.499-1.2026.119-2.1665 1.083-2.2861 2.2856-.0283.31-.0069.6128.0635.894C1.5683 13.171 0 14.7754 0 16.752c0 .1748.0142.3515.0352.5273.0141.083.0844.1475.1689.1475h15.9814c.0909 0 .1758-.0645.2032-.1553l.12-.4268zm2.7568-5.5634c-.0771 0-.1611 0-.2383.0112-.0566 0-.1054.0415-.127.0976l-.3378 1.1744c-.1475.5068-.0918.9707.1543 1.3164.2256.3164.6055.498 1.0625.5195l1.8437.1133c.0557 0 .1055.0263.1329.0703.0283.043.0351.1074.0214.1562-.0283.084-.1132.1485-.204.1553l-1.921.1123c-1.041.0488-2.1582.8867-2.5527 1.914l-.1406.3585c-.0283.0713.0215.1416.0986.1416h6.5977c.0771 0 .1474-.0489.169-.126.1122-.4082.1757-.837.1757-1.2803 0-2.6025-2.125-4.727-4.7344-4.727";
@@ -175,20 +175,20 @@ export const ContentRow: React.FC = () => (
 );
 
 /** Faixa de logos: fundo branco, cores originais, marquee contínuo (loop sem salto, pausa no hover, estática com prefers-reduced-motion). */
-const TRIMMED: Record<string, string> = { Heineken: '/uploads/wbd/chip/heineken.png', Lindoya: '/uploads/wbd/chip/lindoya.png', FMU: '/uploads/wbd/chip/fmu.png', Emagrecentro: '/uploads/wbd/chip/emagrecentro.png', BlueForecast: '/uploads/wbd/chip/blueforecast.png' };
-const STRIP = [...CLIENT_LOGOS.slice(0, 7), { src: '/uploads/fn/blueforecast-logo.png', name: 'BlueForecast' }, ...CLIENT_LOGOS.slice(7)].map((l) => ({ ...l, src: TRIMMED[l.name] || l.src }));
-/** Altura visual por logo (px) para equilibrar o peso entre marcas com proporções e margens diferentes. */
-const LOGO_H: Record<string, number> = { Heineken: 44, Lindoya: 50, FMU: 34, 'Anhembi Morumbi': 38, 'Cruzeiro do Sul': 30, Agence: 30, BLDN: 28, 'Idee Seguros': 40, Emagrecentro: 28, BT: 34, Tegra: 80, Tikpag: 42, Placlux: 38, ENICS: 42, BlueForecast: 20 };
+const STRIP_VARIANT = (import.meta.env.VITE_STRIP as string | undefined) === 'B' ? 'B' : 'A';
 export const LogoStrip: React.FC = () => (
     <section className="bg-black px-4 pb-10 pt-0 md:px-6 md:pb-14" aria-label="Empresas que confiam na RevHackers">
-        <style>{`@keyframes lstrip{from{transform:translateX(0)}to{transform:translateX(-50%)}} .lstrip-track{animation:lstrip 55s linear infinite} .lstrip:hover .lstrip-track,.lstrip:focus-within .lstrip-track{animation-play-state:paused} @media (prefers-reduced-motion: reduce){.lstrip-track{animation:none}}`}</style>
-        <div className="mx-auto max-w-[1216px] overflow-hidden rounded-3xl bg-[#f3f3f0] py-4 md:py-7">
-            <p className="px-4 text-center text-xs text-ink-500">Empresas que confiam na RevHackers</p>
-            <div className="lstrip relative mt-2 md:mt-5 overflow-hidden" style={{ maskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)', WebkitMaskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)' }}>
+        <style>{`@keyframes lstrip{from{transform:translateX(0)}to{transform:translateX(-50%)}} .lstrip-track{animation:lstrip 60s linear infinite} .lstrip:hover .lstrip-track,.lstrip:focus-within .lstrip-track{animation-play-state:paused} @media (prefers-reduced-motion: reduce){.lstrip-track{animation:none}}`}</style>
+        <div className={`mx-auto max-w-[1216px] overflow-hidden ${STRIP_VARIANT === 'B' ? 'border-y border-white/10 py-7 md:py-10' : 'py-2 md:py-4'}`}>
+            <p className="px-4 text-center text-xs text-white/50">Empresas que confiam na RevHackers</p>
+            <div className="lstrip relative mt-5 md:mt-8 overflow-hidden" style={{ maskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)', WebkitMaskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)' }}>
                 <div className="lstrip-track flex w-max items-center">
-                    {[0, 1].map((r) => STRIP.map((l) => (
-                        <div key={`${r}-${l.name}`} className={`mx-3 flex h-[52px] w-[92px] shrink-0 items-center justify-center md:mx-9 md:h-[76px] md:w-[150px] ${r ? 'lstrip-dup' : ''}`} aria-hidden={r ? true : undefined}>
-                            <img src={l.src} alt={r ? '' : `Logo ${l.name}`} loading="lazy" draggable={false} style={{ height: LOGO_H[l.name] || 38 }} className="w-auto max-w-full mix-blend-multiply origin-center scale-[0.7] object-contain md:scale-100" />
+                    {[0, 1].map((r) => STRIP_LOGOS.map((l) => (
+                        <div key={`${r}-${l.name}`} className={`group/logo relative mx-4 flex h-[52px] w-[96px] shrink-0 items-center justify-center md:mx-9 md:h-[64px] md:w-[150px] ${r ? 'lstrip-dup' : ''}`} aria-hidden={r ? true : undefined}>
+                            <span className="relative block origin-center scale-[0.8] md:scale-100" style={{ width: l.w, height: l.h }}>
+                                <img src={l.mono} alt={r ? '' : `Logo ${l.name}`} loading="lazy" draggable={false} width={l.w} height={l.h} className={`absolute inset-0 h-full w-full object-contain opacity-80 transition-opacity duration-300 group-hover/logo:opacity-100 ${l.light ? 'group-hover/logo:opacity-0' : ''}`} />
+                                {l.light ? <img src={l.color} alt="" aria-hidden="true" loading="lazy" draggable={false} width={l.w} height={l.h} className="absolute inset-0 h-full w-full object-contain opacity-0 transition-opacity duration-300 group-hover/logo:opacity-100" /> : null}
+                            </span>
                         </div>
                     )))}
                 </div>

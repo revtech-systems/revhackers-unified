@@ -172,10 +172,12 @@ export const JourneyBlock: React.FC<{ afterCadence?: React.ReactNode }> = ({ aft
             <Section tone="light">
                 <Container>
                     <div className="grid gap-10 md:grid-cols-[5fr_7fr] md:gap-20">
-                        <Reveal className="md:sticky md:top-32 md:self-start">
-                            <Heading level="section" as="h2" className="text-center text-inherit">Cuidamos da jornada até a reunião. Você fecha.</Heading>
-                        </Reveal>
-                        <ul className="space-y-10">
+                        <div className="md:sticky md:top-[88px] md:flex md:h-[calc(100vh-88px)] md:items-center md:self-start">
+                            <Reveal>
+                                <Heading level="section" as="h2" className="text-center text-inherit">Cuidamos da jornada até a reunião. Você fecha.</Heading>
+                            </Reveal>
+                        </div>
+                        <ul className="space-y-10 md:space-y-[26vh] md:py-[14vh]">
                             {DELIVER.map((x) => (
                                 <li key={x.t}>
                                     <Link to={x.to} className="group block">

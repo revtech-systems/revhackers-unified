@@ -29,7 +29,7 @@ function removeChatWidget() {
 const AUTO_OPEN_KEY = 'rh_chat_auto_open';
 
 // Abre o chat em silencio uma vez por visita: 8s depois de montar, ate 15 tentativas de 2s.
-function useChatAutoOpen() {
+export function useChatAutoOpen() {
     useEffect(() => {
         let done = false;
         try {
@@ -76,7 +76,7 @@ function useChatFitNarrow() {
                 if (!root.querySelector('#rh-chat-fit')) {
                     const st = document.createElement('style');
                     st.id = 'rh-chat-fit';
-                    st.textContent = '@media (max-width: 639px){.lc_text-widget{bottom:calc(20px + var(--rh-cookie-h,0px))!important;max-height:calc(100dvh - 114px - var(--rh-cookie-h,0px))!important}.lc_text-widget--bubble{bottom:calc(20px + var(--rh-cookie-h,0px))!important}.lc_text-widget--box{height:min(660px,calc(100dvh - 114px - var(--rh-cookie-h,0px)))!important;max-height:calc(100dvh - 114px - var(--rh-cookie-h,0px))!important}}@media (max-width: 400px){.lc_text-widget{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important;min-width:0!important;right:12px!important;left:auto!important}.lc_text-widget--box,.lc_text-widget--header-wrapper{width:100%!important;max-width:100%!important;min-width:0!important}}';
+                    st.textContent = '.lc_text-widget--prompt{display:none!important}@media (max-width: 639px){.lc_text-widget{bottom:calc(20px + var(--rh-cookie-h,0px))!important;max-height:calc(100dvh - 114px - var(--rh-cookie-h,0px))!important}.lc_text-widget--bubble{bottom:calc(20px + var(--rh-cookie-h,0px))!important}.lc_text-widget--box{height:min(660px,calc(100dvh - 114px - var(--rh-cookie-h,0px)))!important;max-height:calc(100dvh - 114px - var(--rh-cookie-h,0px))!important}}@media (max-width: 400px){.lc_text-widget{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important;min-width:0!important;right:12px!important;left:auto!important}.lc_text-widget--box,.lc_text-widget--header-wrapper{width:100%!important;max-width:100%!important;min-width:0!important}}';
                     root.appendChild(st);
                 }
                 return;
@@ -91,7 +91,7 @@ function useChatFitNarrow() {
 }
 
 const ChatbotManager = () => {
-    useChatAutoOpen();
+    // Chat abre so por clique do visitante (auto-abertura desligada).
     useChatFitNarrow();
     const { pathname } = useLocation();
     const area = areaFor(pathname);
