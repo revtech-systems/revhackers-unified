@@ -47,21 +47,21 @@ export default function Authority() {
         description="Nota do seu post em 6 dimensões, com o que melhorar para virar autoridade."
         canonical="https://revhackers.com.br/autoridade"
       />
-      <div className="min-h-screen bg-[#0A0A0A] text-white pt-24 pb-20">
+      <div className="min-h-screen bg-[#0A0A0A] text-white pt-32 md:pt-36 pb-20">
         <div className="mx-auto max-w-3xl px-5">
-          <p className="text-xs font-mono font-bold text-[#00CC6A] uppercase tracking-widest mb-2">Authority · LinkedIn</p>
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3">Quanto do seu post o algoritmo entrega?</h1>
-          <p className="text-sm text-zinc-400 mb-8">Nota em 6 dimensões, pesos públicos. Sem conta, sem OAuth — só seu perfil público.</p>
+          <p className="text-sm font-bold text-[#00CC6A] mb-2 text-center">Authority no LinkedIn</p>
+          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight mb-3 text-center">Nota do seu post em 6 critérios</h1>
+          <p className="text-sm text-zinc-400 mb-8 text-center">Nota do seu post em 6 critérios objetivos, sem conta e sem OAuth. A análise usa o texto que você colar abaixo.</p>
 
           {step === 'entry' && (
-            <div className="space-y-4 bg-zinc-950 border border-zinc-800 rounded-2xl p-6">
+            <div className="space-y-4 bg-zinc-950 rounded-2xl p-6">
               <div>
-                <label className="text-[11px] font-mono font-bold text-zinc-400 block mb-1">SEU LINKEDIN</label>
+                <label className="text-sm font-bold text-zinc-200 block mb-1">Seu LinkedIn</label>
                 <input type="url" value={linkedin} onChange={e => setLinkedin(e.target.value)} placeholder="https://linkedin.com/in/seu-nome"
                   className="w-full h-11 px-4 bg-zinc-900 border border-zinc-800 rounded-xl text-white text-sm focus:border-[#00CC6A] outline-none" />
               </div>
               <div>
-                <label className="text-[11px] font-mono font-bold text-zinc-400 block mb-1">TEXTO DO SEU POST MAIS RECENTE</label>
+                <label className="text-sm font-bold text-zinc-200 block mb-1">Texto do seu post mais recente</label>
                 <textarea value={post} onChange={e => setPost(e.target.value)} rows={8} placeholder="Cole aqui o texto integral do post…"
                   className="w-full p-4 bg-zinc-900 border border-zinc-800 rounded-xl text-white text-sm focus:border-[#00CC6A] outline-none" />
               </div>
@@ -74,7 +74,7 @@ export default function Authority() {
           )}
 
           {step === 'lead' && (
-            <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-6">
+            <div className="bg-zinc-950 rounded-2xl p-6">
               <p className="text-xs text-zinc-400 mb-4">Para liberar sua nota, identifique-se com seu e-mail corporativo (gmail, hotmail e similares não valem).</p>
               {blocked && (
                 <div className="bg-amber-400/10 border border-amber-400/30 rounded-xl p-3 mb-4 space-y-2">
@@ -96,15 +96,15 @@ export default function Authority() {
 
           {step === 'done' && report && (
             <div className="space-y-4">
-              <div className="bg-zinc-950 border border-zinc-800 rounded-2xl p-8 text-center">
-                <p className="text-xs font-mono font-bold text-zinc-400 uppercase tracking-widest">Nota Authority</p>
+              <div className="bg-zinc-950 rounded-2xl p-8 text-center">
+                <p className="text-sm font-bold text-zinc-400">Nota Authority</p>
                 <p className="text-6xl font-black text-[#00CC6A] my-2">{report.total.toFixed(1)}</p>
                 <p className="text-sm font-bold">Grau {report.grade} · pesos públicos: save 30 · hook 20 · algoritmo 20 · estrutura 15 · CTA 10 · dados 5</p>
               </div>
               {report.dimensions.map(d => (
-                <div key={d.id} className="bg-zinc-950 border border-zinc-800 rounded-2xl p-5">
+                <div key={d.id} className="bg-zinc-950 rounded-2xl p-5">
                   <div className="flex items-center justify-between mb-1">
-                    <p className="font-bold text-sm">{d.label} <span className="text-zinc-500 font-mono text-xs">peso {Math.round(d.weight * 100)}%</span></p>
+                    <p className="font-bold text-sm">{d.label} <span className="text-zinc-500 text-xs">peso {Math.round(d.weight * 100)}%</span></p>
                     <p className="font-black text-xl">{d.score.toFixed(1)}<span className="text-xs text-zinc-500">/10</span></p>
                   </div>
                   <div className="h-2 bg-zinc-800 rounded-full mb-3"><div className="h-2 bg-[#00CC6A] rounded-full" style={{ width: `${d.score * 10}%` }} /></div>

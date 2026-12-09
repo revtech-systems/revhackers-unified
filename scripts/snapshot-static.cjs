@@ -3,7 +3,7 @@
 const { chromium } = require('playwright-core');
 const fs = require('fs');
 const base = process.argv[2] || 'https://revhackers.com.br';
-const routes = ['/', '/servicos', '/servicos/ecossistema-crm', '/servicos/automacao-inteligente', '/servicos/founder-led-growth', '/servicos/tracao-midia-paga', '/servicos/web-conversion', '/servicos/ai-operations', '/quem-somos', '/metodologia', '/materiais', '/diagnostico'];
+const routes = ['/', '/servicos', '/servicos/ecossistema-crm', '/servicos/automacao-inteligente', '/servicos/founder-led-growth', '/servicos/tracao-midia-paga', '/servicos/web-conversion', '/servicos/ai-operations', '/quem-somos', '/metodologia', '/materiais', '/diagnostico', '/autoridade'];
 (async () => {
   const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] });
   const out = {};

@@ -55,7 +55,7 @@ function scoreSave(text: string): DimensionScore {
   const lower = text.toLowerCase();
   const numbered = countMatches(text, /^\s*\d+[).\-:]/gm);
   if (numbered >= 3) { s += 3; reasons.push(`${numbered} itens numerados (framework/lista)`); }
-  else if (numbered >= 1) { s += 1; reasons.push('lista curta — expanda para 3+ itens'); }
+  else if (numbered >= 1) { s += 1; reasons.push('lista curta: expanda para 3+ itens'); }
   else reasons.push('sem lista numerada ou framework detectável');
   if (/checklist|passo a passo|framework|playbook|template/i.test(text)) { s += 2; reasons.push('gatilho de save: framework/checklist'); }
   if (/salve( esse post)?|salva( esse post)?/i.test(lower)) { s += 2; reasons.push('CTA explícito de save'); }
@@ -84,12 +84,12 @@ function scoreAlgoritmo(text: string): DimensionScore {
   const reasons: string[] = [];
   let s = 8;
   const links = countMatches(text, /https?:\/\/|www\./i);
-  if (links > 0) { s -= 4; reasons.push(`${links} link(s) no corpo — derruba distribuição (vai no 1º comentário)`); }
+  if (links > 0) { s -= 4; reasons.push(`${links} link(s) no corpo: derruba distribuição (vai no 1º comentário)`); }
   else reasons.push('sem link no corpo');
   const tags = countMatches(text, /#[\p{L}\d_]+/gu);
   if (tags > 3) { s -= 2; reasons.push(`${tags} hashtags (teto: 3 de nicho)`); }
   else if (tags > 0) { s += 1; reasons.push(`${tags} hashtag(s) de nicho`); }
-  else { s += 1; reasons.push('zero hashtag — aceitável'); }
+  else { s += 1; reasons.push('zero hashtag (aceitável)'); }
   if (/(link na bio|arrasta pro lado|comenta .* que eu mando)/i.test(text)) { s -= 2; reasons.push('padrão de isca punitivo'); }
   return { id: 'algoritmo', label: 'Algoritmo', weight: 0.2, score: clamp(s), max: 10, reasons };
 }
@@ -101,9 +101,9 @@ function scoreEstrutura(text: string): DimensionScore {
   const totalChars = text.length;
   if (totalChars >= 600 && totalChars <= 2600) { s += 2; reasons.push(`${totalChars} caracteres (faixa ideal)`); }
   else if (totalChars < 600) { s -= 1; reasons.push('texto curto para autoridade'); }
-  else { s -= 1; reasons.push('texto longo — risco de abandono'); }
-  if (paras.length >= 4 && paras.length <= 10) { s += 2; reasons.push(`${paras.length} parágrafos — boa escaneabilidade`); }
-  else reasons.push(`${paras.length} bloco(s) — mirar 4–10 parágrafos curtos`);
+  else { s -= 1; reasons.push('texto longo: risco de abandono'); }
+  if (paras.length >= 4 && paras.length <= 10) { s += 2; reasons.push(`${paras.length} parágrafos: boa escaneabilidade`); }
+  else reasons.push(`${paras.length} bloco(s): mirar 4 a 10 parágrafos curtos`);
   const dense = paras.filter(p => p.split('\n').length > 5).length;
   if (dense > 0) { s -= 2; reasons.push(`${dense} bloco(s) denso(s) demais`); }
   if (/^\s*\d+[).\-:]/m.test(text)) { s += 1; reasons.push('framework numerado detectado'); }
@@ -115,11 +115,11 @@ function scoreCta(text: string): DimensionScore {
   let s = 3;
   const tail = text.slice(Math.floor(text.length * 0.7));
   const ctas = countMatches(tail, /comente|salve|salva|compartilhe|me chama|me conta|concorda\?|qual (sua|seu)|marca alguém|link nos comentários/i);
-  if (ctas === 0) { reasons.push('sem CTA nos parágrafos finais — a nota trava'); }
+  if (ctas === 0) { reasons.push('sem CTA nos parágrafos finais: a nota trava'); }
   else if (ctas === 1) { s += 4; reasons.push('1 CTA claro no fecho'); }
-  else { s += 2; reasons.push(`${ctas} CTAs — risco de CTA duplo, some ponto`); }
+  else { s += 2; reasons.push(`${ctas} CTAs: risco de CTA duplo, some ponto`); }
   if (/salve( esse post)?/i.test(tail)) { s += 2; reasons.push('CTA alinhado a save'); }
-  if (/comenta .*quero|digita .*eu mando/i.test(tail)) { s -= 2; reasons.push('CTA de isca — penalizado'); }
+  if (/comenta .*quero|digita .*eu mando/i.test(tail)) { s -= 2; reasons.push('CTA de isca: penalizado'); }
   return { id: 'cta', label: 'CTA', weight: 0.1, score: clamp(s), max: 10, reasons };
 }
 
@@ -130,9 +130,9 @@ function scoreDados(text: string): DimensionScore {
   const points = nums + money;
   let s = 0;
   if (points >= 5) { s = 10; reasons.push(`${points} pontos concretos de prova`); }
-  else if (points >= 3) { s = 6; reasons.push(`${points} pontos de prova — mirar 5+`); }
+  else if (points >= 3) { s = 6; reasons.push(`${points} pontos de prova: mirar 5+`); }
   else if (points >= 1) { s = 3; reasons.push('prova escassa'); }
-  else { reasons.push('zero dado concreto — nota mínima'); }
+  else { reasons.push('zero dado concreto: nota mínima'); }
   return { id: 'dados', label: 'Dados', weight: 0.05, score: clamp(s), max: 10, reasons };
 }
 

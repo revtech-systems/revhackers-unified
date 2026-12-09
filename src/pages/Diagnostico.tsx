@@ -32,7 +32,7 @@ const DiagnosticoGateway = () => {
     },
     {
       id: 'authority',
-      title: 'Authority no LinkedIn (novo)',
+        title: 'Authority no LinkedIn',
       description: 'Nota do seu post em 6 dimensões, com o que melhorar para virar autoridade.',
       icon: User,
       path: '/autoridade',
