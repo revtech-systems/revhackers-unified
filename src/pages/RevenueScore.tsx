@@ -13,6 +13,7 @@ import { QuestionProgressBar } from '@/components/diagnostics/QuestionProgressBa
 import { ShareButtons } from '@/components/diagnostics/ShareButtons';
 import { getDiagnosticInsights } from '@/utils/diagnosticMapping';
 import SEO from '@/components/shared/SEO';
+import { useDiagnosticFunnel } from '@/utils/dataLayer';
 import { analyzeDiagnosticAI, DiagnosticAnalysisResult } from '@/api/diagnosticAnalysis';
 
 // Questions centered on "REI CRM (RevOps)" - 5 dimensões, total = 100pts
@@ -81,6 +82,7 @@ const RevenueScore = () => {
  const [currentQ, setCurrentQ] = useState(0);
  const [score, setScore] = useState(0);
  const [answers, setAnswers] = useState<number[]>([]);
+  useDiagnosticFunnel('revenue', answers.length > 0, step === 'results');
  const [hasSubmittedLead, setHasSubmittedLead] = useState(false);
  const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
  const [selectedOption, setSelectedOption] = useState<number | null>(null);

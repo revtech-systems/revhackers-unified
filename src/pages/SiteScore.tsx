@@ -5,6 +5,7 @@ import { getDiagnosticInsights } from '@/utils/diagnosticMapping';
 import SEO from '@/components/shared/SEO';
 
 import { SiteScoreQuiz, QUESTIONS } from '@/components/scores/site/SiteScoreQuiz';
+import { useDiagnosticFunnel } from '@/utils/dataLayer';
 import { SiteScoreResult } from '@/components/scores/site/SiteScoreResult';
 
 type Step = 'questions' | 'lead-capture' | 'results';
@@ -14,6 +15,7 @@ const SiteScore = () => {
   const [currentQ, setCurrentQ] = useState(0);
   const [score, setScore] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
+  useDiagnosticFunnel('site', answers.length > 0, step === 'results');
   const [hasSubmittedLead, setHasSubmittedLead] = useState(false);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
   const insights = getDiagnosticInsights('site', score);

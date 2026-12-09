@@ -13,6 +13,7 @@ import { getDiagnosticInsights } from '@/utils/diagnosticMapping';
 import { QuestionProgressBar } from '@/components/diagnostics/QuestionProgressBar';
 import SEO from '@/components/shared/SEO';
 import { GhlFormEmbed } from '@/components/shared/GhlFormEmbed';
+import { useDiagnosticFunnel } from '@/utils/dataLayer';
 import { GHL_FORMS } from '@/config/ghl';
 
 // Questions centered on "Founder Authority & Bottleneck" - 4 dimensões, total = 100pts
@@ -70,6 +71,7 @@ const FounderScore = () => {
   const [currentQ, setCurrentQ] = useState(0);
   const [score, setScore] = useState(0);
   const [answers, setAnswers] = useState<number[]>([]);
+  useDiagnosticFunnel('founder', answers.length > 0, step === 'results');
 
   const [hasSubmittedLead, setHasSubmittedLead] = useState(false);
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);

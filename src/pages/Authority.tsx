@@ -4,6 +4,7 @@ import PageLayout from '@/components/layout/PageLayout';
 import SEO from '@/components/shared/SEO';
 import { GhlFormEmbed } from '@/components/shared/GhlFormEmbed';
 import { GHL_FORMS } from '@/config/ghl';
+import { useDiagnosticFunnel } from '@/utils/dataLayer';
 import { scoreAuthorityPost, normalizeLinkedinUrl, isCorporateEmail, type AuthorityScore } from '@/lib/authorityScore';
 
 export default function Authority() {
@@ -14,6 +15,7 @@ export default function Authority() {
   const [blocked, setBlocked] = useState(false);
   const [formKey, setFormKey] = useState(0);
   const [report, setReport] = useState<AuthorityScore | null>(null);
+  useDiagnosticFunnel('authority', step !== 'entry', step === 'done');
 
   const handleEntry = () => {
     const url = normalizeLinkedinUrl(linkedin);

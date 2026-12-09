@@ -44,12 +44,24 @@ async function loadPosthog(): Promise<PostHogClient | null> {
   return loading;
 }
 
+/** Consent Mode v2 do Google (GA4, Ads): o default negado fica no index.html; aqui vai a escolha do visitante. */
+function pushConsentUpdate(value: 'granted' | 'denied'): void {
+  if (typeof window === 'undefined') return;
+  const w = window as Window & { dataLayer?: unknown[] };
+  w.dataLayer = w.dataLayer || [];
+  // O GTM le objetos "arguments" do gtag; um array simples com os mesmos itens nao e entendido.
+  (function (..._a: unknown[]) { w.dataLayer!.push(arguments); })('consent', 'update', {
+    ad_storage: value, ad_user_data: value, ad_personalization: value, analytics_storage: value,
+  });
+}
+
 export function setConsent(value: 'granted' | 'denied'): void {
   try {
     localStorage.setItem(CONSENT_KEY, value);
   } catch {
     /* sem storage: segue so na sessao */
   }
+  pushConsentUpdate(value);
   if (value === 'granted') {
     void loadPosthog();
   } else if (client) {
