@@ -76,7 +76,7 @@ function useChatFitNarrow() {
                 if (!root.querySelector('#rh-chat-fit')) {
                     const st = document.createElement('style');
                     st.id = 'rh-chat-fit';
-                    st.textContent = '@media (max-width: 400px){.lc_text-widget{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important;min-width:0!important;right:12px!important;left:auto!important}.lc_text-widget--box,.lc_text-widget--header-wrapper{width:100%!important;max-width:100%!important;min-width:0!important}}';
+                    st.textContent = '@media (max-width: 639px){.lc_text-widget{bottom:calc(20px + var(--rh-cookie-h,0px))!important;max-height:calc(100dvh - 114px - var(--rh-cookie-h,0px))!important}.lc_text-widget--bubble{bottom:calc(20px + var(--rh-cookie-h,0px))!important}.lc_text-widget--box{height:min(660px,calc(100dvh - 114px - var(--rh-cookie-h,0px)))!important;max-height:calc(100dvh - 114px - var(--rh-cookie-h,0px))!important}}@media (max-width: 400px){.lc_text-widget{width:calc(100vw - 24px)!important;max-width:calc(100vw - 24px)!important;min-width:0!important;right:12px!important;left:auto!important}.lc_text-widget--box,.lc_text-widget--header-wrapper{width:100%!important;max-width:100%!important;min-width:0!important}}';
                     root.appendChild(st);
                 }
                 return;

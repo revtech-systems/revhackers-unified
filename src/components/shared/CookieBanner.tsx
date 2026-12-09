@@ -1,10 +1,11 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { getConsent, setConsent } from '@/utils/analytics';
 
 /** Aviso de cookies minimalista: o visitante escolhe; sem escolha, nada de analytics e gravacao. */
 const CookieBanner = () => {
   const [visible, setVisible] = useState(false);
+  const boxRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (getConsent() === null) {
@@ -12,6 +13,22 @@ const CookieBanner = () => {
       return () => window.clearTimeout(t);
     }
   }, []);
+
+  // Mobile: sobe o chat acima do aviso para um nao cobrir o outro.
+  useEffect(() => {
+    const root = document.documentElement;
+    if (!visible || !window.matchMedia('(max-width: 639px)').matches) {
+      root.style.removeProperty('--rh-cookie-h');
+      return;
+    }
+    const set = () => root.style.setProperty('--rh-cookie-h', `${(boxRef.current?.offsetHeight ?? 0) + 12}px`);
+    set();
+    window.addEventListener('resize', set);
+    return () => {
+      window.removeEventListener('resize', set);
+      root.style.removeProperty('--rh-cookie-h');
+    };
+  }, [visible]);
 
   if (!visible) return null;
 
@@ -22,6 +39,7 @@ const CookieBanner = () => {
 
   return (
     <div
+      ref={boxRef}
       role="dialog"
       aria-label="Aviso de cookies"
       className="fixed bottom-3 left-3 right-3 sm:bottom-4 sm:left-4 sm:right-auto z-[2147483647] sm:max-w-sm max-h-[40vh] overflow-auto rounded-2xl border border-zinc-200 bg-white p-3.5 sm:p-5 shadow-xl"
