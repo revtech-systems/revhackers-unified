@@ -17,6 +17,7 @@ import { ideeCase } from './idee';
 import { anhembiMorumbiCase } from './anhembi-morumbi';
 import { bldnCase } from './bldn';
 import { innovaSteelCase } from './innova-steel';
+import { blueforecastCase } from './blueforecast';
 
 // Type definition for a case study
 export interface CaseStudy {
@@ -47,6 +48,10 @@ export interface CaseStudy {
   /** Fonte da medição (ex: "GA4", "relatório de mídia", "CRM do cliente"). */
   source?: string;
   techStack?: string[];
+  /** Metrica principal exibida grande no topo do case (valor + frase com prazo). Sem isso usa a 1a metrica. */
+  highlight?: { value: string; label: string };
+  /** Eixo de tempo ate o resultado (dado real). */
+  timeline?: { days: number; start: string; end: string };
 }
 
 // Combine all cases into a single object
@@ -69,7 +74,8 @@ const rawCases: Record<string, CaseStudy> = {
   "wysion": wysionCase,
   "idee": ideeCase,
   "bldn": bldnCase,
-  "innova-steel": innovaSteelCase
+  "innova-steel": innovaSteelCase,
+  "blueforecast": blueforecastCase
 };
 
 /**

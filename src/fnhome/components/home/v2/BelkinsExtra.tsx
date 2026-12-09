@@ -180,7 +180,8 @@ export const LogoStrip: React.FC = () => (
     <section className="bg-black px-4 pb-10 pt-0 md:px-6 md:pb-14" aria-label="Empresas que confiam na RevHackers">
         <style>{`@keyframes lstrip{from{transform:translateX(0)}to{transform:translateX(-50%)}} .lstrip-track{animation:lstrip 60s linear infinite} .lstrip:hover .lstrip-track,.lstrip:focus-within .lstrip-track{animation-play-state:paused} @media (prefers-reduced-motion: reduce){.lstrip-track{animation:none}}`}</style>
         <div className={`mx-auto max-w-[1216px] overflow-hidden ${STRIP_VARIANT === 'B' ? 'border-y border-white/10 py-7 md:py-10' : 'py-2 md:py-4'}`}>
-            <p className="px-4 text-center text-xs text-white/50">Empresas que confiam na RevHackers</p>
+            <p className="mx-auto max-w-[640px] px-4 text-center text-lg font-medium leading-snug text-white md:text-2xl">Mais de 1.000 reuniões agendadas para clientes como a Wysion</p>
+            <p className="mt-5 px-4 text-center text-xs text-white/50">Empresas que confiam na RevHackers</p>
             <div className="lstrip relative mt-5 md:mt-8 overflow-hidden" style={{ maskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)', WebkitMaskImage: 'linear-gradient(90deg, transparent, #000 12%, #000 88%, transparent)' }}>
                 <div className="lstrip-track flex w-max items-center">
                     {[0, 1].map((r) => STRIP_LOGOS.map((l) => (

@@ -1,13 +1,23 @@
-import { useParams, Link } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import { useEffect } from 'react';
 import PageLayout from '@/components/layout/PageLayout';
 import CaseNotFound from '@/components/cases/CaseNotFound';
 import { getCaseBySlug } from '@/api/cases';
-import { casesData } from '@/data/cases';
-import { ArrowLeft, CheckCircle2 } from 'lucide-react';
-import ContactForm from '@/components/shared/ContactForm';
+import { casesData, rawCasesData } from '@/data/cases';
+import { CaseStory } from '@/components/cases/CaseStory';
 import SEO from '@/components/shared/SEO';
-import { Button } from '@/components/ui/button';
+
+/** Numeros liberados para producao pelo Giulliano (19:04). Qualquer outro case segue com o filtro "sem prova". */
+const RELEASED: Record<string, { metrics?: { value: string; label: string }[]; quote?: string }> = {
+  blueforecast: {},
+  lindoya: {
+    metrics: [
+      { value: '+280%', label: 'Tráfego orgânico (SEO)' },
+      { value: '4.5x', label: 'ROAS em campanhas' },
+    ],
+    quote: 'A RevHackers transformou a Lindoya Thermal em um produto digital. Saímos do zero para uma operação de ecommerce estruturada vendendo todos os dias.',
+  },
+};
 
 const CasesDetalhe = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -15,6 +25,9 @@ const CasesDetalhe = () => {
   const caseRow = slug ? getCaseBySlug(slug) : null;
   const localCase = slug && Object.prototype.hasOwnProperty.call(casesData, slug) ? casesData[slug as keyof typeof casesData] : undefined;
 
+  // Metricas e depoimento brutos so para os cases liberados (RELEASED); os demais usam o dado filtrado.
+  const rel = slug && Object.prototype.hasOwnProperty.call(RELEASED, slug) ? RELEASED[slug] : undefined;
+  const rawCase = rel && slug ? rawCasesData[slug] : undefined;
   const caseData = localCase ? {
     title: caseRow?.client_name || localCase.title,
     category: localCase.category || 'Go-To-Market',
@@ -22,15 +35,19 @@ const CasesDetalhe = () => {
     challenge: localCase.challenge,
     solution: localCase.solution,
     results: localCase.results,
-    metrics: localCase.metrics,
-    quote: localCase.quote,
-    author: localCase.author,
-    role: localCase.role,
+    metrics: rel?.metrics ?? rawCase?.metrics ?? localCase.metrics,
+    quote: rel?.quote ?? rawCase?.quote ?? localCase.quote,
+    author: rawCase?.author ?? localCase.author,
+    role: rawCase?.role ?? localCase.role,
     authorImage: localCase.authorImage || '',
     techStack: localCase.techStack || [],
     preview_description: localCase.preview_description || '',
     period: localCase.period,
+    logoScale: localCase.logoScale,
+    services: localCase.tags,
     source: localCase.source,
+    highlight: rawCase?.highlight ?? localCase.highlight,
+    timeline: rawCase?.timeline ?? localCase.timeline,
   } : null;
 
   useEffect(() => {
@@ -53,170 +70,24 @@ const CasesDetalhe = () => {
         canonical={`https://revhackers.com.br/cases/${slug}`}
       />
 
-      {/* Hero Section, Fundo Black Purificado (EXACT HOMEPAGE HERO BENCHMARK) */}
-      <section className="relative min-h-[65vh] flex flex-col justify-center items-center overflow-hidden pt-28 pb-16 bg-black border-b border-zinc-900">
-        <div className="relative z-10 w-full max-w-4xl mx-auto px-6 flex flex-col items-center text-center">
-          
-          <Link to="/cases" className="text-zinc-400 hover:text-white inline-flex items-center gap-2 text-xs font-semibold mb-6 transition-colors">
-            <ArrowLeft className="w-4 h-4" /> Voltar para Cases
-          </Link>
-
-          {caseData.logo && (
-            <div className="mb-6 bg-white p-4 rounded-xl inline-flex items-center justify-center">
-              <img
-                src={caseData.logo}
-                alt={`${caseData.title} Logo`}
-                className="h-12 w-auto max-w-[200px] object-contain"
-              />
-            </div>
-          )}
-
-          <h1 className="font-sans text-[2rem] sm:text-[2.75rem] md:text-[3.25rem] font-extrabold text-white mb-5 leading-[1.1] tracking-tight text-center max-w-3xl mx-auto">
-            {caseData.title}
-          </h1>
-
-          {caseData.preview_description && (
-            <p className="text-zinc-400 text-base md:text-lg font-normal leading-relaxed max-w-2xl mx-auto text-center">
-              {caseData.preview_description}
-            </p>
-          )}
-        </div>
-      </section>
-
-      {/* Content Section, Fundo 100% Branco Puro */}
-      <section className="py-20 bg-white border-b border-zinc-200/80 text-zinc-900">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-
-            {/* Sidebar Esquerda */}
-            <div className="lg:col-span-4 space-y-8 order-2 lg:order-1">
-              
-              <div className="bg-white border border-zinc-200/80 p-6 rounded-2xl space-y-4">
-                <h4 className="text-xs font-bold text-zinc-900">Sobre o Cliente</h4>
-                <p className="text-sm text-zinc-600 leading-relaxed">
-                  Projeto de inteligência comercial desenvolvido para <strong>{caseData.title}</strong>, focado em <strong>{caseData.category}</strong>.
-                </p>
-                {(caseData.period || caseData.source) && (
-                  <p className="text-xs text-zinc-500 leading-relaxed pt-3 border-t border-zinc-100">
-                    {caseData.period && <span className="block"><strong className="text-zinc-700">Período:</strong> {caseData.period}</span>}
-                    {caseData.source && <span className="block"><strong className="text-zinc-700">Fonte:</strong> {caseData.source}</span>}
-                  </p>
-                )}
-              </div>
-
-              {caseData.techStack && caseData.techStack.length > 0 && (
-                <div className="bg-white border border-zinc-200/80 p-6 rounded-2xl space-y-3">
-                  <h4 className="text-xs font-bold text-zinc-900">Tech Stack & Metodologia</h4>
-                  <p className="text-sm leading-relaxed text-zinc-700">{caseData.techStack.join(", ")}</p>
-                </div>
-              )}
-
-              <div className="bg-white border border-zinc-200/80 p-6 rounded-2xl space-y-3">
-                <h5 className="font-bold text-zinc-950 text-sm">Quer resultados assim?</h5>
-                <p className="text-xs text-zinc-500">Agende uma auditoria de vazamento de receita da sua empresa.</p>
-                <Button asChild className="w-full bg-zinc-950 hover:bg-zinc-800 text-white font-semibold text-xs h-11 rounded-lg">
-                  <Link to="/booking">Agendar Auditoria →</Link>
-                </Button>
-              </div>
-            </div>
-
-            {/* Coluna Principal de Conteúdo */}
-            <div className="lg:col-span-8 space-y-12 order-1 lg:order-2">
-
-              {/* O Desafio */}
-              <div className="space-y-4">
-                <h2 className="text-xl sm:text-2xl font-bold text-zinc-950 tracking-tight">
-                  O Desafio
-                </h2>
-                <div className="text-zinc-600 leading-relaxed text-base sm:text-lg whitespace-pre-line">
-                  {caseData.challenge}
-                </div>
-              </div>
-
-              {/* A Estratégia */}
-              <div className="space-y-4 pt-6 border-t border-zinc-100">
-                <h2 className="text-xl sm:text-2xl font-bold text-zinc-950 tracking-tight">
-                  A Estratégia
-                </h2>
-                <div className="text-zinc-600 leading-relaxed text-base sm:text-lg whitespace-pre-line">
-                  {caseData.solution}
-                </div>
-              </div>
-
-              {/* Métricas e Resultados */}
-              <div className="space-y-6 pt-6 border-t border-zinc-100">
-                <h2 className="text-xl sm:text-2xl font-bold text-zinc-950 tracking-tight">
-                  Resultados Alcançados
-                </h2>
-
-                {false && caseData.metrics && caseData.metrics.length > 0 && (
-                  <div className="grid grid-cols-2 gap-4">
-                    {caseData.metrics.map((m: any, idx: number) => (
-                      <div key={idx} className="bg-white border border-zinc-200/80 p-6 rounded-2xl shadow-xs">
-                        <span className="text-2xl sm:text-3xl font-extrabold text-zinc-950 block mb-1">{m.value}</span>
-                        <span className="text-xs font-semibold text-zinc-500">{m.label}</span>
-                      </div>
-                    ))}
-                  </div>
-                )}
-
-                {false && caseData.results && Array.isArray(caseData.results) && caseData.results.length > 0 && (
-                  <ul className="space-y-3 pt-2">
-                    {caseData.results.map((result: string, idx: number) => (
-                      <li key={idx} className="flex items-start gap-3 text-zinc-700 bg-white p-4 rounded-xl border border-zinc-200/80">
-                        <CheckCircle2 className="w-5 h-5 text-zinc-900 shrink-0 mt-0.5" />
-                        <span className="text-sm font-medium">{result}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-
-              {/* Quote Testemunho (se existir) */}
-              {caseData.quote && (
-                <div className="bg-black text-white p-8 sm:p-10 rounded-2xl relative overflow-hidden">
-                  <blockquote className="space-y-6">
-                    <p className="text-base sm:text-lg font-normal leading-relaxed text-zinc-200 italic">
-                      "{caseData.quote}"
-                    </p>
-                    <footer className="flex items-center gap-4 border-t border-zinc-800 pt-6">
-                      {caseData.authorImage && (
-                        <img src={caseData.authorImage} alt={caseData.author} className="w-11 h-11 rounded-full border border-zinc-700 object-cover" />
-                      )}
-                      <div>
-                        <cite className="not-italic font-bold text-white block text-sm">{caseData.author}</cite>
-                        <span className="text-zinc-400 text-xs">{caseData.role}</span>
-                      </div>
-                    </footer>
-                  </blockquote>
-                </div>
-              )}
-
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Final com Formulário Padronizado */}
-      <section className="py-20 sm:py-24 bg-white border-t border-zinc-200/80">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-            
-            <div className="space-y-6">
-              <h2 className="font-sans text-3xl sm:text-4xl md:text-5xl font-extrabold text-zinc-950 leading-[1.1] tracking-tight">
-                Quer plugar esta <span className="text-zinc-500">Engenharia na sua operação?</span>
-              </h2>
-              <p className="text-zinc-600 text-base md:text-lg font-normal leading-relaxed max-w-lg">
-                Nós não começamos nenhum projeto sem auditar o vazamento atual da empresa. Aplique agora para uma análise de viabilidade técnica.
-              </p>
-            </div>
-
-            <div className="bg-white p-8 sm:p-10 rounded-2xl shadow-xs border border-zinc-200/80">
-              <ContactForm formType="diagnosis" />
-            </div>
-          </div>
-        </div>
-      </section>
+      <CaseStory c={{
+        title: caseData.title,
+        category: caseData.category,
+        logo: caseData.logo,
+        challenge: caseData.challenge,
+        solution: caseData.solution,
+        metrics: caseData.metrics,
+        highlight: caseData.highlight,
+        quote: caseData.quote,
+        author: caseData.author,
+        role: caseData.role,
+        authorImage: caseData.authorImage,
+        techStack: caseData.techStack,
+        period: caseData.period,
+        logoScale: caseData.logoScale,
+        services: caseData.services,
+        timeline: caseData.timeline,
+      }} />
     </PageLayout>
   );
 };
