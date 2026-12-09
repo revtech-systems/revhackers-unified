@@ -77,7 +77,7 @@ const FounderScore = () => {
   const [linkedinUrl, setLinkedinUrl] = useState('');
   const [linkedinOk, setLinkedinOk] = useState(false);
   const [linkedinError, setLinkedinError] = useState('');
-  const [blockedReason, setBlockedReason] = useState<null | 'email' | 'email-unknown'>(null);
+  const [blockedReason, setBlockedReason] = useState<null | 'email'>(null);
   const [formKey, setFormKey] = useState(0);
   const [analysisResult, setAnalysisResult] = useState<FounderAnalysisResult | null>(null);
   const [isAnalyzing, setIsAnalyzing] = useState(false);
@@ -153,10 +153,8 @@ const FounderScore = () => {
 
   const handleSubmitted = useCallback((email?: string) => {
     if (!email) {
-      setBlockedReason('email-unknown');
-      return;
-    }
-    if (!isCorporateEmail(email)) {
+      console.warn('[founder] evento GHL sem email; liberando e registrando (GHL ja recusa gratis sozinho).');
+    } else if (!isCorporateEmail(email)) {
       setBlockedReason('email');
       return;
     }
@@ -349,16 +347,6 @@ const FounderScore = () => {
                       </p>
                       <button type="button" onClick={handleRetry} className="text-xs font-bold text-white underline">
                         Tentar com outro e-mail
-                      </button>
-                    </div>
-                  )}
-                  {blockedReason === 'email-unknown' && (
-                    <div className="bg-amber-400/10 border border-amber-400/30 rounded-xl p-3 space-y-2">
-                      <p className="text-xs font-bold text-amber-400">
-                        Não foi possível confirmar seu e-mail. Tente enviar novamente.
-                      </p>
-                      <button type="button" onClick={handleRetry} className="text-xs font-bold text-white underline">
-                        Reenviar formulário
                       </button>
                     </div>
                   )}
