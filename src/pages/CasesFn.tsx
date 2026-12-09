@@ -1,3 +1,4 @@
+import { CaseLogo } from '@/components/shared/CaseLogo';
 import { RhWordmark } from '@/fnhome/components/ui/RhWordmark';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
@@ -39,13 +40,13 @@ const CasesFn = () => {
                             {list.map(([k, c]) => (
                                 <Link key={k} to={`/cases/${k}`} className="flex min-h-[280px] flex-col justify-between rounded-2xl border border-ink-200 p-7 transition-colors hover:border-[#00CC6A]">
                                     <div>
-                                        <div className="flex h-10 items-center">{c.logo ? <img src={c.logo} alt={`Logo ${c.title}`} loading="lazy" className="max-h-full max-w-[140px] object-contain" /> : null}</div>
+                                        <div className="flex h-12 items-center">{c.logo ? <CaseLogo src={c.logo} alt={`Logo ${c.title}`} loading="lazy" /> : null}</div>
                                         <p className="mt-6 text-xl font-semibold leading-snug text-ink-900">{c.title}</p>
                                         
                                     </div>
-                                    <div className="mt-8 flex items-center justify-between border-t border-ink-200 pt-4 text-sm">
-                                        <span className="text-ink-500">{c.category}</span>
-                                        <span className="flex items-center gap-1 font-semibold text-ink-900">Ler o case <ArrowRight className="h-4 w-4" strokeWidth={1.75} /></span>
+                                    <div className="mt-8 flex items-end justify-between gap-3 border-t border-ink-200 pt-4 text-sm">
+                                        <span className="min-w-0 text-ink-500">{c.category}</span>
+                                        <span className="flex shrink-0 items-center gap-1 whitespace-nowrap font-semibold text-ink-900">Ler o case <ArrowRight className="h-4 w-4" strokeWidth={1.75} /></span>
                                     </div>
                                 </Link>
                             ))}

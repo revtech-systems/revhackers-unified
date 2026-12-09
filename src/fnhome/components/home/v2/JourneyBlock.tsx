@@ -247,7 +247,7 @@ const Orbit: React.FC = () => {
     return (
         <Dark>
             <div className="absolute left-1/2 top-1/2 h-[170px] w-[170px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-ink-700" />
-            <div className="absolute left-1/2 top-1/2 h-[290px] w-[290px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-ink-800" />
+            <div className="absolute left-1/2 top-1/2 aspect-square w-[min(290px,94%)] -translate-x-1/2 -translate-y-1/2 rounded-full border border-dashed border-ink-800" />
             <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 text-sm font-medium text-white">Conta-alvo</div>
             {ico.map((n, k) => (
                 <div key={n} className="absolute flex h-9 w-9 items-center justify-center rounded-full border border-ink-700 bg-[#0b0b0b]" style={{ left: pos[k].l, top: pos[k].t }}>

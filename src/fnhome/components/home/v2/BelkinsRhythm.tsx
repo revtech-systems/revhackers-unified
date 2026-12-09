@@ -1,4 +1,5 @@
 import { RhWordmark } from '../../ui/RhWordmark';
+import { CaseLogo } from '@/components/shared/CaseLogo';
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
@@ -104,7 +105,7 @@ export const CasesRow: React.FC = () => (
                     return (
                         <Link key={k} to={`/cases/${k}`} className="flex min-h-[260px] flex-col justify-between rounded-lg border border-ink-200 p-7 transition-colors hover:border-[#00CC6A]">
                             <div>
-                                <div className="flex h-10 items-center"><img src={c.logo} alt={`Logo ${c.title}`} className="max-h-full max-w-[140px] object-contain" /></div>
+                                <div className="flex h-12 items-center"><CaseLogo src={c.logo} alt={`Logo ${c.title}`} /></div>
                                 <p className="mt-6 text-xl font-semibold text-ink-900">{c.title}</p>
                                 <p className="mt-1 text-sm text-ink-500">{c.category}</p>
                             </div>
@@ -245,7 +246,7 @@ const ReviewsB: React.FC = () => {
                 <div className="mt-6 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                     {shown.map((d) => (
                         <figure key={d.author} className="flex h-[400px] flex-col rounded-3xl border border-ink-200 p-7">
-                            <div className="flex h-10 items-center">{d.logo ? <img src={d.logo} alt={`Logo ${d.company}`} className="max-h-full max-w-[140px] object-contain" /> : null}</div>
+                            <div className="flex h-12 items-center">{d.logo ? <CaseLogo src={d.logo} alt={`Logo ${d.company}`} /> : null}</div>
                             <blockquote className="mt-4 line-clamp-[7] text-base leading-relaxed text-ink-800">“{d.quote}”</blockquote>
                             {d.quote.length > 200 ? <button type="button" onClick={() => setOpen(d)} className="mt-3 self-start text-sm font-semibold text-[#00853F]">Ler mais</button> : null}
                             <figcaption className="mt-auto border-t border-ink-200 pt-4"><Who d={d} /></figcaption>

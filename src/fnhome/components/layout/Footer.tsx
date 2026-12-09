@@ -35,7 +35,7 @@ export const Footer = ({ dark = false }: { dark?: boolean }) => {
 
                     {/* Serviços Column */}
                     <div className="md:col-span-2 md:col-start-4">
-                        <h4 className="font-bold text-[10px] mb-6 text-ink-900 uppercase tracking-widest font-space">Serviços</h4>
+                        <h4 className="font-bold text-xs mb-6 text-ink-900 uppercase tracking-widest font-space">Serviços</h4>
                         <ul className="space-y-4 text-sm text-ink-500 font-inter font-medium">
                             <li><Link to="/servicos/tracao-midia-paga" className="hover:text-ink-900 transition-colors">Tração & Mídia Paga</Link></li>
                             <li><Link to="/servicos/ecossistema-crm" className="hover:text-ink-900 transition-colors">Ecossistema & CRM</Link></li>
@@ -48,7 +48,7 @@ export const Footer = ({ dark = false }: { dark?: boolean }) => {
 
                     {/* Empresa Column */}
                     <div className="md:col-span-2">
-                        <h4 className="font-bold text-[10px] mb-6 text-ink-900 uppercase tracking-widest font-space">Empresa</h4>
+                        <h4 className="font-bold text-xs mb-6 text-ink-900 uppercase tracking-widest font-space">Empresa</h4>
                         <ul className="space-y-4 text-sm text-ink-500 font-inter font-medium">
                             <li><Link to="/metodologia" className="hover:text-ink-900 transition-colors">Metodologia</Link></li>
                             <li><Link to="/cases" className="hover:text-ink-900 transition-colors">Cases</Link></li>
@@ -61,14 +61,14 @@ export const Footer = ({ dark = false }: { dark?: boolean }) => {
 
                     {/* Newsletter Column (embed GHL existente, inalterado) */}
                     <div className="md:col-span-5">
-                        <h4 className="font-bold text-[10px] mb-6 text-ink-900 uppercase tracking-widest font-space">Newsletter</h4>
+                        <h4 className="font-bold text-xs mb-6 text-ink-900 uppercase tracking-widest font-space">Newsletter</h4>
                         <div className={dark ? 'rounded-3xl bg-white p-6 md:p-8 text-ink-900' : ''}><NewsletterForm variant="footer" /></div>
                     </div>
 
                 </div>
 
                 {/* Bottom Bar */}
-                <div className="pt-8 border-t border-ink-100 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase tracking-widest text-ink-300 font-space">
+                <div className="pt-8 border-t border-ink-100 flex flex-col md:flex-row justify-between items-center gap-4 text-xs uppercase tracking-widest text-ink-300 font-space">
                     <p>&copy; {new Date().getFullYear()} REVHACKERS. Brasil.</p>
                     <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
                         <Link to="/privacidade" className="hover:text-ink-900 transition-colors">Privacidade</Link>

@@ -1,3 +1,4 @@
+import { LOGO_BOX } from '@/data/logoBoxes';
 import { useNavigate } from 'react-router-dom';
 import { ArrowRight, Check } from 'lucide-react';
 import { Section } from '../../ui/Section';
@@ -72,7 +73,7 @@ export const FinalCtaV2 = () => {
                                 <div className="mt-6 grid grid-cols-3 gap-2 border-t border-white/10 pt-5">
                                     {LOGOS.map((k) => cases[k] ? (
                                         <div key={k} className="flex h-12 items-center justify-center rounded-xl bg-white px-2">
-                                            <img src={cases[k].logo} alt={`Logo ${cases[k].title}`} className="max-h-7 max-w-full object-contain" />
+                                            <img src={LOGO_BOX[cases[k].logo]?.src || cases[k].logo} alt={`Logo ${cases[k].title}`} className="max-h-7 max-w-full object-contain" />
                                         </div>
                                     ) : null)}
                                 </div>
