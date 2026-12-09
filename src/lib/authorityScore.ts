@@ -6,6 +6,19 @@
  * a IA entra depois, para o texto da avaliação — nunca para a nota.
  */
 
+const FREE_MAIL_DOMAINS = ['gmail.com', 'hotmail.com', 'outlook.com', 'live.com', 'yahoo.com', 'icloud.com', 'aol.com', 'proton.me', 'protonmail.com', 'uol.com.br', 'terra.com.br', 'bol.com.br', 'ig.com.br'];
+
+export function normalizeLinkedinUrl(v: string): string | null {
+  const m = (v ?? '').trim().match(/(?:https?:\/\/)?(?:www\.)?linkedin\.com\/in\/([A-Za-z0-9\-_%]+)\/?/i);
+  if (!m) return null;
+  return `https://www.linkedin.com/in/${m[1]}/`;
+}
+
+export function isCorporateEmail(email?: string): boolean {
+  const domain = (email ?? '').split('@')[1]?.toLowerCase() ?? '';
+  if (!domain) return false;
+  return !FREE_MAIL_DOMAINS.includes(domain);
+}
 export interface DimensionScore {
   id: 'save' | 'hook' | 'algoritmo' | 'estrutura' | 'cta' | 'dados';
   label: string;
