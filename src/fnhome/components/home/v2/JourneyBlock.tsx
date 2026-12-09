@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Target, Database, Bot, TrendingUp } from 'lucide-react';
 import React, { useEffect, useRef, useState } from 'react';
 import { Section } from '../../ui/Section';
 import { Container } from '../../ui/Container';
@@ -20,10 +20,10 @@ const STAGES = [
 
 
 const DELIVER = [
-    { t: 'GTM e ABM', d: 'Lista de contas, mensagens e canais desenhados para os decisores certos.', to: '/servicos' },
-    { t: 'CRM e pipeline', d: 'Funil, dados e rastreio organizados dentro do seu CRM.', to: '/servicos/crm' },
-    { t: 'Automação e IA', d: 'Agentes de IA cuidam de cadência, resposta e follow-up.', to: '/servicos/automacao' },
-    { t: 'Tração e mídia paga', d: 'Mídia conectada ao pipeline, medida até a reunião.', to: '/servicos/tracao' },
+    { Icon: Target, t: 'GTM e ABM', d: 'Lista de contas, mensagens e canais desenhados para os decisores certos.', to: '/servicos' },
+    { Icon: Database, t: 'CRM e pipeline', d: 'Funil, dados e rastreio organizados dentro do seu CRM.', to: '/servicos/crm' },
+    { Icon: Bot, t: 'Automação e IA', d: 'Agentes de IA cuidam de cadência, resposta e follow-up.', to: '/servicos/automacao' },
+    { Icon: TrendingUp, t: 'Tração e mídia paga', d: 'Mídia conectada ao pipeline, medida até a reunião.', to: '/servicos/tracao' },
 ];
 
 const FLOW = [
@@ -169,27 +169,39 @@ export const JourneyBlock: React.FC<{ afterCadence?: React.ReactNode }> = ({ aft
             </section>
             {afterCadence}
 
-            <Section tone="light">
+            <section className="relative overflow-clip bg-[#f6f6f2] py-16 md:py-24">
+                <div className="pointer-events-none absolute inset-0" style={{ backgroundImage: 'radial-gradient(rgba(0,0,0,0.11) 1px, transparent 1px)', backgroundSize: '20px 20px' }} />
+                <div className="pointer-events-none absolute -left-40 top-1/3 h-[520px] w-[520px] rounded-full" style={{ background: 'radial-gradient(circle, rgba(0,204,106,0.14) 0%, transparent 65%)' }} />
                 <Container>
-                    <div className="grid gap-10 md:grid-cols-[5fr_7fr] md:gap-20">
+                    <div className="relative grid gap-10 md:grid-cols-[5fr_7fr] md:gap-20">
                         <div className="md:sticky md:top-[88px] md:flex md:h-[calc(100vh-88px)] md:items-center md:self-start">
                             <Reveal>
                                 <Heading level="section" as="h2" className="text-center text-inherit">Cuidamos da jornada até a reunião. Você fecha.</Heading>
+                                <p className="mx-auto mt-6 max-w-[440px] text-center text-lg leading-relaxed text-ink-500">Quatro frentes conectadas, da lista de contas à agenda do seu time.</p>
+                                <div className="mx-auto mt-8 h-px w-16" style={{ background: G }} />
                             </Reveal>
                         </div>
-                        <ul className="space-y-10 md:space-y-[26vh] md:py-[14vh]">
-                            {DELIVER.map((x) => (
+                        <ul className="space-y-5 md:space-y-[14vh] md:py-[12vh]">
+                            {DELIVER.map((x, k) => (
                                 <li key={x.t}>
-                                    <Link to={x.to} className="group block">
-                                        <span className="block text-2xl font-semibold tracking-tight text-ink-900 underline decoration-transparent decoration-2 underline-offset-8 transition-colors group-hover:decoration-[#00CC6A] md:text-3xl">{x.t}</span>
-                                        <span className="mt-3 block max-w-[520px] text-base leading-relaxed text-ink-500">{x.d}</span>
+                                    <Link to={x.to} className="group relative block overflow-hidden rounded-3xl border border-black/[0.07] bg-white p-7 shadow-[0_1px_2px_rgba(0,0,0,0.04),0_18px_40px_-18px_rgba(0,0,0,0.18)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_1px_2px_rgba(0,0,0,0.05),0_28px_56px_-20px_rgba(0,0,0,0.28)] md:p-9">
+                                        <span aria-hidden="true" className="pointer-events-none absolute right-7 top-5 select-none text-[72px] font-semibold leading-none tracking-tighter text-black/[0.07]">{k + 1}</span>
+                                        <span className="relative flex h-12 w-12 items-center justify-center rounded-2xl bg-[#0b0b0b]" style={{ boxShadow: '0 10px 24px -10px rgba(0,204,106,0.55)' }}>
+                                            <x.Icon className="h-6 w-6" strokeWidth={1.6} color={G} aria-hidden="true" />
+                                        </span>
+                                        <span className="relative mt-6 block text-2xl font-semibold tracking-tight text-ink-900 md:text-3xl">{x.t}</span>
+                                        <span className="relative mt-3 block max-w-[520px] text-base leading-relaxed text-ink-500">{x.d}</span>
+                                        <span className="relative mt-6 flex items-center justify-between border-t border-black/[0.08] pt-4 text-sm font-semibold text-ink-900">
+                                            <span>Ver serviço</span>
+                                            <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" strokeWidth={1.75} />
+                                        </span>
                                     </Link>
                                 </li>
                             ))}
                         </ul>
                     </div>
                 </Container>
-            </Section>
+            </section>
 
             <section ref={jref} className="bg-[#f3f3f0] py-16 md:h-[340vh] md:py-0">
                 <div className="md:sticky md:top-[88px] md:flex md:h-[calc(100vh-88px)] md:items-center">
