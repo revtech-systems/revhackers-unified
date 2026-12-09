@@ -2,7 +2,7 @@
 export const innovaSteelCase = {
   title: "Innova Steel",
   category: "CRM & RevOps",
-  logo: "",
+  logo: "/uploads/innova-steel-logo.png",
   coverImage: "https://images.unsplash.com/photo-1560179707-f14e90ef3623",
   challenge: "A Innova Steel precisava transformar geração de demanda em reuniões de vendas de forma previsível: CRM desorganizado, follow-up manual e Google Ads sem integração com o comercial.",
   solution: "Implementamos CRM estruturado, automações de follow-up e nutrição, e Google Ads integrado ao pipeline comercial, com roteamento de leads e critérios de qualificação.",
