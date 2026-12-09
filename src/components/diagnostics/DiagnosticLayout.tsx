@@ -36,7 +36,7 @@ export const DiagnosticLayout = ({
 
      {/* 1. Official Black Hero Header */}
      {!hideHeader && (
-       <section className="bg-black py-8 md:py-12 border-b border-zinc-900 relative overflow-hidden">
+       <section className="bg-black pt-28 pb-8 md:pt-36 md:pb-12 border-b border-zinc-900 relative overflow-hidden">
          <div className="max-w-4xl mx-auto px-6 text-center space-y-2 relative z-10">
            <p className="text-[#00CC6A] text-xs font-semibold">
              Diagnóstico Preditivo B2B
