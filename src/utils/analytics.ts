@@ -63,6 +63,9 @@ export function setConsent(value: 'granted' | 'denied'): void {
   }
   pushConsentUpdate(value);
   if (value === 'granted') {
+    // Gatilho para tags do GTM que ja passaram em All Pages antes do aceite (ex.: PageView do Meta).
+    const w = window as Window & { dataLayer?: unknown[] };
+    (w.dataLayer = w.dataLayer || []).push({ event: 'consent_granted' });
     void loadPosthog();
   } else if (client) {
     client.opt_out_capturing();
