@@ -12,16 +12,16 @@ export const HeroV2: React.FC = () => {
     return (
         <Section tone="dark" className="pt-28 pb-12 md:pt-36 md:pb-16" style={{ background: '#000' }}>
             <Container>
-                <div className="flex max-w-[1180px] flex-col items-start text-left">
+                <div className="mx-auto flex max-w-[1180px] flex-col items-center text-center">
                     <Heading
                         level="display"
                         as="h1"
-                        className="text-left text-inherit text-[36px] font-extrabold leading-[1.1] tracking-[-0.02em] md:text-[72px] md:leading-[1.04]"
+                        className="text-inherit text-[32px] font-extrabold leading-[1.15] tracking-[0] md:text-[50px] md:leading-[1.12]"
                     >
-                            Mais reuniões com<br className="md:hidden" />{' '}as contas<br className="md:hidden" />{' '}que importam,<br className="md:hidden" />{' '}em <span className="text-[#00CC6A]">90 dias</span>.
+                            Mais reuniões com<br className="md:hidden" />{' '}as contas<br className="hidden md:block" />{' '}que importam,<br className="md:hidden" />{' '}em <span className="text-[#00CC6A]">90 dias</span>.
                         
                     </Heading>
-                    <p className="mt-8 max-w-[640px] text-lg leading-relaxed text-ink-300 md:text-xl">
+                    <p className="mt-6 max-w-[700px] text-lg leading-relaxed text-ink-300 md:text-xl">
                         Implementamos a máquina de vendas: automações e outreach hiper personalizado
                         com IA, dentro do seu CRM, para colocar seus executivos na mesa das maiores contas do seu setor.
                     </p>

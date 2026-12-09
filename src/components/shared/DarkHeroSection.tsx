@@ -27,18 +27,18 @@ const DarkHeroSection = ({
 }: DarkHeroSectionProps) => {
   return (
     <section className="relative min-h-[85vh] flex flex-col justify-center items-center overflow-hidden pt-28 pb-16 bg-black border-b border-zinc-900">
-      <div className="relative z-10 w-full max-w-6xl mx-auto px-6 flex flex-col items-start text-left">
+      <div className="relative z-10 w-full max-w-6xl mx-auto px-6 flex flex-col items-center text-center">
         <div>
-          <h1 className="font-sans text-[2rem] sm:text-[2.75rem] md:text-[3.25rem] font-extrabold text-white mb-5 leading-[1.1] tracking-tight text-left max-w-3xl">
+          <h1 className="font-sans text-[2rem] sm:text-[2.75rem] md:text-[3.25rem] font-extrabold text-white mb-5 leading-[1.1] tracking-tight text-center max-w-3xl mx-auto">
             {title}
           </h1>
-          <p className="text-zinc-400 mb-8 text-base md:text-lg font-normal leading-relaxed max-w-2xl text-left">
+          <p className="text-zinc-400 mb-8 text-base md:text-lg font-normal leading-relaxed max-w-2xl mx-auto text-center">
             {subtitle}
           </p>
         </div>
 
         {onSearchChange && (
-          <div className="max-w-xl relative mb-16">
+          <div className="max-w-xl mx-auto relative mb-16">
             <Search className="absolute left-5 top-1/2 transform -translate-y-1/2 h-5 w-5 text-zinc-500" />
             <Input
               type="search"
@@ -51,7 +51,7 @@ const DarkHeroSection = ({
         )}
 
         {categories && categories.length > 0 && onCategoryChange && (
-          <div className="flex flex-wrap justify-start gap-x-8 gap-y-4 border-t border-zinc-900 pt-8 mt-12">
+          <div className="flex flex-wrap justify-center gap-x-8 gap-y-4 border-t border-zinc-900 pt-8 mt-12">
             {categories.map((category) => (
               <button
                 key={category}
