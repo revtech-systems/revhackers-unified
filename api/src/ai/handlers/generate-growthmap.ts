@@ -2,13 +2,16 @@
  * Handler: generate-growthmap
  *
  * Migracao de supabase/functions/generate-growthmap/index.ts.
- * Suporta os 15 frameworks:
+ * Suporta os 37 frameworks do GrowthMap (paridade com o benchmark):
  *   tam_sam_som, swot, pestel, porter_5_forces, vrio_benchmark,
- *   empathy_map, customer_journey, vpc, usp, aarrr, north_star,
- *   gtm, ice_score, lean_canvas, design_thinking
- *
- * Input: { framework, company_name, company_description, segment, rei_responses, competitors? }
- * Output: JSON do framework correspondente
+ *   industry_insights, vrio_interna, blue_ocean, ansoff_matrix,
+ *   empathy_map, customer_journey, vpc, usp, business_model_canvas,
+ *   catwoe, personas_detalhadas, jobs_to_be_done, game_changing_idea,
+ *   lean_canvas, design_thinking, caminho_mvp, mvp_definition,
+ *   ux_heuristics, innovation_accounting, aarrr, north_star, gtm,
+ *   ice_score, marketing_branding, growth_loops, partner_program,
+ *   game_changing_scaling, horizon_1_2_3, performance_metrics,
+ *   estrategia_financeira, squadmatch, execution_loop.
  */
 
 import { z } from 'zod';
@@ -23,16 +26,38 @@ export const GROWTHMAP_FRAMEWORKS = [
   'pestel',
   'porter_5_forces',
   'vrio_benchmark',
+  'industry_insights',
+  'vrio_interna',
+  'blue_ocean',
+  'ansoff_matrix',
   'empathy_map',
   'customer_journey',
   'vpc',
   'usp',
+  'business_model_canvas',
+  'catwoe',
+  'personas_detalhadas',
+  'jobs_to_be_done',
+  'game_changing_idea',
+  'lean_canvas',
+  'design_thinking',
+  'caminho_mvp',
+  'mvp_definition',
+  'ux_heuristics',
+  'innovation_accounting',
   'aarrr',
   'north_star',
   'gtm',
   'ice_score',
-  'lean_canvas',
-  'design_thinking',
+  'marketing_branding',
+  'growth_loops',
+  'partner_program',
+  'game_changing_scaling',
+  'horizon_1_2_3',
+  'performance_metrics',
+  'estrategia_financeira',
+  'squadmatch',
+  'execution_loop',
 ] as const;
 
 const InputSchema = z.object({
@@ -75,6 +100,50 @@ const SYSTEM_PROMPTS: Record<(typeof GROWTHMAP_FRAMEWORKS)[number], string> = {
 {"problema":["..."],"solucao":["..."],"metricas_chave":["..."],"proposta_valor":"...","vantagem_injusta":"...","canais":["..."],"segmento_clientes":{"early_adopters":"...","mass_market":"..."},"estrutura_custos":["..."],"fontes_receita":["..."]}`,
   design_thinking: `Gere Design Thinking Canvas. Responda com JSON:
 {"phases":[{"number":1,"name":"Empatia","description":"...","activities":["..."],"outputs":["..."]}]}`,
+  industry_insights: `Voce e analista de mercado senior focado no Brasil. Gere panorama do setor da empresa com vetores de crescimento e desafios. Responda com JSON:
+{"metrics":[{"label":"...","value":"...","description":"..."}],"growth_drivers":["..."],"challenges":["..."],"sources":"..."}`,
+  vrio_interna: `Faca diagnostico VRIO interno dos recursos e capacidades da empresa. Responda com JSON:
+{"resources":[{"name":"...","value":"sim|nao","rarity":"sim|nao","imitability":"sim|nao","organization":"sim|nao","verdict":"vantagem_competitiva|paridade|desvantagem","action":"..."}]}`,
+  blue_ocean: `Aplique a estrategia do Oceano Azul a empresa. Responda com JSON:
+{"eliminate":["..."],"reduce":["..."],"raise":["..."],"create":["..."],"new_value_curve":"..."}`,
+  ansoff_matrix: `Aplique a Matriz de Ansoff a empresa. Responda com JSON:
+{"penetration":{"actions":["..."],"risk":"baixo|medio|alto"},"market_development":{"actions":["..."],"risk":"..."},"product_development":{"actions":["..."],"risk":"..."},"diversification":{"actions":["..."],"risk":"..."},"recommended":"..."}`,
+  business_model_canvas: `Gere Business Model Canvas em 9 blocos. Responda com JSON:
+{"parcerias_chave":["..."],"atividades_chave":["..."],"recursos_chave":["..."],"proposta_valor":"...","relacionamento_clientes":"...","canais":["..."],"segmentos_clientes":["..."],"estrutura_custos":["..."],"fontes_receita":["..."]}}`,
+  catwoe: `Faca analise CATWOE. Responda com JSON:
+{"customers":"...","actors":"...","transformation":"...","worldview":"...","owner":"...","environment":"..."}`,
+  personas_detalhadas: `Crie 3 personas B2B detalhadas do ICP. Responda com JSON:
+{"personas":[{"name":"...","role":"...","goals":["..."],"frustrations":["..."],"objections":["..."],"message":"..."}]}`,
+  jobs_to_be_done: `Mapeie os Jobs To Be Done do cliente. Responda com JSON:
+{"jobs":[{"job":"...","context":"...","desired_outcome":"...","current_alternative":"...","opportunity":"..."}]}`,
+  game_changing_idea: `Proponha a ideia que muda as regras do mercado da empresa. Responda com JSON:
+{"idea":"...","why_now":"...","unfair_advantage":"...","risks":["..."],"first_step":"..."}`,
+  caminho_mvp: `Desenhe o caminho ate o MVP. Responda com JSON:
+{"stages":[{"name":"...","goal":"...","duration":"...","exit_criteria":"..."}],"total_duration":"..."}`,
+  mvp_definition: `Defina o Minimum Viable Product. Responda com JSON:
+{"core_hypothesis":"...","must_have_features":["..."],"explicitly_out":["..."],"success_metric":"...","timeline":"..."}`,
+  ux_heuristics: `Avalie com as 10 heuristicas de Nielsen. Responda com JSON:
+{"findings":[{"heuristic":"...","severity":"alta|media|baixa","issue":"...","recommendation":"..."}],"overall_score":"..."}`,
+  innovation_accounting: `Defina metricas de inovacao e aprendizado. Responda com JSON:
+{"baseline_metrics":["..."],"learning_milestones":[{"milestone":"...","metric":"...","target":"..."}],"pivot_triggers":["..."]}`,
+  marketing_branding: `Gere estrategia de marketing e branding. Responda com JSON:
+{"positioning":"...","pillars":["..."],"channels":[{"channel":"...","role":"...","budget_share":"..."}],"content_themes":["..."],"brand_voice":"..."}`,
+  growth_loops: `Desenhe growth loops virais e de retencao. Responda com JSON:
+{"loops":[{"name":"...","input":"...","action":"...","output":"...","compounding_effect":"..."}],"strongest_loop":"..."}`,
+  partner_program: `Desenhe programa de parceiros e canais. Responda com JSON:
+{"partner_profiles":[{"profile":"...","incentive":"...","enablement":"..."}],"tiers":[{"name":"...","requirements":"...","benefits":"..."}],"first_3_partners":"..."}`,
+  game_changing_scaling: `Desenhe scaling exponencial via mudanca de modelo. Responda com JSON:
+{"current_ceiling":"...","model_shift":"...","new_economics":"...","requirements":["..."],"timeline":"..."}`,
+  horizon_1_2_3: `Aplique Horizons McKinsey de inovacao. Responda com JSON:
+{"horizon_1":{"focus":"...","initiatives":["..."],"revenue_share":"..."},"horizon_2":{"focus":"...","initiatives":["..."]},"horizon_3":{"focus":"...","bets":["..."]}}`,
+  performance_metrics: `Defina KPIs de performance por canal. Responda com JSON:
+{"kpis":[{"channel":"...","metric":"...","target":"...","frequency":"..."}],"north_star_link":"..."}`,
+  estrategia_financeira: `Gere planejamento financeiro e unit economics. Responda com JSON:
+{"unit_economics":{"cac":"...","ltv":"...","payback":"...","margin":"..."},"runway":"...","scenarios":[{"name":"...","assumptions":"...","outcome":"..."}],"funding_need":"..."}`,
+  squadmatch: `Monte squads especializados sob demanda. Responda com JSON:
+{"squads":[{"name":"...","mission":"...","roles":["..."],"duration":"..."}],"hiring_vs_outsource":"...","first_squad":"..."}`,
+  execution_loop: `Desenhe loop continuo de execucao e aprendizado. Responda com JSON:
+{"cadence":"...","rituals":[{"name":"...","frequency":"...","inputs":"...","outputs":"..."}],"scoreboard":["..."],"quarterly_review":"..."}`,
 };
 
 function buildUserPrompt(input: z.infer<typeof InputSchema>): string {
