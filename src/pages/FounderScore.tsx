@@ -75,7 +75,10 @@ const FounderScore = () => {
   const [isBookingModalOpen, setIsBookingModalOpen] = useState(false);
 
   const [linkedinUrl, setLinkedinUrl] = useState('');
-  const [emailBlocked, setEmailBlocked] = useState(false);
+  const [linkedinOk, setLinkedinOk] = useState(false);
+  const [linkedinError, setLinkedinError] = useState('');
+  const [blockedReason, setBlockedReason] = useState<null | 'email' | 'email-unknown'>(null);
+  const [formKey, setFormKey] = useState(0);
   const [analysisResult, setAnalysisResult] = useState<FounderAnalysisResult | null>(null);
   const [isAnalyzing, setIsAnalyzing] = useState(false);
   const [selectedOption, setSelectedOption] = useState<number | null>(null);
@@ -132,13 +135,25 @@ const FounderScore = () => {
   };
   const isLinkedinUrl = (v: string) => /(^|\.)linkedin\.com\/in\//i.test(v.trim());
 
-  const handleSubmitted = useCallback((email?: string) => {
-    if (!isLinkedinUrl(linkedinUrl)) return;
-    if (!isCorporateEmail(email)) {
-      setEmailBlocked(true);
+  const handleLinkedinContinue = () => {
+    if (!isLinkedinUrl(linkedinUrl)) {
+      setLinkedinError('Informe seu LinkedIn (linkedin.com/in/seu-nome) para liberar o diagnóstico.');
       return;
     }
-    setEmailBlocked(false);
+    setLinkedinError('');
+    setLinkedinOk(true);
+  };
+
+  const handleSubmitted = useCallback((email?: string) => {
+    if (!email) {
+      setBlockedReason('email-unknown');
+      return;
+    }
+    if (!isCorporateEmail(email)) {
+      setBlockedReason('email');
+      return;
+    }
+    setBlockedReason(null);
     setHasSubmittedLead(true);
     setIsAnalyzing(true);
     setStep('results');
@@ -147,6 +162,12 @@ const FounderScore = () => {
       .catch(err => console.error(err))
       .finally(() => setIsAnalyzing(false));
   }, [linkedinUrl, answers, score]);
+
+  const handleRetry = () => {
+    setBlockedReason(null);
+    setLinkedinOk(false);
+    setFormKey(k => k + 1);
+  };
 
   const getResultMap = (s: number) => {
     if (s >= 80) return { title: "CEO Estrategista", msg: "Você opera como um CEO de verdade, focado no futuro e na cultura." };
@@ -291,35 +312,63 @@ const FounderScore = () => {
               </div>
             </div>
 
-            {/* Coluna Direita: Formulário */}
             <div className="flex-1 w-full max-w-md flex flex-col justify-center gap-4">
-              <div>
-                <label className="text-[11px] font-mono font-bold text-zinc-400 block mb-1">SEU LINKEDIN</label>
-                <input
-                  type="url"
-                  value={linkedinUrl}
-                  onChange={e => setLinkedinUrl(e.target.value)}
-                  placeholder="https://linkedin.com/in/seu-nome"
-                  className="w-full h-11 px-4 bg-zinc-900 border border-zinc-800 rounded-xl text-white text-sm focus:border-[#00CC6A] outline-none"
-                />
-                <p className="text-[11px] text-zinc-500 mt-1">Usamos seu perfil público para gerar a análise de autoridade.</p>
-              </div>
-              {emailBlocked && (
-                <p className="text-xs font-bold text-amber-400 bg-amber-400/10 border border-amber-400/30 rounded-xl p-3">
-                  Use seu e-mail corporativo para liberar o relatório (gmail, hotmail e similares não valem).
-                </p>
+              {!linkedinOk ? (
+                <div>
+                  <label className="text-sm font-bold text-zinc-200 block mb-1">Informe seu LinkedIn</label>
+                  <input
+                    type="url"
+                    value={linkedinUrl}
+                    onChange={e => { setLinkedinUrl(e.target.value); setLinkedinError(''); }}
+                    placeholder="https://linkedin.com/in/seu-nome"
+                    className="w-full h-11 px-4 bg-zinc-900 border border-zinc-800 rounded-xl text-white text-sm focus:border-[#00CC6A] outline-none"
+                  />
+                  <p className="text-[11px] text-zinc-500 mt-1">O perfil público é usado para gerar a análise de autoridade.</p>
+                  {linkedinError && <p className="text-xs font-bold text-amber-400 mt-2">{linkedinError}</p>}
+                  <button
+                    type="button"
+                    onClick={handleLinkedinContinue}
+                    className="mt-3 h-11 px-6 bg-[#00CC6A] text-black font-bold text-sm rounded-xl hover:brightness-110 transition-all"
+                  >
+                    Continuar
+                  </button>
+                </div>
+              ) : (
+                <>
+                  {blockedReason === 'email' && (
+                    <div className="bg-amber-400/10 border border-amber-400/30 rounded-xl p-3 space-y-2">
+                      <p className="text-xs font-bold text-amber-400">
+                        Use seu e-mail corporativo para liberar o relatório (gmail, hotmail e similares não valem).
+                      </p>
+                      <button type="button" onClick={handleRetry} className="text-xs font-bold text-white underline">
+                        Tentar com outro e-mail
+                      </button>
+                    </div>
+                  )}
+                  {blockedReason === 'email-unknown' && (
+                    <div className="bg-amber-400/10 border border-amber-400/30 rounded-xl p-3 space-y-2">
+                      <p className="text-xs font-bold text-amber-400">
+                        Não foi possível confirmar seu e-mail. Tente enviar novamente.
+                      </p>
+                      <button type="button" onClick={handleRetry} className="text-xs font-bold text-white underline">
+                        Reenviar formulário
+                      </button>
+                    </div>
+                  )}
+                  <GhlFormEmbed
+                    key={formKey}
+                    formId={GHL_FORMS.score}
+                    title="Liberar Diagnóstico"
+                    params={{
+                      rh_diagnostic_type: 'founder',
+                      rh_diagnostic_score: String(score),
+                      rh_diagnostic_category: getResultMap(score).title,
+                    }}
+                    minHeight={620}
+                    onSubmitted={handleSubmitted}
+                  />
+                </>
               )}
-              <GhlFormEmbed
-                formId={GHL_FORMS.score}
-                title="Liberar Diagnóstico"
-                params={{
-                  rh_diagnostic_type: 'founder',
-                  rh_diagnostic_score: String(score),
-                  rh_diagnostic_category: getResultMap(score).title,
-                }}
-                minHeight={620}
-                onSubmitted={handleSubmitted}
-              />
             </div>
           </div>
         </div>
