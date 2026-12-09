@@ -133,14 +133,21 @@ const FounderScore = () => {
     const free = ['gmail.com', 'hotmail.com', 'outlook.com', 'live.com', 'yahoo.com', 'icloud.com', 'aol.com', 'proton.me', 'protonmail.com', 'uol.com.br', 'terra.com.br', 'bol.com.br', 'ig.com.br'];
     return !free.includes(domain);
   };
-  const isLinkedinUrl = (v: string) => /(^|\.)linkedin\.com\/in\//i.test(v.trim());
+  const normalizeLinkedin = (v: string): string | null => {
+    const m = v.trim().match(/(?:https?:\/\/)?(?:www\.)?linkedin\.com\/in\/([A-Za-z0-9\-_%]+)\/?/i);
+    if (!m) return null;
+    return `https://www.linkedin.com/in/${m[1]}/`;
+  };
+  const isLinkedinUrl = (v: string) => normalizeLinkedin(v) !== null;
 
   const handleLinkedinContinue = () => {
-    if (!isLinkedinUrl(linkedinUrl)) {
+    const normalized = normalizeLinkedin(linkedinUrl);
+    if (!normalized) {
       setLinkedinError('Informe seu LinkedIn (linkedin.com/in/seu-nome) para liberar o diagnóstico.');
       return;
     }
     setLinkedinError('');
+    setLinkedinUrl(normalized);
     setLinkedinOk(true);
   };
 
