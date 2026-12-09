@@ -1,3 +1,4 @@
+import * as React from 'react';
 import { LOGO_BOX } from '@/data/logoBoxes';
 import { useNavigate } from 'react-router-dom';
 import { ArrowRight, Check } from 'lucide-react';
@@ -14,11 +15,86 @@ const LEVA = [
     'O que consertar primeiro, em ordem de impacto',
     'Plano de 90 dias com meta de receita',
 ];
-const LOGOS = ['fmu-virtual', 'anhembi-morumbi', 'cruzeiro-sul', 'bldn', 'placlux', 'toefl'];
+/** Carrossel: cada slide mostra o logo do cliente com o depoimento daquela empresa.
+ *  So entram cases com depoimento visivel em producao (sem numeros pendentes de liberacao).
+ *  Cruzeiro do Sul fica de fora: o depoimento tem percentuais ainda nao liberados. */
+const DEPO_KEYS = ['fmu-virtual', 'anhembi-morumbi', 'bldn', 'placlux', 'toefl'];
+type Slide = { quote: string; author: string; role: string; image?: string; logo: string; company: string };
+type CaseRec = { title: string; logo: string; quote?: string; author?: string; role?: string; authorImage?: string };
+
+const DepoCarousel: React.FC<{ slides: Slide[] }> = ({ slides }) => {
+    const [i, setI] = React.useState(0);
+    const [paused, setPaused] = React.useState(false);
+    React.useEffect(() => {
+        if (paused || slides.length < 2) return;
+        if (typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const t = window.setInterval(() => setI((v) => (v + 1) % slides.length), 5000);
+        return () => window.clearInterval(t);
+    }, [paused, slides.length]);
+    return (
+        <figure
+            className="rounded-3xl border border-white/15 bg-black/60 p-7"
+            onMouseEnter={() => setPaused(true)}
+            onMouseLeave={() => setPaused(false)}
+            aria-roledescription="carrossel"
+            aria-label="Depoimentos de clientes"
+        >
+            <div className="grid" aria-live="polite">
+                {slides.map((s, k) => (
+                    <div
+                        key={s.company}
+                        aria-hidden={k !== i}
+                        className={`col-start-1 row-start-1 flex flex-col justify-center transition-opacity duration-700 ease-out ${k === i ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
+                    >
+                        <div className="flex h-12 items-center justify-center">
+                            <span className="flex h-12 items-center justify-center rounded-xl bg-white px-4">
+                                <img src={LOGO_BOX[s.logo]?.src || s.logo} alt={`Logo ${s.company}`} className="max-h-7 max-w-[140px] object-contain" />
+                            </span>
+                        </div>
+                        <blockquote className="mt-5 text-base leading-relaxed text-white">“{s.quote}”</blockquote>
+                        <figcaption className="mt-4 flex items-center gap-3 text-sm">
+                            {s.image ? <img src={s.image} alt={`Foto de ${s.author}`} className="h-10 w-10 rounded-full object-cover object-top" /> : null}
+                            <span className="text-ink-300"><span className="block font-semibold text-white">{s.author}</span>{s.role}</span>
+                        </figcaption>
+                    </div>
+                ))}
+            </div>
+            <div className="mt-6 flex justify-center gap-2 border-t border-white/10 pt-5">
+                {slides.map((s, k) => (
+                    <button
+                        key={s.company}
+                        type="button"
+                        aria-label={`Depoimento ${k + 1} de ${slides.length}: ${s.company}`}
+                        aria-current={k === i}
+                        onClick={() => setI(k)}
+                        className={`h-1.5 rounded-full transition-all ${k === i ? 'w-6 bg-[#00CC6A]' : 'w-1.5 bg-white/25 hover:bg-white/50'}`}
+                    />
+                ))}
+            </div>
+        </figure>
+    );
+};
 
 export const FinalCtaV2 = () => {
     const navigate = useNavigate();
-    const cases = casesData as Record<string, { title: string; logo: string }>;
+    const cases = casesData as Record<string, CaseRec>;
+    const slides = React.useMemo<Slide[]>(() => {
+        const list: Slide[] = [{
+            quote: 'Contratei a RevHackers e o Giulliano fez um excelente trabalho. Criou nossa máquina de prospecção com IA e já nos gerou reuniões nos primeiros 30 dias.',
+            author: 'Daniel Lestinge',
+            role: 'CEO, BlueForecast',
+            image: '/uploads/daniel-lestinge.png',
+            logo: cases['blueforecast']?.logo || '',
+            company: 'BlueForecast',
+        }];
+        DEPO_KEYS.forEach((k) => {
+            const c = cases[k];
+            // PlacLux: authorImage no cadastro e a foto da BLDN (dado duplicado), entao o slide vai sem foto.
+            if (c && c.quote && c.author) list.push({ quote: c.quote, author: c.author, role: c.role || '', image: k === 'placlux' ? undefined : c.authorImage, logo: c.logo, company: c.title });
+        });
+        return list;
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
 
     return (
         <Section tone="dark" className="keep-glow py-24 md:py-32" style={{ backgroundImage: 'radial-gradient(60% 70% at 85% 0%, rgba(0,204,106,0.16), transparent 70%)' }}>
@@ -62,22 +138,7 @@ export const FinalCtaV2 = () => {
                                     ))}
                                 </ul>
                             </div>
-                            <figure className="rounded-3xl border border-white/15 bg-black/60 p-7">
-                                <blockquote className="text-base leading-relaxed text-white">
-                                    “Contratei a RevHackers e o Giulliano fez um excelente trabalho. Criou nossa máquina de prospecção com IA e já nos gerou reuniões nos primeiros 30 dias.”
-                                </blockquote>
-                                <figcaption className="mt-4 flex items-center gap-3 text-sm">
-                                    <img src="/uploads/daniel-lestinge.png" alt="Foto de Daniel Lestinge" className="h-10 w-10 rounded-full object-cover object-top" />
-                                    <span className="text-ink-300"><span className="block font-semibold text-white">Daniel Lestinge</span>CEO, BlueForecast</span>
-                                </figcaption>
-                                <div className="mt-6 grid grid-cols-3 gap-2 border-t border-white/10 pt-5">
-                                    {LOGOS.map((k) => cases[k] ? (
-                                        <div key={k} className="flex h-12 items-center justify-center rounded-xl bg-white px-2">
-                                            <img src={LOGO_BOX[cases[k].logo]?.src || cases[k].logo} alt={`Logo ${cases[k].title}`} className="max-h-7 max-w-full object-contain" />
-                                        </div>
-                                    ) : null)}
-                                </div>
-                            </figure>
+                            <DepoCarousel slides={slides} />
                         </div>
                     </div>
                 </Reveal>
