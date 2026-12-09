@@ -86,7 +86,8 @@ pages.push(
   { route: 'score', title: 'Score 360 de Growth B2B | RevHackers', description: 'Faça o diagnóstico gratuito de Growth e descubra onde sua operação B2B está vazando receita.', defaultImage: IMG, canonical: 'https://revhackers.com.br/' },
   { route: 'score-revenue', title: 'Score de Revenue | RevHackers', description: 'Avalie a maturidade da sua operação de revenue B2B em 5 perguntas.', defaultImage: IMG, canonical: 'https://revhackers.com.br/' },
   { route: 'score-site', title: 'Auditoria de Site B2B | RevHackers', description: 'Analise a performance, SEO e conformidade do seu site B2B.', defaultImage: IMG, canonical: 'https://revhackers.com.br/' },
-  { route: 'score-founder', title: 'Diagnóstico Founder | RevHackers', description: 'Descubra se você é um CEO Estrategista ou um Gargalo Operacional.', defaultImage: IMG, canonical: 'https://revhackers.com.br/' }
+  { route: 'score-founder', title: 'Diagnóstico Founder | RevHackers', description: 'Descubra se você é um CEO Estrategista ou um Gargalo Operacional.', defaultImage: IMG, canonical: 'https://revhackers.com.br/' },
+  { route: 'autoridade', title: 'Nota do seu post em 6 critérios | RevHackers', description: 'Nota do seu post no LinkedIn em 6 critérios objetivos, sem conta e sem OAuth.', defaultImage: IMG, canonical: 'https://revhackers.com.br/autoridade' },
 );
 for (const pg of pages) {
   if (pg.route === 'servicos') pg.snap = '/servicos';

@@ -31,6 +31,13 @@ const DiagnosticoGateway = () => {
       path: '/score-founder',
     },
     {
+      id: 'authority',
+        title: 'Authority no LinkedIn',
+      description: 'Nota do seu post em 6 dimensões, com o que melhorar para virar autoridade.',
+      icon: User,
+      path: '/autoridade',
+    },
+    {
       id: 'site',
       title: 'Diagnóstico de Site & Landing Page',
       description: 'Auditoria de taxa de conversão (CRO), velocidade, SEO e infraestrutura digital.',

@@ -26,6 +26,7 @@ const PageLoader = () => (
 const Blog = lazy(() => import("./pages/Blog"));
 const BlogPost = lazy(() => import("./pages/BlogPost"));
 const Diagnostico = lazy(() => import("./pages/Diagnostico"));
+const Authority = lazy(() => import("./pages/Authority"));
 const QuemSomos = lazy(() => import("./pages/QuemSomos"));
 const Servicos = lazy(() => import("./pages/ServicosFn"));
 const ServicosDetalhe = lazy(() => import("./pages/ServicosDetalhe"));
@@ -77,6 +78,7 @@ const App = () => (
                 <Route path="/blog" element={<Blog />} />
                 <Route path="/blog/:slug" element={<BlogPost />} />
                 <Route path="/diagnostico" element={<Diagnostico />} />
+                <Route path="/autoridade" element={<Authority />} />
                 <Route path="/quem-somos" element={<QuemSomos />} />
                 <Route path="/servicos" element={<Servicos />} />
                 <Route path="/servicos/:slug" element={<ServicosDetalhe />} />
