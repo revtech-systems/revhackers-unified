@@ -1,7 +1,7 @@
 const HistorySection = () => (
   <section className="bg-white py-16 md:py-24">
     <div className="mx-auto max-w-[1216px] px-5 md:px-6">
-      <div className="max-w-[760px]">
+      <div className="mx-auto max-w-[760px] text-center">
         <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">Arquitetura de receita no lugar do achismo.</h2>
         <p className="mt-5 text-lg leading-relaxed text-ink-600">Substituímos o "achismo" por uma estrutura de vendas previsível e automatizada.</p>
       </div>

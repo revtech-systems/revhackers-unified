@@ -38,7 +38,7 @@ const TimelineSection = () => {
     <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
       <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(50% 50% at 80% 100%, rgba(0,204,106,0.12), transparent 70%)' }} />
       <div className="relative mx-auto max-w-[1216px] px-5 md:px-6">
-        <div className="max-w-[760px]">
+        <div className="mx-auto max-w-[760px] text-center">
           <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">De agência local a um ecossistema integrado.</h2>
         </div>
         <ol className="relative mt-12 grid gap-4 md:mt-16 md:grid-cols-2 lg:grid-cols-3">

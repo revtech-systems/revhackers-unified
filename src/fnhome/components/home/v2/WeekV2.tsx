@@ -61,9 +61,9 @@ export const WeekV2 = () => {
         <section className="relative overflow-clip bg-black py-16 text-white md:py-24">
             <div className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 50% at 80% 100%, rgba(0,204,106,0.14) 0%, transparent 70%), radial-gradient(40% 40% at 0% 0%, rgba(0,204,106,0.08) 0%, transparent 70%)' }} />
             <Container>
-                <Reveal className="relative max-w-[760px]">
+                <Reveal className="relative mx-auto max-w-[760px] text-center">
                     <Eyebrow>Como conduzimos</Eyebrow>
-                    <Heading level="section" as="h2" className="text-left text-inherit">Três marcos em 90 dias, com o Giulliano ao seu lado.</Heading>
+                    <Heading level="section" as="h2" className="text-center text-inherit">Três marcos em 90 dias, com o Giulliano ao seu lado.</Heading>
                 </Reveal>
 
                 <div ref={ref} className="relative mt-14 md:mt-20">

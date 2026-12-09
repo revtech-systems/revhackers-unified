@@ -218,7 +218,7 @@ const ServicosDetalhe = () => {
 
       <section className="bg-white py-16 md:py-24">
         <div className="mx-auto max-w-[1216px] px-5 md:px-6">
-          <div className="max-w-[760px]">
+          <div className="mx-auto max-w-[760px] text-center">
             <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight text-black md:text-[40px]">As entregas deste serviço.</h2>
           </div>
           <ul className="mx-auto mt-12 max-w-[860px] divide-y divide-black/10 border-y border-black/10 md:mt-16">
@@ -235,7 +235,7 @@ const ServicosDetalhe = () => {
       <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: 'radial-gradient(55% 50% at 80% 100%, rgba(0,204,106,0.14), transparent 70%), radial-gradient(40% 40% at 0% 0%, rgba(0,204,106,0.08), transparent 70%)' }} />
         <div className="relative mx-auto max-w-[1216px] px-5 md:px-6">
-          <div className="max-w-[760px]">
+          <div className="mx-auto max-w-[760px] text-center">
             <h2 className="mt-4 text-[30px] font-extrabold leading-[1.15] tracking-tight md:text-[40px]">Do primeiro passo à operação rodando.</h2>
           </div>
           <div className="relative mt-12 md:mt-16">

@@ -17,9 +17,9 @@ export const FaqV2 = () => {
         <Section tone="muted" id="faq">
             <Container>
                 <div className="mx-auto max-w-[800px]">
-                    <div className="mb-14">
+                    <div className="mb-14 text-center">
                         <Eyebrow className="mb-6">Perguntas frequentes</Eyebrow>
-                        <Heading level="section" className="text-left mb-6">
+                        <Heading level="section" className="text-center mb-6">
                             Tudo o que você precisa saber.
                         </Heading>
                     </div>

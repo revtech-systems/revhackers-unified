@@ -124,7 +124,7 @@ const BookingPage = () => {
       <section className="relative overflow-hidden bg-black py-16 text-white md:py-24">
         <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: GRAD }} />
         <div className="relative mx-auto max-w-[1216px] px-5 md:px-6">
-          <div className="max-w-[760px]">
+          <div className="mx-auto max-w-[760px] text-center">
             <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] md:text-[48px]">O que acontece em seguida.</h2>
           </div>
           <ol className="mt-12 grid gap-4 md:mt-16 md:grid-cols-3">
@@ -141,7 +141,7 @@ const BookingPage = () => {
 
       <section className="bg-white py-16 md:py-24">
         <div className="mx-auto max-w-[800px] px-5 md:px-6">
-          <div className="max-w-[760px]">
+          <div className="mx-auto max-w-[760px] text-center">
             <h2 className="mt-4 text-[32px] font-bold leading-[1.1] tracking-[-0.02em] text-black md:text-[48px]">Perguntas comuns.</h2>
           </div>
           <div className="mt-12 flex flex-col gap-3">

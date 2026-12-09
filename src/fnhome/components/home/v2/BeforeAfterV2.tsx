@@ -10,9 +10,9 @@ export const BeforeAfterV2 = () => (
     <Section tone="light">
         <Container>
             <Reveal>
-                <div className="mb-12 max-w-[760px]">
+                <div className="mb-12 mx-auto max-w-[760px] text-center">
                     <Eyebrow className="mb-5">O diagnóstico</Eyebrow>
-                    <Heading level="section" className="text-left mb-5">
+                    <Heading level="section" className="text-center mb-5">
                         Você não tem um problema de ferramenta.
                     </Heading>
                     <p className="text-lg leading-relaxed text-ink-600">

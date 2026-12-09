@@ -46,7 +46,7 @@ export const IntegrationsFlowV2 = () => {
                     <div className="lg:col-span-5 lg:sticky lg:top-[88px] lg:flex lg:h-[calc(100vh-88px)] lg:items-center lg:self-start">
                         <Reveal>
                             <Eyebrow>Stack conectada</Eyebrow>
-                            <Heading level="section" as="h2" className="mt-4 text-left">
+                            <Heading level="section" as="h2" className="mt-4 text-center">
                                 Integramos as ferramentas que você já usa.
                             </Heading>
                             <p className="mt-5 text-base leading-relaxed text-ink-600">
