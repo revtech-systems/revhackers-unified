@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link, useNavigate, useLocation } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import DOMPurify from 'dompurify';
 import { GhlFormEmbed } from '@/components/shared/GhlFormEmbed';
@@ -7,7 +7,7 @@ import { GHL_FORMS } from '@/config/ghl';
 import PageLayout from '@/components/layout/PageLayout';
 import SEO from '@/components/shared/SEO';
 import { Button } from '@/components/ui/button';
-import { materialsData } from '@/data/materialsData';
+import { materialsData, MATERIAL_SLUG_ALIASES } from '@/data/materialsData';
 import { materialsCopy } from '@/data/materialsCopy';
 import { materialsRelated } from '@/data/materialsRelated';
 import { RhWordmark } from '@/fnhome/components/ui/RhWordmark';
@@ -40,6 +40,13 @@ const formatHeadlineWithGreen = (text: string) => {
 export default function MaterialLanding() {
     const { slug } = useParams<{ slug: string }>();
     const navigate = useNavigate();
+    const location = useLocation();
+
+    useEffect(() => {
+        if (slug && MATERIAL_SLUG_ALIASES[slug]) {
+            navigate(`/materiais/${MATERIAL_SLUG_ALIASES[slug]}${location.search}`, { replace: true });
+        }
+    }, [slug, navigate, location.search]);
 
     useEffect(() => {
         window.scrollTo(0, 0);

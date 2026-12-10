@@ -4,11 +4,11 @@ import { ArrowLeft } from 'lucide-react';
 import PageLayout from '@/components/layout/PageLayout';
 import SEO from '@/components/shared/SEO';
 import { Button } from '@/components/ui/button';
-import { materialsData } from '@/data/materialsData';
+import { materialsData, MATERIAL_SLUG_ALIASES } from '@/data/materialsData';
 
 export default function MaterialAccess() {
     const { slug } = useParams<{ slug: string }>();
-    const material = materialsData.find((m) => m.slug === slug);
+    const material = materialsData.find((m) => m.slug === (MATERIAL_SLUG_ALIASES[slug || ''] || slug));
 
     useEffect(() => {
         if (material?.link_material) {

@@ -11,6 +11,12 @@ export interface Material {
     link_material: string;
 }
 
+/** Slugs antigos ou com erro de digitacao que ja foram publicados em posts/anuncios.
+ *  Redirecionam para o slug canonico preservando a query string (UTMs). */
+export const MATERIAL_SLUG_ALIASES: Record<string, string> = {
+    'maquina-de-vendas-com-servico-guia-pratico': 'maquina-de-vendas-como-servico-guia-pratico',
+};
+
 export const materialsData: Material[] = [
     {
         slug: 'framework-ia-meta-ads',
