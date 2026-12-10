@@ -45,6 +45,13 @@ function injectGhlFormScript(): void {
   document.head.appendChild(script);
 }
 
+// O script do GHL grava os campos ocultos lendo a query da página-mãe e
+// decodificando %XX, mas mantendo "+" literal. URLSearchParams serializa espaço
+// como "+", o que chega ao CRM (e ao e-mail) como "+" no lugar do espaço.
+// Estes parâmetros são espelhados com encodeURIComponent (espaço vira %20 e um
+// "+" literal do valor vira %2B), para o valor gravado sair idêntico ao original.
+const PERCENT_ENCODED_QUERY_PARAMS = new Set(['rh_material_title']);
+
 export function GhlFormEmbed({
   formId,
   title,
@@ -110,14 +117,24 @@ export function GhlFormEmbed({
         applied.push([key, value]);
       }
     }
+    const percentEncoded: Array<[string, string]> = [];
     for (const [key, value] of Object.entries(explicit)) {
       if (value) {
-        url.searchParams.set(key, value);
+        if (PERCENT_ENCODED_QUERY_PARAMS.has(key)) {
+          url.searchParams.delete(key);
+          percentEncoded.push([key, value]);
+        } else {
+          url.searchParams.set(key, value);
+        }
         applied.push([key, value]);
       }
     }
     if (applied.length) {
-      window.history.replaceState(window.history.state, '', url.toString());
+      let href = url.toString();
+      for (const [key, value] of percentEncoded) {
+        href += (href.includes('?') ? '&' : '?') + `${key}=${encodeURIComponent(value)}`;
+      }
+      window.history.replaceState(window.history.state, '', href);
     }
     return () => {
       const current = new URL(window.location.href);
