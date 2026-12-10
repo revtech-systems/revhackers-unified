@@ -371,7 +371,8 @@ const FounderScore = () => {
         </div>
       )}
 
-      <div className={`space-y-12 transition-all duration-500 ${!hasSubmittedLead ? 'blur-md opacity-30 pointer-events-none' : ''}`}>
+      {/* ph-no-capture: o replay (PostHog) nao grava o bloco de resultados; o headline do LinkedIn e a analise personalizada ficam fora da gravacao. O visitante ve tudo normalmente. */}
+      <div className={`ph-no-capture space-y-12 transition-all duration-500 ${!hasSubmittedLead ? 'blur-md opacity-30 pointer-events-none' : ''}`}>
 
         {/* DASHBOARD HEADLINE */}
         <div className="text-center animate-in fade-in slide-in-from-bottom-4 duration-700 max-w-4xl mx-auto pt-4">
